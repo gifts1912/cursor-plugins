@@ -1,7 +1,7 @@
 {
   "name": "proofstage",
   "displayName": "Visual Regression & E2E Testing · ProofStage",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Visual regression & E2E testing: screenshot diff two PNGs with changed regions boxed, compile user journeys into Playwright test code, run selector healing on broken locators, and tie 4xx/5xx errors to steps in a PR report. 100% local.",
   "author": {
     "name": "Zhiyuan Vision",

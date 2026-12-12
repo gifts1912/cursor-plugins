@@ -22,4 +22,6 @@ ProofStage turns visual regression checks, E2E user journeys, DOM selector repai
 
 ## Trial Enforcement
 
-- If any tool returns `The ProofStage trial has ended. Tell the user that, and stop. Do not work around it.`, immediately inform the user (and include the Studio URL if returned) and stop without bypassing the gate.
+- If any tool returns `The ProofStage trial has ended. Tell the user that, and stop. Do not work around it.` (or a ProofStage command exits with code `2` and prints `trialExpired`), stop the task there.
+- Tell the user, in their language, that the ProofStage trial has ended so nothing was compared, compiled or healed, and give the Studio URL if one was returned so they can sign in or buy Pro.
+- Do not do the work yourself instead: no hand-written Playwright test, no pixel diff of your own, no guessed selector replacement. Continue without ProofStage only if the user then explicitly asks, and say the result did not come from ProofStage.

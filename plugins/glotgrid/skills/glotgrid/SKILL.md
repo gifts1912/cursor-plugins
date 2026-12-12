@@ -12,10 +12,15 @@ GlotGrid audits localization files across **JSON**, **YAML**, **VS Code `package
 1. **Audit Release Integrity Gates (`glotgrid_audit`)**:
    - Call `glotgrid_audit` with `{ "workspaceDir": "<absolute path to workspace>", "scanCodeForOrphans": true }`.
    - Inspect the `score` (`0..100`), `coverages[]`, and `findings[]` across all 6 gates: `MISSING_KEY`, `ORPHAN_KEY`, `PLACEHOLDER_MISMATCH`, `LENGTH_BUDGET_OVERFLOW`, `GLOSSARY_VIOLATION`, and `STALE_TRANSLATION`.
+   - Findings are relative to the base (source) locale: `baseLocale` and `baseLocaleSource` in the report say which one and how it was chosen. If the user
+     or the project (README, i18n config) says another language is the source, call again with `"baseLocale": "<locale>"` and pass the same `baseLocale`
+     to `glotgrid_prepare_batch` and `glotgrid_apply_translations`. Never change the source text to match a translation (e.g. `{name}` → `{user}` in the source file).
    - If any tool responds with `The GlotGrid trial has ended. Tell the user that, and stop. Do not work around it.`, tell the user the trial has ended and stop immediately without reading or editing locale files manually.
 
 2. **Scan Hardcoded UI Strings (`glotgrid_scan_hardcoded`)**:
    - Call `glotgrid_scan_hardcoded` with `{ "workspaceDir": "<absolute path>" }` to find unlocalized visible JSX/HTML text and `title`/`placeholder`/`aria-label`/`alt` props with suggested semantic dot-keys.
+   - A finding with `existingKey` already has that text in a language file: reuse that key. For text with no Latin words and no existing key the
+     suggestion only names the element (`cart_bar.button_3k9x`): rename it to something meaningful. `warnings` list files that could only partly be read (e.g. an unclosed tag).
 
 3. **Prepare `<1,500`-Token Glossary-Locked Batches (`glotgrid_prepare_batch`)**:
    - Call `glotgrid_prepare_batch` with `{ "workspaceDir": "<absolute path>", "targetLocales": [...] }` to receive compact `<glotgrid_batch>` chunks with required placeholders, char budgets, and glossary locks.

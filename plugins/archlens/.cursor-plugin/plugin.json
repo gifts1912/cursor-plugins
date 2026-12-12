@@ -1,7 +1,7 @@
 {
   "name": "archlens",
   "displayName": "Codebase Graph & Blast Radius · ArchLens",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Codebase graph & blast radius: map the dependency graph of TypeScript, JavaScript, Python, Go & Rust repos, run impact analysis before a refactor (callers, routes, tests), find circular dependency cycles and layer violations. 100% local.",
   "author": {
     "name": "Zhiyuan Vision",
