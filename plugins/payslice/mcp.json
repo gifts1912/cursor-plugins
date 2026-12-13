@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "payslice": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "payslip-payroll-split-payslice-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

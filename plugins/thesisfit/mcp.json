@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "thesisfit": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "thesis-format-word-template-thesisfit-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

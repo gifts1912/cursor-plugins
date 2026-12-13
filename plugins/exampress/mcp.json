@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "exampress": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "exam-paper-quiz-builder-exampress-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

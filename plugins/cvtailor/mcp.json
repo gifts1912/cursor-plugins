@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "cvtailor": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "resume-optimizer-jd-match-cvtailor-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

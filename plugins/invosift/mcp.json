@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "invosift": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "invoice-duplicate-expense-report-invosift-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

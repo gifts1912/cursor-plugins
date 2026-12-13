@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "redmast": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "gongwen-official-document-format-redmast-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "plaintone": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "ai-humanizer-chinese-rewrite-plaintone-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

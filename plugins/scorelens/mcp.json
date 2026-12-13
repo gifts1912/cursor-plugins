@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "scorelens": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "shenlun-essay-grading-scorelens-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

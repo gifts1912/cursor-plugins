@@ -1,0 +1,39 @@
+{
+  "name": "scorelens",
+  "displayName": "Shenlun Essay Grading & Feedback · ScoreLens",
+  "version": "0.1.0",
+  "description": "Shenlun essay grading: extract scoring points from the given materials with sources, mark each hit, partial or missed, check word count and structure, comment in Word, and log lost points locally. Reference scoring for civil service exams.",
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/scorelens.html",
+  "license": "MIT",
+  "keywords": [
+    "申论批改",
+    "申论",
+    "采分点",
+    "公考",
+    "公务员考试",
+    "考公",
+    "申论答案",
+    "essay grading",
+    "shenlun",
+    "essay",
+    "civil service exam",
+    "exam prep",
+    "scoring points",
+    "feedback",
+    "deepseek",
+    "mcp",
+    "scorelens",
+    "归纳概括",
+    "申论失分",
+    "粉笔"
+  ],
+  "skills": "./skills",
+  "repository": "https://github.com/zhiyuanvision-lang/shenlun-essay-grading-scorelens",
+  "mcpServers": "./mcp.json",
+  "logo": "assets/logo.png"
+}

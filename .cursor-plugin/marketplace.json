@@ -14,9 +14,19 @@
       "description": "Codebase graph & blast radius: map the dependency graph of TypeScript, JavaScript, Python, Go & Rust repos, run impact analysis before a refactor (callers, routes, tests), find circular dependency cycles and layer violations. 100% local."
     },
     {
+      "name": "bidmatch",
+      "source": "./plugins/bidmatch",
+      "description": "Tender compliance and bid checker: extract starred mandatory clauses, qualification and scoring items from a tender, find each response in your bid with page or section refs, and flag omissions and deviations. Parsed locally."
+    },
+    {
       "name": "bothpage",
       "source": "./plugins/bothpage",
       "description": "AI notes, todos & daily journal: capture Markdown notes in 30 seconds, track todo progress, keep a diary or work log, make a weekly report, and ask to find any note. Works with Claude Code, Cursor, Codex & VS Code. Local Markdown + Git."
+    },
+    {
+      "name": "citeproof",
+      "source": "./plugins/citeproof",
+      "description": "Citation and reference checker: look up every reference in Crossref, OpenAlex and Semantic Scholar, match DOI, title, authors and year, and flag retracted, missing or wrong references. Your manuscript is parsed locally."
     },
     {
       "name": "claimdiff",
@@ -24,9 +34,19 @@
       "description": "Git diff review & split commit: review AI changes by feature across multi-file git diffs, flag claims with no code and silent edits, then commit or revert one feature at a time. AI code review for Cursor, Claude Code & VS Code, 100% local."
     },
     {
+      "name": "cvtailor",
+      "source": "./plugins/cvtailor",
+      "description": "Resume optimizer and JD match: compare your resume with a job description line by line, show the proof for each requirement or mark it missing, and suggest edits that never invent experience, as tracked changes in your Word file."
+    },
+    {
       "name": "domcraft",
       "source": "./plugins/domcraft",
       "description": "AI slop UI linter & WCAG contrast: audit HTML, JSX, Vue and CSS with 12 local rules (purple gradients, neon glow, off-grid spacing), get contrast fixes, locate elements to file:line, apply 10 design system presets. No LLM calls."
+    },
+    {
+      "name": "exampress",
+      "source": "./plugins/exampress",
+      "description": "Exam paper maker and quiz builder: pick questions from your own bank by topic and difficulty, lay them out as an A3 two-column Word paper with binding line and page numbers, plus answer page and blueprint table. Runs on your computer."
     },
     {
       "name": "glotgrid",
@@ -34,9 +54,19 @@
       "description": "i18n missing keys and locale sync: find missing translations, broken placeholders and hardcoded strings in JSON, YAML, Flutter ARB, .xcstrings and strings.xml, then let your AI agent translate gaps in batches. Local, in VS Code and Cursor."
     },
     {
+      "name": "gradenote",
+      "source": "./plugins/gradenote",
+      "description": "Grade analysis and student comments: import a class score sheet, get averages, pass rates, score bands and progress, and draft an end-of-term comment for each student from your keywords. Stats stay local; your model never sees names."
+    },
+    {
       "name": "inkmap",
       "source": "./plugins/inkmap",
       "description": "Turn long, messy AI Markdown into a clear, editable mind map, visual Mermaid flowchart & clipboard paste-image (.assets/) MCP App."
+    },
+    {
+      "name": "invosift",
+      "source": "./plugins/invosift",
+      "description": "Duplicate invoice check and expense report: read Chinese e-invoices in PDF, OFD and XML from a folder, list number, date and amount, flag duplicate claims, and fill your company's expense Excel template. Parsed locally; no verification."
     },
     {
       "name": "keepfix",
@@ -49,14 +79,34 @@
       "description": "API contract drift & OpenAPI mock: compare backend routes, OpenAPI 3.x specs and frontend fetch/axios calls for 7 kinds of API mismatch, send .http and SSE requests in a local API client, and run a 127.0.0.1 mock server. 100% local."
     },
     {
+      "name": "payslice",
+      "source": "./plugins/payslice",
+      "description": "Payslip generator and payroll split: split a payroll sheet into one payslip per employee, protect each with its own password, draft one email per person, and check headcount and totals. Salary data stays local, never sent to the AI."
+    },
+    {
+      "name": "plaintone",
+      "source": "./plugins/plaintone",
+      "description": "AI humanizer and Chinese rewrite: flag sentences with machine-written patterns in Chinese text, say why, rewrite only those while numbers, quotes and names are checked, and export Word with tracked changes. Detection runs on your computer."
+    },
+    {
       "name": "proofstage",
       "source": "./plugins/proofstage",
       "description": "Visual regression & E2E testing: screenshot diff two PNGs with changed regions boxed, compile user journeys into Playwright test code, run selector healing on broken locators, and tie 4xx/5xx errors to steps in a PR report. 100% local."
     },
     {
+      "name": "redmast",
+      "source": "./plugins/redmast",
+      "description": "Official document format and gongwen check: turn a Markdown or Word draft into the GB/T 9704 layout with masthead, document number, imprint and page numbers, or check an existing .docx clause by clause. Files are parsed locally."
+    },
+    {
       "name": "schemadock",
       "source": "./plugins/schemadock",
       "description": "ER diagram & SQL migration risk: draw a database ER diagram from SQL, Prisma or Drizzle schemas, score migrations 0-100 for dropped columns, table locks and missing FK indexes, dry-run SQL in a SQL sandbox, make seed data. 100% local."
+    },
+    {
+      "name": "scorelens",
+      "source": "./plugins/scorelens",
+      "description": "Shenlun essay grading: extract scoring points from the given materials with sources, mark each hit, partial or missed, check word count and structure, comment in Word, and log lost points locally. Reference scoring for civil service exams."
     },
     {
       "name": "sheetforge",
@@ -69,9 +119,29 @@
       "description": "Secret scan and SBOM license check: flag leaked API keys (redacted), slopsquatting and typosquatting packages, CWE SAST issues and GPL risks; export a CycloneDX SBOM. Local secret scanner and code security for Cursor, Claude Code, VS Code."
     },
     {
+      "name": "thesisfit",
+      "source": "./plugins/thesisfit",
+      "description": "Thesis format and Word template fitting: apply your school's thesis template, build the table of contents, chapter headers, figure captions, and format references to GB/T 7714 (2015 or 2025). Your .docx files are processed on your computer."
+    },
+    {
+      "name": "tokenlid",
+      "source": "./plugins/tokenlid",
+      "description": "Token cost estimate and budget limit: estimate a task's cost before it runs from past sessions, add up spend with DeepSeek peak, off-peak and cache rates, warn at 80% and stop tool calls at 100% in DeepSeek Harness and Claude Code."
+    },
+    {
+      "name": "undovault",
+      "source": "./plugins/undovault",
+      "description": "Undo delete and file snapshot: before an AI agent deletes, moves or overwrites files, snapshot them; restore with a one-click rollback from a timeline. Automatic in Claude Code, Cursor, Codex and DeepSeek Harness; snapshots stay local."
+    },
+    {
       "name": "warmpass",
       "source": "./plugins/warmpass",
       "description": "AI chat history and session handoff for coding agents: resume session context from Claude Code, Codex, Cursor, VS Code or Antigravity, switch agent without pasting transcripts, and keep session memory in a local capsule under 1,500 tokens."
+    },
+    {
+      "name": "welayout",
+      "source": "./plugins/welayout",
+      "description": "WeChat markdown and article format: turn Markdown or Word into WeChat Official Account HTML with inline styles, lists and code the editor keeps, links as notes and a check for stripped markup. Preview, then copy in one click."
     },
     {
       "name": "wiredag",

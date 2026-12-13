@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "gradenote": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "grade-analysis-student-comments-gradenote-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

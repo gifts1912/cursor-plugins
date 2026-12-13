@@ -1,0 +1,43 @@
+{
+  "name": "cvtailor",
+  "displayName": "Resume Optimizer & JD Match · CVTailor",
+  "version": "0.1.0",
+  "description": "Resume optimizer and JD match: compare your resume with a job description line by line, show the proof for each requirement or mark it missing, and suggest edits that never invent experience, as tracked changes in your Word file.",
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/cvtailor.html",
+  "license": "MIT",
+  "keywords": [
+    "简历优化",
+    "JD岗位匹配",
+    "岗位匹配",
+    "简历修改",
+    "改简历",
+    "简历关键词",
+    "岗位描述",
+    "resume optimizer",
+    "jd match",
+    "resume",
+    "cv",
+    "job description",
+    "ats",
+    "resume tailoring",
+    "job search",
+    "keyword match",
+    "interview",
+    "deepseek",
+    "mcp",
+    "cvtailor",
+    "简历",
+    "求职",
+    "JD匹配",
+    "Jobscan"
+  ],
+  "skills": "./skills",
+  "repository": "https://github.com/zhiyuanvision-lang/resume-optimizer-jd-match-cvtailor",
+  "mcpServers": "./mcp.json",
+  "logo": "assets/logo.png"
+}

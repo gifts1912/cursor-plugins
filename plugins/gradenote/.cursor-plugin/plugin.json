@@ -1,0 +1,41 @@
+{
+  "name": "gradenote",
+  "displayName": "Grade Analysis & Student Comments · GradeNote",
+  "version": "0.1.0",
+  "description": "Grade analysis and student comments: import a class score sheet, get averages, pass rates, score bands and progress, and draft an end-of-term comment for each student from your keywords. Stats stay local; your model never sees names.",
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/gradenote.html",
+  "license": "MIT",
+  "keywords": [
+    "成绩分析",
+    "学生评语",
+    "评语生成",
+    "期末评语",
+    "成绩统计",
+    "班主任",
+    "分数段",
+    "grade analysis",
+    "student comments",
+    "grade",
+    "grades",
+    "gradebook",
+    "report card",
+    "score analysis",
+    "teacher",
+    "excel",
+    "class report",
+    "deepseek",
+    "mcp",
+    "gradenote",
+    "一分三率",
+    "成绩单"
+  ],
+  "skills": "./skills",
+  "repository": "https://github.com/zhiyuanvision-lang/grade-analysis-student-comments-gradenote",
+  "mcpServers": "./mcp.json",
+  "logo": "assets/logo.png"
+}
