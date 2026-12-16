@@ -48,7 +48,7 @@
     "archlens"
   ],
   "skills": "./skills",
-  "repository": "https://github.com/zhiyuanvision-lang/ArchLens",
+  "repository": "https://github.com/gifts1912/ArchLens",
   "mcpServers": "./mcp.json",
   "logo": "assets/logo.png"
 }

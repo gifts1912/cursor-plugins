@@ -37,7 +37,7 @@
     "DOI查询"
   ],
   "skills": "./skills",
-  "repository": "https://github.com/zhiyuanvision-lang/citation-reference-checker-citeproof",
+  "repository": "https://github.com/gifts1912/citation-reference-checker-citeproof",
   "mcpServers": "./mcp.json",
   "logo": "assets/logo.png"
 }

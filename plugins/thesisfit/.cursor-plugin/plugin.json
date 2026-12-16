@@ -38,7 +38,7 @@
     "格式精灵"
   ],
   "skills": "./skills",
-  "repository": "https://github.com/zhiyuanvision-lang/thesis-format-word-template-thesisfit",
+  "repository": "https://github.com/gifts1912/thesis-format-word-template-thesisfit",
   "mcpServers": "./mcp.json",
   "logo": "assets/logo.png"
 }

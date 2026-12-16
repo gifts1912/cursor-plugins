@@ -35,4 +35,4 @@ GlotGrid audits localization files across **JSON**, **YAML**, **VS Code `package
 
 ## Documentation
 
-For full documentation, supported locale formats, and multi-IDE setup guides, visit https://zhiyuanv.com/glotgrid.html or https://github.com/zhiyuanvision-lang/GlotGrid.
+For full documentation, supported locale formats, and multi-IDE setup guides, visit https://zhiyuanv.com/glotgrid.html or https://github.com/gifts1912/GlotGrid.

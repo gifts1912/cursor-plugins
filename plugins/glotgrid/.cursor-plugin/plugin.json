@@ -43,7 +43,7 @@
     "glotgrid"
   ],
   "skills": "./skills",
-  "repository": "https://github.com/zhiyuanvision-lang/GlotGrid",
+  "repository": "https://github.com/gifts1912/GlotGrid",
   "mcpServers": "./mcp.json",
   "logo": "assets/logo.png"
 }

@@ -33,7 +33,7 @@
     "粉笔"
   ],
   "skills": "./skills",
-  "repository": "https://github.com/zhiyuanvision-lang/shenlun-essay-grading-scorelens",
+  "repository": "https://github.com/gifts1912/shenlun-essay-grading-scorelens",
   "mcpServers": "./mcp.json",
   "logo": "assets/logo.png"
 }

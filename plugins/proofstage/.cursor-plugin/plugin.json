@@ -49,7 +49,7 @@
     "proofstage"
   ],
   "skills": "./skills",
-  "repository": "https://github.com/zhiyuanvision-lang/ProofStage",
+  "repository": "https://github.com/gifts1912/ProofStage",
   "mcpServers": "./mcp.json",
   "logo": "assets/logo.png"
 }

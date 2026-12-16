@@ -37,7 +37,7 @@
     "humanizer-zh"
   ],
   "skills": "./skills",
-  "repository": "https://github.com/zhiyuanvision-lang/ai-humanizer-chinese-rewrite-plaintone",
+  "repository": "https://github.com/gifts1912/ai-humanizer-chinese-rewrite-plaintone",
   "mcpServers": "./mcp.json",
   "logo": "assets/logo.png"
 }

@@ -60,7 +60,7 @@
     "domcraft"
   ],
   "skills": "./skills",
-  "repository": "https://github.com/zhiyuanvision-lang/DomCraft",
+  "repository": "https://github.com/gifts1912/DomCraft",
   "mcpServers": "./mcp.json",
   "logo": "assets/logo.png"
 }

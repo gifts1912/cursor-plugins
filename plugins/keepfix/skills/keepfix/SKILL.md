@@ -29,4 +29,4 @@ description: Guard load-bearing historical bugfixes against accidental AI regres
 
 ## Documentation & Interactive Panel
 
-For full documentation and interactive guard panel integrations across IDEs and coding agents, visit https://zhiyuanv.com/software.html#keepfix or https://github.com/zhiyuanvision-lang/KeepFix.
+For full documentation and interactive guard panel integrations across IDEs and coding agents, visit https://zhiyuanv.com/software.html#keepfix or https://github.com/gifts1912/KeepFix.

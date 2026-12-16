@@ -38,7 +38,7 @@
     "响应对照表"
   ],
   "skills": "./skills",
-  "repository": "https://github.com/zhiyuanvision-lang/tender-bid-checker-bidmatch",
+  "repository": "https://github.com/gifts1912/tender-bid-checker-bidmatch",
   "mcpServers": "./mcp.json",
   "logo": "assets/logo.png"
 }

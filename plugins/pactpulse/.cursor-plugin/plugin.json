@@ -53,7 +53,7 @@
     "pactpulse"
   ],
   "skills": "./skills",
-  "repository": "https://github.com/zhiyuanvision-lang/PactPulse",
+  "repository": "https://github.com/gifts1912/PactPulse",
   "mcpServers": "./mcp.json",
   "logo": "assets/logo.png"
 }

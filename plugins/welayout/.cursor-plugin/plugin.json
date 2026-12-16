@@ -35,7 +35,7 @@
     "mdnice"
   ],
   "skills": "./skills",
-  "repository": "https://github.com/zhiyuanvision-lang/wechat-markdown-article-format-welayout",
+  "repository": "https://github.com/gifts1912/wechat-markdown-article-format-welayout",
   "mcpServers": "./mcp.json",
   "logo": "assets/logo.png"
 }

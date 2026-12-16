@@ -43,7 +43,7 @@
     "sheetforge"
   ],
   "skills": "./skills",
-  "repository": "https://github.com/zhiyuanvision-lang/SheetForge",
+  "repository": "https://github.com/gifts1912/SheetForge",
   "mcpServers": "./mcp.json",
   "logo": "assets/logo.png"
 }

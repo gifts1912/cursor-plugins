@@ -35,7 +35,7 @@
     "成绩单"
   ],
   "skills": "./skills",
-  "repository": "https://github.com/zhiyuanvision-lang/grade-analysis-student-comments-gradenote",
+  "repository": "https://github.com/gifts1912/grade-analysis-student-comments-gradenote",
   "mcpServers": "./mcp.json",
   "logo": "assets/logo.png"
 }
