@@ -19,11 +19,6 @@
       "description": "Tender compliance and bid checker: extract starred mandatory clauses, qualification and scoring items from a tender, find each response in your bid with page or section refs, and flag omissions and deviations. Parsed locally."
     },
     {
-      "name": "bothpage",
-      "source": "./plugins/bothpage",
-      "description": "AI notes, todos & daily journal: capture Markdown notes in 30 seconds, track todo progress, keep a diary or work log, make a weekly report, and ask to find any note. Works with Claude Code, Cursor, Codex & VS Code. Local Markdown + Git."
-    },
-    {
       "name": "citeproof",
       "source": "./plugins/citeproof",
       "description": "Citation and reference checker: look up every reference in Crossref, OpenAlex and Semantic Scholar, match DOI, title, authors and year, and flag retracted, missing or wrong references. Your manuscript is parsed locally."
