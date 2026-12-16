@@ -10,21 +10,19 @@
 
 本协议适用于 Inkmap（墨图）编辑器插件、命令行工具及其后续更新（下称“本软件”）。安装或使用本软件，即表示你同意本协议。
 
-### 2. 免费功能与免费试用
+### 2. 免费功能
 
-未开通 Pro 时可免费使用内置的示例导图；打开和编辑自己的文档需要 Pro。首次订阅 Pro 的用户可免费试用 7 天：在微信签约自动续费（或在结账页填写银行卡）当天不扣费，7 天后才收取第一笔费用；试用期内取消不产生任何费用。同一账号对本软件只有一次试用。
+未开通 Pro 时可免费使用内置的示例导图；打开和编辑自己的文档需要 Pro。
 
-### 3. Pro 会员（订阅）
+### 3. Pro 会员（一次性终身买断）
 
-Pro 为中国大陆微信支付 ¥19.9 终身买断（一次付费永久有效，购后 7 天内支持无理由自助全额退款），其他地区银行卡连续包年 $19.9 / 年。每期到期自动扣费并续期，可随时取消；取消后可用到已付费周期结束，不再扣费。订阅期间包含后续发布的更新及新增 Pro 功能。
+Pro 为一次性买断终身有效，无自动续费：中国大陆微信支付 ¥19.9，其他地区银行卡 $5（$5.0）。自购买之日起 7 天内支持无理由自助全额退款。包含后续发布的更新及新增 Pro 功能。
 
-权益与订阅者的云帆平台账号绑定。使用同一账号可在本人的设备上恢复权益。软件通过联网验证权益后解锁全部功能。
-
-此前已买断（一次性购买）的用户权益不变，永久有效。通过 Mac App Store 购买的版本仍为 Apple 内购的一次性购买，适用 Apple 的条款。
+权益与购买者的云帆平台账号绑定。使用同一账号可在本人的多台设备、三端桌面客户端与受支持客户端中恢复权益。软件通过联网验证权益后解锁全部功能。通过 Mac App Store 购买的版本为 Apple 内购的一次性购买（中国大陆 ¥19.9 / 其他地区 $5.0），适用 Apple 的条款。
 
 ### 4. 退款
 
-自每一笔扣费（包括试用结束后的首笔和之后每次续费）之日起 7 天内，如对 Pro 不满意，可通过购买渠道联系我们申请该笔费用的全额退款，无需说明理由。退款后对应 Pro 权益会被撤销。
+自购买之日起 7 天内，如对 Pro 不满意，可在软件账号面板内一键发起自助全额退款，或通过购买渠道联系我们申请全额退款，无需说明理由。退款后对应 Pro 权益会被撤销。
 
 ### 5. 隐私
 
@@ -57,21 +55,19 @@ Pro 为中国大陆微信支付 ¥19.9 终身买断（一次付费永久有效�
 
 This agreement covers the Inkmap editor extension, the command-line tool and their future updates (the "Software"). By installing or using the Software you agree to it.
 
-### 2. Free features and free trial
+### 2. Free features
 
-Without Pro you may use the built-in demo map at no cost; opening and editing your own documents requires Pro. A first-time Pro subscriber gets a 7-day free trial: nothing is charged on the day you sign the WeChat Pay auto-renewal contract or enter a card at checkout, and the first payment is taken 7 days later. Cancelling during the trial costs nothing. An account gets one trial of the Software.
+Without Pro you may use the built-in demo map at no cost; opening and editing your own documents requires Pro.
 
-### 3. Pro membership (subscription)
+### 3. Pro membership (one-time lifetime purchase)
 
-Pro is a ¥19.9 one-time lifetime purchase through WeChat Pay in mainland China (with a 7-day self-service full refund), or an auto-renewing $19.9 per year subscription by card elsewhere. It renews and is charged at the end of each period until you cancel. You can cancel at any time; access then lasts to the end of the period already paid for and nothing further is charged. Updates and new Pro features released while you subscribe are included.
+Pro is a one-time lifetime purchase with no recurring subscription: ¥19.9 through WeChat Pay in mainland China, or $5 ($5.0) by card elsewhere, both with a 7-day self-service full refund. Future updates and new Pro features are included.
 
-Pro access is linked to the subscriber's Yunfan account. Use that account to restore access on your own devices. The software verifies access online to unlock all features.
-
-Earlier one-time purchases remain valid forever. The edition bought through the Mac App Store remains a one-time Apple in-app purchase under Apple's terms.
+Pro access is linked to the buyer's Yunfan account. Use that account to restore access on your own devices, the standalone Desktop App, and supported clients. The software verifies access online to unlock all features. The edition bought through the Mac App Store is a one-time Apple in-app purchase (¥19.9 in mainland China / $5.0 elsewhere) under Apple's terms.
 
 ### 4. Refunds
 
-Within 7 days of any charge (the first one after the trial and every renewal) you can ask for a full refund of that charge through the store, no questions asked. The corresponding Pro access is revoked after a refund.
+Within 7 days of purchase you can request a full refund directly in the Software's account panel or through the payment channel, no questions asked. The corresponding Pro access is revoked after a refund.
 
 ### 5. Privacy
 

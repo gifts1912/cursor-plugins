@@ -68,7 +68,7 @@ Optional, **beta** — does the cited work support the sentence that cites it:
   would pop up windows on the user's computer). Never edit, rewrite or add sheets to them: a conclusion found elsewhere (for example an abstract
   from the publisher's site) goes in with `record_manual_review`, then export again.
 - `SCANNED_PDF`: ask for the Word / text version or an OCR'd PDF. `NO_REFERENCES`: ask the user to paste the reference list.
-- If a tool says CiteProof needs Pro, tell the user so with the price it states (¥3.9 / month in mainland China or $19.9 / year elsewhere, with a 7-day free trial for new subscribers), give them the address from its answer and stop. Finished checks can still be
+- If a tool says CiteProof needs Pro, tell the user so with the price it states (¥19.9 lifetime (7-day full refund) in mainland China or $5 lifetime (7-day full refund) elsewhere), give them the address from its answer and stop. Finished checks can still be
   exported with `export_citation_report`.
 
 ## Command line (same steps)
