@@ -9,4 +9,4 @@ Resume the work the user was doing in another coding agent on this project, foll
 3. Call `warmpass_pull` with the same `repoPath` and `excludeHost`, plus the chosen `sessionId` (or `preferredHost` if the user named the agent to continue from, and `focus` if they stated a new goal).
 4. Continue from the returned `<warmpass_handoff>`: keep `<decisions_locked>`, never repeat `<dead_ends_do_not_repeat>`, look only at the files in `<workspace>`, and start at `<next_action>`. If the user's request conflicts with the capsule, follow the user.
 
-Tell the user in one sentence which session you picked up and what you will do first. Do not paste the capsule into the chat. If either tool says the WarmPass trial has ended, tell the user that and stop.
+Tell the user in one sentence which session you picked up and what you will do first. Do not paste the capsule into the chat. If either tool says WarmPass needs Pro, tell the user that (it is a subscription with a 7-day free trial for new subscribers) and stop.

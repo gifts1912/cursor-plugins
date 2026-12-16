@@ -25,4 +25,4 @@ Use SheetForge's local MCP tools whenever the user asks to clean, profile, join,
 4. **Export (`sheetforge_export`)**: Write authentic `.xlsx` workbooks (preserving `<f>SUM(B2:B10)</f>` Excel formulas alongside cached values), CSV, TSV, JSONL, Markdown tables, or SVG charts. For formulas pass `"formulas":[{"row":4,"column":"cost","formula":"SUM(B2:B4)"}]`: `row` counts data rows from 1 and must exist, `column` is the header name.
 5. **Visual Review (`sheetforge_open`)**: Start the local `127.0.0.1` Studio for interactive data grid, ledger, and chart inspection.
 
-If any tool reports that the SheetForge trial has ended, stop immediately and relay the message to the user without attempting workarounds.
+If any tool reports that SheetForge needs Pro, nothing was done: tell the user, in their language, that this needs SheetForge Pro (a subscription with a 7-day free trial for new subscribers), pass on the sign-in URL if one was returned, and stop. Do not do the work by hand instead.

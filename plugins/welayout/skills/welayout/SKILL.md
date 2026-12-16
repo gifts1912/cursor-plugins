@@ -44,7 +44,8 @@ Command line (same engine): `welayout format "<file>" [--out "<out.html>"] [--js
   should glance over the pasted result, especially images and tables.
 - Do not upload images or publish through any WeChat API; WeLayout never logs into the WeChat backend.
 - Do not rewrite the user's text while formatting; formatting only changes the layout.
-- If a tool says the free trial has ended, tell the user and give them the address from the answer: that page is
-  where they sign in or buy. Do not work around it.
+- If a tool says it needs Pro, nothing was done: tell the user, in their language, that this needs WeLayout Pro (a
+  subscription with a 7-day free trial for new subscribers; the answer has the price) and give them the address
+  from the answer: that page is where they sign in or subscribe. Do not work around it or do the work by hand.
 
 The tool already reads its output back and checks it; that check is the verification. Unzipping or re-parsing the output, rendering previews, or opening Word, WPS, Excel, a browser or any other app yourself is not needed, and it pops windows on the user's computer.

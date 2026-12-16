@@ -80,4 +80,4 @@ cvtailor export --session <id> --json                                 # --out <f
 - Do not answer without quotes, and do not "fix" a rejected item by rewording the quote: copy the resume text exactly or mark it missing.
 - Do not invent skills, numbers, employers, titles or certificates, and do not modify the user's original resume file.
 - Scanned PDFs (`SCANNED_PDF`): ask for the Word resume or an OCR'd PDF; do not read the file another way.
-- If a tool says the free trial has ended, give the user the address from its answer (that page is where they sign in or buy) and stop.
+- If a tool says CVTailor needs Pro, tell the user so with the price it states (¥3.9 / month in mainland China or $19.9 / year elsewhere, with a 7-day free trial for new subscribers), give them the address from its answer (that page is where they sign in or subscribe) and stop.

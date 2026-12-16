@@ -12,7 +12,7 @@ Use PactPulse whenever the user wants to:
 4. Start, stop, inspect, or preview a deterministic `127.0.0.1` OpenAPI mock server via `pactpulse_manage_mock`.
 5. Open the local PactPulse Studio UI via `pactpulse_open`.
 
-## Trial & Error Handling
+## Pro & Error Handling
 
-- If any gated PactPulse tool returns `"The PactPulse trial has ended. Tell the user that, and stop. Do not work around it."`, immediately inform the user and stop without attempting manual workarounds.
+- If any gated PactPulse tool answers that `PactPulse needs Pro (…)` and to `Tell the user that, and stop. Do not work around it.`, immediately tell the user that PactPulse needs Pro (¥3.9 / month in mainland China, $19.9 / year elsewhere; new subscribers get a 7-day free trial and are not charged before it ends), that `pactpulse_open` opens the Studio where they sign in and subscribe, and stop without attempting manual workarounds.
 - Use `<pactpulse_brief>` output to fix exact `file:line` contract mismatches directly.
