@@ -1,7 +1,7 @@
 {
   "name": "inkmap",
   "displayName": "Markdown Mindmap · Inkmap",
-  "version": "0.3.45",
+  "version": "0.3.46",
   "description": "Markdown mindmap & Mermaid flowchart: turn AI Markdown (.md) into an editable mind map, outline & logic chart (Markmap alternative), edit tables & diagrams on canvas, and paste images to .assets/. For VS Code, Cursor & Claude, 100% local.",
   "author": {
     "name": "Zhiyuan Vision",
