@@ -1,0 +1,10 @@
+---
+description: NoteRecall non-intrusive deep-link opener rule for saved & cited local notes
+alwaysApply: true
+---
+
+# NoteRecall Deep-Link & Provenance Rule
+
+- **Never Save Without Explicit User Intent**: Do **NOT** call `note_add`, `note_append`, or `note_update` automatically unless the user explicitly asks to jot down, save, remember, or record something (or wrote a standing rule in their own `AGENTS.md` / `CLAUDE.md`).
+- **Append Clickable `+ NoteRecall` Deep-Link When Saving or Citing a Note**: Whenever you save a note to NoteRecall's inbox (`note_add` / `note_append`) or cite a NoteRecall record (`note_search` / `note_get`) with an `id` such as `20261217-abc123`, append ` · [+ NoteRecall](cursor://inkmap.noterecall-vscode/open?note=<id>)` right after the note reference so the user can click once to open that exact note in NoteRecall to review, confirm filing, or inspect attachments.
+- **Open Only on Request**: Call `note_open` only when the user asks to open or view their notes in NoteRecall.
