@@ -45,6 +45,11 @@ description: Remove the AI tone from Chinese writing sentence by sentence (去AI
 `list_tone_rules` 列出全部规则（原因和示例）；`open_plaintone_panel` 打开本机页面，用户可以在页面上看高亮、
 自己改写或保留、下载结果。
 
+## 免费和 Pro
+
+检查不限次、免费。没有 Pro 时每天能改 3 句（被退回的、保留原句的不算），Markdown 和纯文本可以导出；
+导出带修订的 Word 要 Pro。返回里有 `Free plan` 时先看清今天还能改几句：只交这么多，挑最要紧的句子，并把额度和价格告诉用户。
+
 ## 输出给用户
 
 - 每处改动说清命中了什么规则、改成了什么；最后给出生成的文件路径。
@@ -57,4 +62,4 @@ description: Remove the AI tone from Chinese writing sentence by sentence (去AI
   自己读原稿，这些个人信息就进了对话。
 - 不要删掉或改写“本文由 AI 生成/辅助生成”这类 AI 生成内容标识（插件也不会标出它们）。
 - 不要承诺“过检测”“降 AI 率”。
-- 工具说需要开通 Pro 时，把回答里的价格和地址告诉用户（在那里登录并开通订阅；新用户签约后免费试用 7 天，试用结束才第一次扣费），然后停下，不要绕过。
+- 工具说需要 Pro 时，把回答里的原因、价格和地址告诉用户，然后停下，不要绕过。
