@@ -12,7 +12,7 @@
 
 ### 2. 免费功能
 
-未开通 Pro 时可免费使用内置的示例导图；打开和编辑自己的文档需要 Pro。
+未开通 Pro 时可免费使用内置的示例导图，并可免费打开自己的文档 5 次；之后打开和编辑自己的文档需要 Pro。
 
 ### 3. Pro 会员（一次性终身买断）
 
@@ -57,7 +57,7 @@ This agreement covers the Inkmap editor extension, the command-line tool and the
 
 ### 2. Free features
 
-Without Pro you may use the built-in demo map at no cost; opening and editing your own documents requires Pro.
+Without Pro you may use the built-in demo map and open your own documents 5 times at no cost; after that, opening and editing your own documents requires Pro.
 
 ### 3. Pro membership (one-time lifetime purchase)
 

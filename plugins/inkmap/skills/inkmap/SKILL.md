@@ -9,4 +9,4 @@ Use the `inkmap` MCP server (`inkmap_open`) **only when the user explicitly asks
 
 ## Workflow
 1. Call `inkmap_open` with the absolute `path` of the `.md` or `.markmap.md` file (pass `workspace` as the workspace root directory when known; if the user asks to create a new mind map from scratch or from notes, write a clean structured Markdown heading/list file in the workspace first, then call `inkmap_open` on it). If the tool result instructs you to open a local preview URL in the side pane, follow that instruction.
-2. Edits made by the user on the interactive Inkmap canvas (adding/moving/editing nodes, switching layouts/themes, editing Mermaid flowcharts or LaTeX math) are automatically written back to the underlying `.md` file in real time while preserving unmodified Markdown lines byte-for-byte.
+2. Edits made by the user on the interactive Inkmap canvas (adding/moving/editing nodes, switching layouts/themes, editing Mermaid flowcharts or LaTeX math) are automatically written back to the underlying `.md` file in real time while keeping the content that was not edited as it was (list indentation may be made uniform).
