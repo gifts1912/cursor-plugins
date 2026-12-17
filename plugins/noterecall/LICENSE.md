@@ -2,4 +2,4 @@ MIT License
 
 Copyright (c) 2026 Zhiyuan Vision
 
-Permission is hereby granted, free of charge, to any person obtaining a copy of the NoteRecall plugin manifests, skills, and documentation files in this repository to use, copy, modify, merge, publish, and distribute them, subject to the NoteRecall Terms of Service at https://zhiyuanv.com/software.html#privacy.
+Permission is hereby granted, free of charge, to any person obtaining a copy of the NoteHandoff plugin manifests, skills, and documentation files in this repository to use, copy, modify, merge, publish, and distribute them, subject to the NoteHandoff Terms of Service at https://zhiyuanv.com/software.html#privacy.

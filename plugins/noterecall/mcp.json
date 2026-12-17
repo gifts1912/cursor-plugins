@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall-mcp@latest",
+        "ai-notes-agent-task-manager-notehandoff-mcp@latest",
         "mcp"
       ]
     }
