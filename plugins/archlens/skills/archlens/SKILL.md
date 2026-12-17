@@ -13,4 +13,4 @@ Use the `archlens` MCP server tools (`archlens_index`, `archlens_blast_radius`, 
 4. **Onboarding tour (`archlens_onboarding_tour`)**: Generate a 5-step PageRank centrality walkthrough across entrypoints, routes, core engines, persistence, and tests.
 5. **Open Studio (`archlens_open`)**: Start or reuse the local `127.0.0.1` ArchLens Studio so the user can visually inspect the dependency graph and blast cone.
 
-If any tool reports that ArchLens needs Pro, tell the user that, with the price it states (¥3.9 / month in mainland China or $19.9 / year elsewhere, with a 7-day free trial for new subscribers) (along with the Studio URL if provided) and stop without working around it.
+ArchLens is free for the first 5 codebases of the user, without sign-in. If a tool says the free uses are used up, tell the user that, with the price it states (¥19.9 lifetime (7-day full refund) in mainland China or $5 lifetime (7-day full refund) elsewhere) and the Studio URL if provided (that page is where they buy or sign in), and stop without working around it.

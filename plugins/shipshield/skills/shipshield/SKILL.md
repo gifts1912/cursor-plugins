@@ -13,4 +13,4 @@ Use the `shipshield` MCP tools whenever the user asks to audit a repository, che
 4. **`shipshield_export_certificate`**: Generates `.shipshield/certificate.md` and a compact `<shipshield_brief>` summary.
 5. **`shipshield_open`**: Starts or reuses the local `127.0.0.1` ShipShield Studio UI and returns its URL.
 
-If a tool returns the Pro refusal (`ShipShield needs Pro for this: … Nothing was done. Tell the user that, and stop. Do not work around it.`), tell the user, in their language, that this needs ShipShield Pro (a subscription with a 7-day free trial for new subscribers), pass on the sign-in URL if one was returned, and stop immediately without attempting any workaround.
+ShipShield is free for the first 5 codebases of the user, without sign-in. If a tool returns the refusal (`The 5 free uses of ShipShield are used up. … Nothing was done. Tell the user that, and stop. Do not work around it.`), tell the user, in their language, that the free uses are used up and new code needs ShipShield Pro with the price it states, pass on the URL if one was returned (that page is where they buy or sign in), and stop immediately without attempting any workaround.

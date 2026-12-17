@@ -10,13 +10,13 @@
 
 本协议适用于 ClaimDiff 的编辑器扩展、各 agent 平台插件、命令行工具及其后续更新（下称“本软件”）。安装或使用本软件，即表示你同意本协议。
 
-### 2. 免费功能与免费试用
+### 2. 免费功能与免费使用次数
 
-未开通 Pro 时可免费查看内置的交互示例导读；核对自己仓库里的改动需要 Pro。首次订阅 Pro 的用户可免费试用 7 天，可用于个人或商业用途：在微信签约自动续费（或在结账页填写银行卡）当天不扣费，7 天后才收取第一笔费用；试用期内取消不产生任何费用。同一账号对本软件只有一次试用。
+未开通 Pro 时可免费查看内置的交互示例导读，并可免费核对自己仓库里的改动 5 次，无需登录，可用于个人或商业用途；两小时内对同一份改动的操作算同一次。次数用完后，核对新的改动需要 Pro。
 
 ### 3. Pro 会员（订阅）
 
-Pro 是自动续费的订阅：中国大陆通过微信支付连续包月，¥3.9 / 月；其他地区通过银行卡连续包年，$19.9 / 年。每期到期自动扣费并续期，可随时取消；取消后可用到已付费周期结束，不再扣费。订阅期间包含后续发布的更新。
+Pro 为中国大陆微信支付 ¥19.9 终身买断（一次付费永久有效，购后 7 天内支持无理由自助全额退款），其他地区银行卡终身买断 $5（7 天无理由退款）。每期到期自动扣费并续期，可随时取消；取消后可用到已付费周期结束，不再扣费。订阅期间包含后续发布的更新。
 
 权益与订阅者的云帆平台账号绑定。使用同一账号可在各支持的平台和本人的设备上恢复权益，不限制设备数量。软件通过联网验证权益。ClaimDiff 的权益与云帆的其他产品分开。
 
@@ -63,13 +63,13 @@ Pro 是自动续费的订阅：中国大陆通过微信支付连续包月，¥3.
 
 This agreement covers ClaimDiff's editor extension, its plugins for agent platforms, its command-line tool and their future updates (the "Software"). By installing or using the Software you agree to it.
 
-### 2. Free features and free trial
+### 2. Free features and free uses
 
-Without Pro you may view the built-in interactive demo guide at no cost; checking the changes in your own repositories requires Pro. A first-time Pro subscriber gets a 7-day free trial, for personal or commercial work: nothing is charged on the day you sign the WeChat Pay auto-renewal contract or enter a card at checkout, and the first payment is taken 7 days later. Cancelling during the trial costs nothing. An account gets one trial of the Software.
+Without Pro you may view the built-in interactive demo guide at no cost and check the changes in your own repositories 5 times, without signing in, for personal or commercial work; everything done on the same changes within two hours is one use. Once the free uses are used up, checking new changes requires Pro.
 
 ### 3. Pro membership (subscription)
 
-Pro is an auto-renewing subscription: ¥3.9 per month through WeChat Pay in mainland China, $19.9 per year by card elsewhere. It renews and is charged at the end of each period until you cancel. You can cancel at any time; access then lasts to the end of the period already paid for and nothing further is charged. Updates released while you subscribe are included.
+Pro is a ¥19.9 one-time lifetime purchase through WeChat Pay in mainland China (with a 7-day self-service full refund), or an auto-renewing $5 one-time lifetime purchase (with a 7-day self-service full refund) by card elsewhere. It renews and is charged at the end of each period until you cancel. You can cancel at any time; access then lasts to the end of the period already paid for and nothing further is charged. Updates released while you subscribe are included.
 
 Pro access is linked to the subscriber's Yunfan account. Use that account to restore access on any supported platform and on your own devices, with no limit on the number of devices. The Software verifies access online. ClaimDiff access is separate from other Yunfan products.
 

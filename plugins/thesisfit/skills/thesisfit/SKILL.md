@@ -63,4 +63,4 @@ thesisfit refs --file refs.txt --edition 2025 --json
 - Do not write a quote or a reference field you did not copy from the packet. Do not reword a rejected answer to get it through.
 - Do not modify the template or the draft (ThesisFit never does).
 - `.doc` / `.wps` files are refused: ask the user to save them as .docx in Word or WPS first.
-- If a tool says it needs Pro, nothing was done: tell the user, in their language, that this needs ThesisFit Pro (a subscription with a 7-day free trial for new subscribers; the answer has the price), give them the address from the answer (that page is where they sign in or subscribe) and stop. Do not do the work by hand instead.
+- ThesisFit works on 5 of the user's own drafts for free, without sign-in. If a tool says the free uses are used up, nothing was done: tell the user, in their language, that new drafts need ThesisFit Pro (the answer has the price), give them the address from the answer (that page is where they buy or sign in) and stop. Do not do the work by hand instead.

@@ -10,9 +10,9 @@
 
 本协议适用于 WireDag 的编辑器扩展、各 Agent 平台插件、命令行工具及其后续更新（下称“本软件”）。安装或使用本软件，即表示你同意本协议。
 
-### 2. 订阅与免费试用
+### 2. 免费使用次数与购买
 
-本软件的功能需要开通 WireDag Pro 才能使用。Pro 为自动续费订阅：中国大陆为连续包月 ¥3.9 / 月（微信支付），其他地区为连续包年 $19.9 / 年（银行卡）。新用户首次订阅免费试用 7 天：签约（或在结账页填卡）当天不扣费，7 天后才扣首期，试用期内取消不收费；同一产品再次订阅不再有试用。可随时取消，取消后可用到已付费周期结束。此前已买断的用户权益不变，永久有效。
+未开通 Pro 时可免费使用本软件 5 次，无需登录，可用于个人或商业用途；两小时内在同一个工作区目录里的操作算同一次。次数用完后，处理新的试验图需要 WireDag Pro。Pro 为一次买断终身有效：中国大陆为 ¥19.9（微信支付，购后 7 天内无理由全额退款），其他地区为 $5（银行卡，购后 7 天内无理由全额退款），无自动续费。同一云帆账号跨平台、多设备通用。
 
 ### 3. Pro 会员
 
@@ -30,9 +30,9 @@
 
 This Agreement governs the WireDag editor extensions, AI coding agent plugins, CLI daemon, and subsequent updates ("the Software"). By installing or using the Software, you agree to this Agreement.
 
-### 2. Subscription & Free Trial
+### 2. Free Uses & Purchase
 
-The Software's features require WireDag Pro, a subscription that renews automatically: ¥3.9 / month in mainland China (WeChat Pay) or $19.9 / year elsewhere (card). First-time subscribers get a 7-day free trial: you sign the WeChat auto-renewal contract or enter a card, nothing is charged that day, and the first charge comes 7 days later. Cancel during the trial and you pay nothing; a returning subscriber gets no second trial. Cancel any time; access lasts to the end of the paid period. Pro is bound to your Yunfan account and works across supported platforms and your own devices. Earlier one-time purchases remain valid forever.
+Without Pro you may use the Software 5 times at no cost and without signing in, for personal or commercial work; everything done in the same workspace folder within two hours is one use. Once the free uses are used up, working on a new experiment requires WireDag Pro, a one-time lifetime purchase: ¥19.9 in mainland China (WeChat Pay, 7-day full refund) or $5 elsewhere (card, 7-day full refund), with no recurring subscription. Pro is bound to your Yunfan account and works across supported platforms and your own devices.
 
 ### 3. Local-First Data Privacy
 

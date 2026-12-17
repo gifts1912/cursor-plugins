@@ -58,6 +58,6 @@ bidmatch export --review <id> --out "<响应对照表.xlsx>" --json
 - Do not answer without quotes, and do not "fix" a rejected item by rewording the quote: copy the bid text exactly or mark it missing/unclear.
 - Do not modify the tender or bid files.
 - Scanned PDFs (`SCANNED_PDF`): tell the user to run OCR (WPS / Acrobat "text recognition") and try again; do not read the file another way.
-- If a tool says BidMatch needs Pro, tell the user so with the price it states (¥3.9 / month in mainland China or $19.9 / year elsewhere, with a 7-day free trial for new subscribers), give them the address from its answer (that page is where they sign in or subscribe) and stop.
+- BidMatch works on 5 of the user's own tenders for free, without sign-in. If a tool says the free uses are used up, tell the user so with the price it states (¥19.9 lifetime (7-day full refund) in mainland China or $5 lifetime (7-day full refund) elsewhere), give them the address from its answer (that page is where they buy or sign in) and stop.
 
 The tool already reads its output back and checks it; that check is the verification. Unzipping or re-parsing the output, rendering previews, or opening Word, WPS, Excel, a browser or any other app yourself is not needed, and it pops windows on the user's computer.

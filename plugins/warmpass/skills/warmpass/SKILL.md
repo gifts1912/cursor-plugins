@@ -17,7 +17,7 @@ WarmPass rescues interrupted coding or ML experiment sessions from local read-on
      - `1. **[<host>]** (<time ago>, \`#<8-char-id>\`) — <title> · _<top touchedPaths>_`
      - Closing hint: `Reply "接第 1 条继续做：<your next goal>" (or name \`#<8-char-id>\`) to pull that session's capsule.`
    - `warmpass_peek` is strictly read-only and zero-token.
-   - If either tool answers that WarmPass needs Pro (`WarmPass needs Pro for this: … Do not work around it.`), tell the user, in their language, that this needs WarmPass Pro (a subscription with a 7-day free trial for new subscribers) and that nothing was done, then stop. Do not reconstruct the handoff from logs, other tools, or another host.
+   - WarmPass works for 5 handoffs for free, without sign-in (one repository within two hours is one use; `warmpass_peek` never counts). If either tool answers that the free uses are used up (`The 5 free uses of WarmPass are used up. … Do not work around it.`), tell the user, in their language, that new handoffs need WarmPass Pro (a one-time purchase, at the price it states; `warmpass serve` opens the page where they buy or sign in) and that nothing was done, then stop. Do not reconstruct the handoff from logs, other tools, or another host.
 
 2. **Pull Distilled Handoff Capsule (`warmpass_pull`)**:
    - When the user wants to continue work from a previous or parallel agent conversation, call `warmpass_pull` with `repoPath` and `excludeHost`, passing `sessionId` (exact ID or >= 6-char prefix from `candidates[]`) to select a specific parallel session, or `query` / `focus` to auto-select by topic and subdirectory affinity.

@@ -45,5 +45,4 @@ Without MCP, the bundled CLI does the same: `gradenote analyze --file "<sheet>" 
 - Never ask for or guess the real names behind the codes.
 - Tell the teacher that the statistics and comments are a draft to review and edit before use.
 - `.xls` files: ask the teacher to save as `.xlsx` in Excel or WPS first (`UNSUPPORTED`).
-- If a tool says GradeNote needs Pro, tell the user so with the price it states (¥3.9 / month in mainland China or $19.9 / year elsewhere, with a 7-day free trial for new subscribers), give them the address from its answer: that page is where they sign in or
-  subscribe. Do not try other ways around it.
+- GradeNote works on 5 of the teacher's own score sheets (a whole class is one use) for free, without sign-in. If a tool says the free uses are used up, tell the user so with the price it states (¥19.9 lifetime (7-day full refund) in mainland China or $5 lifetime (7-day full refund) elsewhere), give them the address from its answer (that page is where they buy or sign in) and stop. Do not try other ways around it.

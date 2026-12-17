@@ -60,5 +60,5 @@ websites or paid question banks: use only the user's files.
 - Don't paste the bank or the paper into the chat; don't ask for `includeQuestions` (or run the CLI's `read --questions`) and don't open
   the bank file yourself unless the user wants to see the questions. Never repeat phone numbers, ID numbers or e-mail addresses from the bank.
 - Don't promise the paper's real difficulty or that it matches any exam standard.
-- If a tool says ExamPress needs Pro, tell the user so with the price it states (¥19.9 lifetime (7-day full refund) in mainland China or $5 lifetime (7-day full refund) elsewhere), give them the address from its answer (that page is where they sign in or subscribe) and stop.
+- ExamPress works on 5 of the teacher's own question banks for free, without sign-in. If a tool says the free uses are used up, tell the user so with the price it states (¥19.9 lifetime (7-day full refund) in mainland China or $5 lifetime (7-day full refund) elsewhere), give them the address from its answer (that page is where they buy or sign in) and stop.
 - `exampress_open_page` opens the local page where the user can do the same by hand and download the files.

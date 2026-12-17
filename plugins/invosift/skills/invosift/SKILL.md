@@ -45,8 +45,8 @@ do not go through you. InvoSift does **not** verify whether an invoice is genuin
   national VAT invoice verification platform themselves.
 - Do not edit, rename or delete the user's invoice files.
 
-If a tool says InvoSift needs Pro, tell the user the price from its answer (¥3.9 / month in mainland China, $19.9 / year
-elsewhere; new subscribers get a 7-day free trial and are not charged before it ends) and give them the address from
-the answer: that page is where they sign in and subscribe. Do not work around it.
+InvoSift handles 5 of the user's own invoice folders for free, without sign-in. If a tool says the free uses are used up, tell the user
+that new invoice folders need Pro with the price from its answer (¥19.9 lifetime in mainland China, $5 lifetime elsewhere, 7-day full refund)
+and give them the address from the answer: that page is where they buy or sign in. Do not work around it.
 
 The tool already reads its output back and checks it; that check is the verification. Unzipping or re-parsing the output, rendering previews, or opening Word, WPS, Excel, a browser or any other app yourself is not needed, and it pops windows on the user's computer.

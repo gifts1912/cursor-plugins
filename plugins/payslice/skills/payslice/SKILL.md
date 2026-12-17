@@ -48,9 +48,9 @@ ID numbers or amounts — keep it that way: do not open, print or summarize the 
   value — the user must open and save the sheet in Excel/WPS once). Use `ignoreTotalRow` only if the user says the total
   row is not a plain sum.
 - Output folder not empty → ask for a new folder.
-- “PaySlice needs Pro” → tell the user the price in the answer (¥3.9 / month in mainland China, $19.9 / year elsewhere;
-  new subscribers get a 7-day free trial and are not charged before it ends), give them the address in the answer
-  (sign in and subscribe there) and stop.
+- PaySlice works on 5 of the user's own payroll sheets for free, without sign-in. “free uses … are used up” → tell the user so with the
+  price in the answer (¥19.9 lifetime (7-day full refund) in mainland China or $5 lifetime (7-day full refund) elsewhere), give them the address in the answer
+  (they buy or sign in there) and stop.
 
 ## Never
 

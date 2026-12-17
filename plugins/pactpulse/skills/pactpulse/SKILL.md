@@ -14,5 +14,5 @@ Use PactPulse whenever the user wants to:
 
 ## Pro & Error Handling
 
-- If any gated PactPulse tool answers that `PactPulse needs Pro (…)` and to `Tell the user that, and stop. Do not work around it.`, immediately tell the user that PactPulse needs Pro (¥3.9 / month in mainland China, $19.9 / year elsewhere; new subscribers get a 7-day free trial and are not charged before it ends), that `pactpulse_open` opens the Studio where they sign in and subscribe, and stop without attempting manual workarounds.
+- PactPulse works on 5 of the user's own projects for free, without sign-in. If a tool answers that the 5 free uses are used up, tell the user so with the price (¥19.9 lifetime (7-day full refund) in mainland China, $5 lifetime (7-day full refund) elsewhere), say that `pactpulse_open` opens the Studio where they buy or sign in, and stop without attempting manual workarounds.
 - Use `<pactpulse_brief>` output to fix exact `file:line` contract mismatches directly.

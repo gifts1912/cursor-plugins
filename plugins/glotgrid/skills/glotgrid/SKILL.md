@@ -15,7 +15,7 @@ GlotGrid audits localization files across **JSON**, **YAML**, **VS Code `package
    - Findings are relative to the base (source) locale: `baseLocale` and `baseLocaleSource` in the report say which one and how it was chosen. If the user
      or the project (README, i18n config) says another language is the source, call again with `"baseLocale": "<locale>"` and pass the same `baseLocale`
      to `glotgrid_prepare_batch` and `glotgrid_apply_translations`. Never change the source text to match a translation (e.g. `{name}` → `{user}` in the source file).
-   - If any tool responds that GlotGrid needs Pro ("GlotGrid needs Pro: … Tell the user that, and stop. Do not work around it."), tell the user that GlotGrid needs Pro (¥3.9 / month in mainland China or $19.9 / year elsewhere, with a 7-day free trial for new subscribers) and stop immediately without reading or editing locale files manually.
+   - GlotGrid is free for the first 5 projects of the user, without sign-in. If any tool responds that the free uses are used up ("The 5 free uses of GlotGrid are used up. … Tell the user that, and stop. Do not work around it."), tell the user that new projects need GlotGrid Pro (¥19.9 lifetime (7-day full refund) in mainland China or $5 lifetime (7-day full refund) elsewhere) and stop immediately without reading or editing locale files manually.
 
 2. **Scan Hardcoded UI Strings (`glotgrid_scan_hardcoded`)**:
    - Call `glotgrid_scan_hardcoded` with `{ "workspaceDir": "<absolute path>" }` to find unlocalized visible JSX/HTML text and `title`/`placeholder`/`aria-label`/`alt` props with suggested semantic dot-keys.
