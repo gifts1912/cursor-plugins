@@ -1,7 +1,7 @@
 {
   "name": "keepfix",
   "displayName": "AI Refactor & Regression Guard · KeepFix",
-  "version": "0.1.8",
+  "version": "0.1.10",
   "description": "AI refactor & regression guard: stop coding agents deleting old bug fixes in a refactor. Mines surviving Git bugfixes, warns the agent before edits, flags deleted or reordered fixes inline in VS Code, Cursor & Claude Code. 100% local.",
   "author": {
     "name": "Zhiyuan Vision",
@@ -9,7 +9,7 @@
     "url": "https://zhiyuanv.com"
   },
   "homepage": "https://zhiyuanv.com/keepfix.html",
-  "repository": "https://github.com/gifts1912/KeepFix",
+  "repository": "https://github.com/gifts1912/code-refactoring-regression-guardrail-git-bug-fix-keepfix",
   "license": "SEE LICENSE IN LICENSE.md",
   "keywords": [
     "ai refactor",

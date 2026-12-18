@@ -35,4 +35,4 @@ WarmPass rescues interrupted coding or ML experiment sessions from local read-on
 
 ## Documentation & Review Panel
 
-For full documentation, 3-second capsule review UI, and multi-IDE setup guides, visit https://zhiyuanv.com/warmpass.html or https://github.com/gifts1912/WarmPass.
+For full documentation, 3-second capsule review UI, and multi-IDE setup guides, visit https://zhiyuanv.com/warmpass.html or https://github.com/gifts1912/ai-chat-history-resume-session-handoff-claude-code-codex-cursor-warmpass.
