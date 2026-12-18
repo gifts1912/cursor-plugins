@@ -1,7 +1,7 @@
 {
   "name": "warmpass",
   "displayName": "AI Chat History & Session Handoff · WarmPass",
-  "version": "0.1.13",
+  "version": "0.1.14",
   "description": "AI chat history and session handoff for coding agents: resume session context from Claude Code, Codex, Cursor, VS Code or Antigravity, switch agent without pasting transcripts, and keep session memory in a local capsule under 1,500 tokens.",
   "author": {
     "name": "Zhiyuan Vision",
