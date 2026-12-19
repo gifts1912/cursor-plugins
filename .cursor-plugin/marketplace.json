@@ -141,7 +141,7 @@
     {
       "name": "welayout",
       "source": "./plugins/welayout",
-      "description": "WeChat markdown and article format: turn Markdown or Word into WeChat Official Account HTML with inline styles, lists and code the editor keeps, links as notes and a check for stripped markup. Preview, then copy in one click."
+      "description": "WeChat article formatter: convert Word or Markdown to WeChat Official Account HTML with inline styles, highlighted code, lists and tables the editor keeps, links as reference notes, sidebar preview and one-click copy. Runs locally."
     },
     {
       "name": "wiredag",
