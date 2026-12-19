@@ -1,8 +1,8 @@
 {
   "name": "thesisfit",
   "displayName": "Thesis Format & Word Template · ThesisFit",
-  "version": "0.1.6",
-  "description": "Thesis format and Word template fitting: apply your school's thesis template, build the table of contents, chapter headers, figure captions, and format references to GB/T 7714 (2015 or 2025). Your .docx files are processed on your computer.",
+  "version": "0.1.7",
+  "description": "Thesis format and Word template fitting: fit a thesis or dissertation to your school's template, build the table of contents, section page numbers, chapter headers and figure captions, format the bibliography and citations to GB/T 7714.",
   "author": {
     "name": "Zhiyuan Vision",
     "email": "contact@zhiyuanv.com",
