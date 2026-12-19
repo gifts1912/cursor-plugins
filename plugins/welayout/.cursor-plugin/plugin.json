@@ -1,7 +1,7 @@
 {
   "name": "welayout",
   "displayName": "WeChat Markdown & Article Format · WeLayout",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "WeChat markdown and article format: turn Markdown or Word into WeChat Official Account HTML with inline styles, lists and code the editor keeps, links as notes and a check for stripped markup. Preview, then copy in one click.",
   "author": {
     "name": "Zhiyuan Vision",
