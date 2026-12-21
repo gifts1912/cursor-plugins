@@ -1,7 +1,7 @@
 {
   "name": "noterecall",
   "displayName": "AI Notes & Agent Task Manager · NoteHandoff",
-  "version": "0.2.128",
+  "version": "0.2.129",
   "description": "AI Notes & Agent Task Manager for Developers · NoteHandoff: write it down, ask it back, hand it to an agent. Jot down ideas, plans and to-dos; AI files your notes and answers cite their source. To-dos can go to DeepSeek, Claude or Antigravity; notes stay local. Memos, to-do list, reading notes, knowledge base.",
   "author": {
     "name": "Zhiyuan Vision",

@@ -9,11 +9,6 @@
   },
   "plugins": [
     {
-      "name": "aigccheck",
-      "source": "./plugins/aigccheck",
-      "description": "AIGC check and AI detector for Chinese papers: score every thesis paragraph on your computer, see why it reads as AI text, and rewrite it with citations and figures checked. Keeps Word formatting. A local estimate, not an official report."
-    },
-    {
       "name": "archlens",
       "source": "./plugins/archlens",
       "description": "Codebase graph & blast radius: map the dependency graph of TypeScript, JavaScript, Python, Go & Rust repos, run impact analysis before a refactor (callers, routes, tests), find circular dependency cycles and layer violations. 100% local."
@@ -34,19 +29,9 @@
       "description": "Git diff review & split commit: review AI changes by feature across multi-file git diffs, flag claims with no code and silent edits, then commit or revert one feature at a time. AI code review for Cursor, Claude Code & VS Code, 100% local."
     },
     {
-      "name": "copyreg",
-      "source": "./plugins/copyreg",
-      "description": "Software copyright and source code PDF for China copyright registration: turn a repository into the 60-page source document (Word and PDF, 50 lines per page), lay out the user manual, count form characters, check correction risks. Local."
-    },
-    {
       "name": "cvtailor",
       "source": "./plugins/cvtailor",
       "description": "Resume optimizer and JD match: compare your resume with a job description line by line, show the proof for each requirement or mark it missing, and suggest edits that never invent experience, as tracked changes in your Word file."
-    },
-    {
-      "name": "defensedeck",
-      "source": "./plugins/defensedeck",
-      "description": "Thesis defense PPT and slides: turn a thesis (Word) into an editable PowerPoint presentation for a defense, proposal or group meeting, with your school's template, your own figures and tables, and speaker notes. Numbers are checked."
     },
     {
       "name": "domcraft",
@@ -92,11 +77,6 @@
       "name": "pactpulse",
       "source": "./plugins/pactpulse",
       "description": "API contract drift & OpenAPI mock: compare backend routes, OpenAPI 3.x specs and frontend fetch/axios calls for 7 kinds of API mismatch, send .http and SSE requests in a local API client, and run a 127.0.0.1 mock server. 100% local."
-    },
-    {
-      "name": "paperplot",
-      "source": "./plugins/paperplot",
-      "description": "Journal figure and three-line table maker: scientific plots for a thesis or paper from Excel or CSV data (bar chart with error bars, line chart, scatter plot, box plot, heatmap) and Word or LaTeX tables, exact in cm. PDF, TIFF, SVG."
     },
     {
       "name": "payslice",

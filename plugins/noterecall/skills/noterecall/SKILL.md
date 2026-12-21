@@ -47,17 +47,26 @@ Write in the user's language and keep it as short as the content allows. Use **o
 in this conversation. If something was not settled, write that it is open; do not turn a guess into a conclusion.
 One matter, one note. Save it directly without asking first, then show the user what you saved so they can correct it.
 
-## Adding to a note that exists
+## Updating or adding to a note that already exists
 
-When the user wants to continue something they noted before ("补到上次那条", "the result of that test is ..."), or
-when the conclusion you are asked to save is about a matter already in the notes, call `note_search` first. If a
-note on that same matter exists, use `note_append`: it adds a dated update and leaves the note's text alone. `author`
-works as above: what the user just told you ("tickets bought, 70 yuan") is `"user"`, what you worked out is `"agent"`.
+When the user asks to record something about a matter already in their notes, call `note_search` first and choose
+between **merging in place (`note_update`)** and **logging a short checkpoint (`note_append`)**:
 
-## Changing a note
-
-`note_update` replaces the whole text. Use it only when the user asks to change a note: read it with `note_get`,
-then pass the complete new text. The earlier text is kept and the user can restore it in NoteHandoff.
+1. **Merge revisions & settled decisions directly into the note (`note_update` — Living Document first)**:
+   Whenever the new information **changes, supersedes, corrects, or settles** something in an existing note — for
+   example finalizing an open "待定 / TBD" price or quota, revising an architecture/plan section, or whenever the user
+   asks to edit a note — read the full note with `note_get` first and **merge the revision directly into the main text
+   in place with `note_update`** (replacing outdated TBD bullets rather than leaving contradictory stale text at the top
+   and a long appendix at the bottom). Pass the complete updated text and an optional one-line `summary`. NoteHandoff
+   automatically snapshots the earlier version so the user can inspect a visual diff and restore it in one click.
+   *(Exception: if the note holds a masked secret `●●●`, do not call `note_update`; use a short `note_append` instead.)*
+2. **Log pure execution progress ultra-concisely (`note_append`)**:
+   Use `note_append` **only** for chronological checkpoints, test/experiment outcomes, or status updates that do not
+   alter or contradict the note's main text ("补到上次那条", "benchmark finished: 12ms").
+   - If the user dictated exact words (`"tickets bought, 70 yuan"`), pass `author: "user"` verbatim.
+   - If you are writing the update (`author: "agent"`), keep it **strictly 1 to 3 short lines (<= 160 characters)**:
+     lead with the concrete result and key numbers, and **never** dump verbose reasoning, competitor price lists, or
+     multi-section essays into `note_append`.
 
 ## After writing
 
