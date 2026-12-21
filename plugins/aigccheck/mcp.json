@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "aigccheck": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "aigc-check-ai-detector-aigccheck-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

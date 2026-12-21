@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "defensedeck": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "thesis-defense-ppt-defensedeck-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

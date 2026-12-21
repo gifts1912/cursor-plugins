@@ -18,9 +18,10 @@ RedMast 的 MCP 服务名是 `redmast`。它在本机解析草稿、生成 docx�
 ## 排版流程（往返）
 
 1. 调 `analyze_gongwen_draft`，传 `draftPath`（.md/.txt/.docx）或 `draftText`。它返回每段的序号、角色和**打码后的开头片段**（手机号、身份证号、邮箱已替换），不返回全文。
-2. 看标了“需确认”（`needsReview`）的段落，按片段判断角色。可用的角色：`title` 标题、`recipient` 主送机关、`body` 正文、`h1` “一、”、`h2` “（一）”、`h3` “1.”、`h4` “（1）”、`attachmentNote` 附件说明、`signature` 发文机关署名、`date` 成文日期、`note` 附注、`cc` 抄送、`printLine` 印发机关和日期、`issuerMark`、`docNumber`、`ignore`（不排入）。
+2. 看标了“需确认”（`needsReview`）的段落，按片段判断角色。可用的角色：`title` 标题、`recipient` 主送机关、`body` 正文、`h1` “一、”、`h2` “（一）”、`h3` “1.”、`h4` “（1）”、`attachmentNote` 附件说明、`signature` 发文机关署名、`date` 成文日期、`note` 附注、`attachmentLabel` 附件标记（“附件1”）、`attachmentTitle` 附件标题（或随文印发的文件标题）、`cc` 抄送、`printLine` 印发机关和日期、`issuerMark`、`docNumber`、`ignore`（不排入）。
 3. 调 `format_gongwen`：
    - `elements`：用户告诉你的发文机关标志、发文字号、签发人、主送机关、署名、成文日期、抄送、印发机关等。**只填用户给的或草稿里有的，不要编造。** 是否盖章用 `sealed`。
+     联合行文：`issuerMark` 和 `signature` 一行一个机关（主办机关在前），`signer` 里几个姓名用顿号隔开。长标题会自动按词意回行，用户要自己定时在 `title` 里换行。
    - `roles`：你的判断，格式 `[{ "index": 3, "role": "title", "quote": "关于开展…的通知" }]`。`quote` 必须是那一段片段里**逐字照抄**的至少 4 个字。
    - 有单位模板时传 `template`，发文序号传 `docSeq: { seq: 7 }`。
 4. 插件逐字核对 `quote`，对不上的判断不采用，在回复的“未采用的角色判断”里列出。被退回时：重新看片段，抄准原文再调一次；仍拿不准就问用户，不要猜。

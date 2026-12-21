@@ -8,7 +8,7 @@ description: Lay out a Markdown or Word (.docx) article for the WeChat Official 
 WeLayout turns a Markdown or Word draft into HTML the WeChat Official Account editor keeps: every style inline,
 no class/id/`<style>`, lists written as marked paragraphs (the editor rewrites `ul/li`), code blocks with
 non-breaking spaces and `<br>`, inline code as a styled `<span>`, quotes as bordered `<section>`s, outside links
-turned into numbered reference notes (a bare URL typed in the text stays as visible text and is not repeated as a note), and local images replaced by numbered "upload here" boxes.
+turned into numbered reference notes (a bare URL typed in the text stays as visible text and is not repeated as a note), local images replaced by numbered "upload here" boxes, and formulas (LaTeX in Markdown, equations in Word) as inline graphics.
 
 **Formatting is deterministic and runs on the user's computer. It does not need a model and the article is not sent
 to one**: do not paste the article into the chat, and do not ask for `includeHtml` unless the user wants the HTML
@@ -29,9 +29,9 @@ in the conversation.
    can insert outside links, `localImages: "embed"` only if the user asks for images inlined as data URLs.
 2. Report to the user, from the tool's answer, without inventing anything:
    - the output path, and that they can open it in a browser, select all, copy and paste;
-   - **every image to upload** with its number and path (the pasted article has a placeholder "【图N】请在这里上传图片" at each spot);
+   - **every image to upload** with its number and path (the pasted article has a placeholder "【图N】请在这里上传图片", or "[Image N]" in an English article, at each spot);
    - outside links that became reference notes;
-   - every warning (`docx-textbox`, `docx-equation`, `image-missing`, `title-too-long`, …) in plain words.
+   - every warning (`bad-formula`, `docx-equation`, `diagram-code`, `image-missing`, `title-too-long`, …) in plain words.
 3. If the user wants to see it or copy with one click, call `welayout_open_preview` with the same `filePath`
    and give them the URL. The page has a phone-width preview and a "复制到公众号" button that copies the article as HTML.
 4. To check HTML from elsewhere, call `welayout_check_html` with `html` or `filePath` and list each problem with its fix.

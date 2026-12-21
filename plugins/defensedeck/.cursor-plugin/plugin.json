@@ -1,0 +1,43 @@
+{
+  "name": "defensedeck",
+  "displayName": "Thesis Defense PPT & Slides · DefenseDeck",
+  "version": "0.1.0",
+  "description": "Thesis defense PPT and slides: turn a thesis (Word) into an editable PowerPoint presentation for a defense, proposal or group meeting, with your school's template, your own figures and tables, and speaker notes. Numbers are checked.",
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/defensedeck.html",
+  "license": "MIT",
+  "keywords": [
+    "论文答辩PPT",
+    "答辩PPT",
+    "开题报告PPT",
+    "论文转PPT",
+    "毕业答辩",
+    "开题报告",
+    "组会汇报",
+    "学术PPT",
+    "thesis defense",
+    "thesis defense ppt",
+    "slides",
+    "powerpoint",
+    "pptx",
+    "presentation",
+    "academic slides",
+    "ppt",
+    "thesis",
+    "dissertation",
+    "speaker notes",
+    "group meeting",
+    "research presentation",
+    "deepseek",
+    "mcp",
+    "defensedeck"
+  ],
+  "skills": "./skills",
+  "repository": "https://github.com/gifts1912/thesis-defense-ppt-defensedeck",
+  "mcpServers": "./mcp.json",
+  "logo": "assets/logo.png"
+}

@@ -1,6 +1,6 @@
 ---
 name: gradenote
-description: Analyze a class score sheet and write end-of-term student comments with GradeNote. Use when a teacher asks for grade statistics (均分、优秀率、及格率、低分率、一分三率、分数段、标准差、进退步) from an .xlsx / .csv score sheet with one or more exams, or for 期末评语 / 学生评语 / report-card comments for every student.
+description: Analyze a class score sheet and write end-of-term student comments with GradeNote. Use when a teacher asks for grade statistics (均分、优秀率、及格率、低分率、一分三率、分数段、标准差、进退步) from an .xlsx / .xls / .csv score sheet with one or more exams, or for 期末评语 / 学生评语 / report-card comments for every student.
 ---
 
 # GradeNote：成绩分析与期末评语
@@ -13,17 +13,21 @@ and puts the real names back only when it writes the file. GradeNote never calls
 
 ## Round trip (MCP server `gradenote`)
 
-1. `analyze_grades` with `file_path` (absolute path to .xlsx or .csv). Options: `stage` (`compulsory` default, or `high`),
+1. `analyze_grades` with `file_path` (absolute path to .xlsx, .xls or .csv). Options: `stage` (`compulsory` default, or `high`),
    `show_ranks` (senior high only), `full_marks` (e.g. `{"语文":120}`), `lines` (cut-offs as % of full marks, default 85/70/60/40),
-   `sheets`. It writes `<sheet>-成绩分析.xlsx` next to the score sheet and returns a `session_id`.
+   `sheets`, `exam_order` (exam names, earliest first), `class_name` (when one sheet holds several classes), `language` (`zh` / `en`, default follows the sheet). It writes `<sheet>-成绩分析.xlsx` next to the score sheet and returns a `session_id`.
    Report its numbers as they are; do not recompute or round them differently.
+   With two or more exams, tell the teacher which two were compared and which came first (`summary.progress`). If the answer says
+   the order is unknown (`orderUnknown`), ask the teacher, then analyze again with `exam_order` before writing any comment. Never guess the order.
 2. `get_comment_cards` with the `session_id` (optional `limit`, `min_chars`, `max_chars`, `tone` warm / plain / firm).
 3. For each card write one object `{"code":"学生07","comment":"…","basis":["F2","K1"]}`:
    - Chinese, to the student (“你”), from the class teacher. For the name write the code in brackets: `〔学生07〕同学`.
+     For an English score sheet the cards are in English and the codes look like `Student07`: write English, `〔Student07〕, …`.
    - Use only that card's facts; `basis` lists the fact ids you used (at least one; at least one `K` id if the card has keywords).
      If a fact in `basis` is about a subject, name the subject.
-   - No ranks or places (名次、排名、第几名), no scores, no comparison with classmates, nothing that contradicts the card, no insults.
-   - Make each comment its own: one too similar to an accepted comment (character-bigram Jaccard ≥ 0.5) is rejected.
+   - No ranks or places (名次、排名、第几名), no scores, no comparison with classmates, nothing that contradicts the card, no insults,
+     no placeholders such as XX, and do not call a weak subject a strength.
+   - Make each comment its own: a stock sentence already used for three students is rejected, and one too similar to an accepted comment (character-bigram Jaccard ≥ 0.5) is rejected.
 4. `submit_comments` with the `session_id` and the array. Rejected students come back in the next `get_comment_cards`
    with the reasons; rewrite only those and submit again until nothing is open.
 5. `export_comments` (`format` docx / xlsx / both; `into_source: true` also writes a copy of the .xlsx with a 期末评语 column).
@@ -44,5 +48,6 @@ Without MCP, the bundled CLI does the same: `gradenote analyze --file "<sheet>" 
   daily exams are graded by level and results are not ranked or published. Do not work around `RANKS_NOT_ALLOWED`.
 - Never ask for or guess the real names behind the codes.
 - Tell the teacher that the statistics and comments are a draft to review and edit before use.
-- `.xls` files: ask the teacher to save as `.xlsx` in Excel or WPS first (`UNSUPPORTED`).
+- `.xls` files are read directly. Password-protected or very old files answer `UNSUPPORTED`, empty or renamed ones `BAD_FILE`: ask the teacher to save them as `.xlsx` in Excel or WPS first. Writing comments back into a copy of the sheet needs `.xlsx`.
+- Pass on what the answer says it skipped or assumed (full marks, rank columns, several classes); if it is wrong, analyze again with `full_marks`, `sheets`, `exam_order` or `class_name`.
 - GradeNote works on 5 of the teacher's own score sheets (a whole class is one use) for free, without sign-in. If a tool says the free uses are used up, tell the user so with the price it states (¥19.9 lifetime (7-day full refund) in mainland China or $5 lifetime (7-day full refund) elsewhere), give them the address from its answer (that page is where they buy or sign in) and stop. Do not try other ways around it.

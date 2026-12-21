@@ -1,24 +1,25 @@
 ---
 name: proofstage
-description: Visual regression diffing (pure-TS PNG YIQ + bounding boxes), YAML/JSON user-journey to Playwright .spec.ts compilation, DOM selector healing against updated HTML, and failure trace root-cause correlation. Use whenever the user asks to compare UI screenshots, write or fix Playwright E2E tests, heal broken selectors, or generate a PR acceptance proof.
+description: Compare UI screenshots (changed areas boxed, font smoothing ignored, areas can be left out), turn YAML/JSON user steps into Playwright .spec.ts tests, repair broken selectors against new HTML, and find why a Playwright test failed from its trace.zip or a HAR file. Use whenever the user asks to compare UI screenshots, write or fix Playwright E2E tests, heal broken selectors, explain a failed E2E run, or generate a PR acceptance proof.
 ---
 
 # Visual Regression & E2E Testing · ProofStage
 
-ProofStage turns visual regression checks, E2E user journeys, DOM selector repairs, and runtime failure traces into deterministic local engineering proofs — 100% offline on Node.js >= 24 with zero cloud screenshot uploads or LLM calls.
+ProofStage does this on the user's computer (Node.js >= 24), without uploads or LLM calls. Give files by path; do not paste Base64.
 
 ## Workflow
 
-1. **Visual Regression Diff (`proofstage_compare_visual`)**:
-   - Call `proofstage_compare_visual` with `baselineBase64`/`baselinePath` and `candidateBase64`/`candidatePath` to decode PNGs in pure TypeScript (all 5 scanline filters), compute perceptual NTSC YIQ pixel differences with anti-aliasing tolerance, cluster diffs into `regions[]` bounding boxes, and generate a heatmap PNG.
-2. **Compile User Journey (`proofstage_compile_journey`)**:
-   - Call `proofstage_compile_journey` with a declarative YAML or JSON `journey` (`goto`, `click`, `fill`, `expectVisible`, `expectText`, `screenshot`) to emit a resilient Playwright `.spec.ts` preferring `getByRole`, `getByLabel`, and `getByTestId`.
-3. **Heal Broken Selectors (`proofstage_heal_selectors`)**:
-   - Call `proofstage_heal_selectors` with updated `html` and `brokenSelectors[]` to match broken CSS/test selectors against the new DOM via weighted role/label/text/`data-testid`/`id`/token similarity scoring.
-4. **Generate PR Acceptance Proof (`proofstage_generate_proof`)**:
-   - Call `proofstage_generate_proof` combining visual diff, journey compilation, healed selectors, and E2E failure trace events (`consoleErrors`, `pageErrors`, `networkEvents`) to pinpoint the root-cause step and produce `.proofstage/proof.md` + `<proofstage_ticket>`.
-5. **Open Visual QA Studio (`proofstage_open`)**:
-   - Call `proofstage_open` to start or reuse the local `127.0.0.1` Studio with side-by-side screenshot bounding-box overlay, journey compiler, selector healer, and trace timeline (or when the user wants to buy Pro or sign in).
+1. **Compare screenshots (`proofstage_compare_visual`)**: pass `baselinePath` and `candidatePath`. Read `regions[]` (x, y, width, height, severity). If something changes on every run (clock, ad, avatar), pass `ignoreRegions` instead of raising the threshold. Pass `heatmapPath` to save the diff image for the user; ask for `includeHeatmap` only when you need the image itself.
+2. **Turn steps into a test (`proofstage_compile_journey`)**: pass a YAML or JSON `journey`. Actions: `goto`, `click`, `dblclick`, `hover`, `fill`, `select`, `check`, `uncheck`, `upload`, `press`, `waitFor`, `expectVisible`, `expectHidden`, `expectText`, `expectValue`, `expectUrl`, `screenshot`. Read `warnings[]` and fix the steps they name.
+3. **Repair selectors (`proofstage_heal_selectors`)**: pass the current `html` and `brokenSelectors[]`. Pass `previousHtml` (the page before the change, for example from git or an old trace) whenever you can get it: results are far more accurate. Statuses:
+   - `healed`: use `bestMatch.locator`.
+   - `ambiguous`: do not replace on your own; show the candidates to the user or look for more evidence.
+   - `not_found`: the element is probably gone.
+   - `still_works`: the selector is fine; the test failed for another reason, so go to step 4.
+4. **Find why a test failed (`proofstage_generate_proof`)**: pass `tracePath` with Playwright's `trace.zip` (run with `--trace on`, look in `test-results/`) or a HAR file. It names the request, page error or console error and the step it came from. Add the screenshots, journey and selectors to get one report. `writeReport` saves `.proofstage/proof.md` with its images.
+5. **Open the Studio (`proofstage_open`)**: when the user wants to look for themselves, use the before/after slider, buy Pro or sign in.
+
+From a terminal: `proofstage compare|compile|heal|proof`, with `--ignore x,y,w,h`, `--out`, `--previous-html`, `--trace`, `--json`.
 
 ## Pro Enforcement
 

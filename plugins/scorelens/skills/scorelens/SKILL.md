@@ -17,7 +17,7 @@ description: Grade Shenlun (申论) short answers by scoring points (申论批�
 
 ## 往返流程
 
-1. **`start_grading`**：`question`（题目原文，含分值和字数要求）、`materials_path` 或 `materials_text`、`answer_path` 或 `answer_text`。
+1. **`start_grading`**：`question`（题目原文，含分值和字数要求；整卷材料里带着题目时，写“第2题”就用材料里的第 2 题）、`materials_path` 或 `materials_text`、`answer_path` 或 `answer_text`。
    插件判断题型和字数要求，只交题干点名的资料，返回 `session_id`、格式检查和材料段落（`M001`…，姓名、准考证号、手机号已换成 〔姓名1〕 这类代号）。
    先把格式检查的结果告诉用户。材料很长时用 `get_materials` 取下一页。没给题目时错误里会列出材料里找到的题，让用户选一道。
 2. **抽采分点**：只从材料里抽，按阅卷的习惯拆成短语（一般 4–12 条）。每条：

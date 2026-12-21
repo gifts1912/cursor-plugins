@@ -11,11 +11,17 @@ SchemaDock turns database schemas and migrations into verifiable local engineeri
 
 1. **Inspect Schema & ER Graph (`schemadock_inspect`)**:
    - Call `schemadock_inspect` with `repoPath` (or inline `content` + `fileName`) to parse SQLite/PostgreSQL/MySQL DDL (`.sql`), Prisma (`schema.prisma`), or Drizzle ORM (`.ts`) tables, columns, PK/FK constraints, indexes, and relation edges.
+   - Large schemas come back as an outline; call again with `tables: [...]` for the tables you need. `format: "mermaid"` returns a diagram you can show the user.
+   - Pass on every entry in `warnings`.
 2. **Audit Migration Safety (`schemadock_audit_migration`)**:
-   - Before applying any DDL/DML migration, call `schemadock_audit_migration` with `migrationSql` and optional `currentSchema`.
-   - Flag and remediate `INVALID_SQL` (the statement will not run at all), `DROP_TABLE`, `DROP_COLUMN`, `TYPE_NARROWING`, `NOT_NULL_WITHOUT_DEFAULT`, `UNINDEXED_FOREIGN_KEY`, and `UNBOUNDED_UPDATE_DELETE` using the returned expand-and-contract steps.
+   - Before applying any DDL/DML migration, call `schemadock_audit_migration` with `migrationSql`, plus `repoPath` (or `currentSchema`) so types, sizes and indexes are known. Set `dialect` when you know the database (`postgres`, `mysql`, `sqlite`): the rules differ. Set `locale` to the user's language.
+   - `INVALID_SQL`, `DROP_TABLE`, `DROP_SCHEMA`, `DROP_COLUMN`, `UNBOUNDED_UPDATE_DELETE`: fails to run or loses data.
+   - `RENAME_TABLE`, `RENAME_COLUMN`, `TYPE_NARROWING`, `NOT_NULL_WITHOUT_DEFAULT`: breaks running app versions or existing rows.
+   - `TABLE_REWRITE`, `CONSTRAINT_LOCKS_TABLE`, `INDEX_WITHOUT_CONCURRENTLY`, `CONCURRENTLY_IN_TRANSACTION`, `UNINDEXED_FOREIGN_KEY`: locks, long rewrites and slow deletes.
+   - Report each finding with its line, and use the returned `suggestionSql` and steps.
 3. **Dry-Run SQL in Savepoint Sandbox (`schemadock_dryrun_sql`)**:
-   - Call `schemadock_dryrun_sql` with `schemaSql` and `candidateSql` to run statements inside `SAVEPOINT schemadock_dryrun ... ROLLBACK TO schemadock_dryrun`, inspecting `affectedRows`, before/after `rowDiffs`, and `EXPLAIN QUERY PLAN` full-scan warnings.
+   - Call `schemadock_dryrun_sql` with `schemaSql` and `candidateSql` to run statements inside `SAVEPOINT schemadock_dryrun ... ROLLBACK TO schemadock_dryrun`, inspecting `affectedRows`, before/after `rowDiffs`, `cascadedRows`, and `EXPLAIN QUERY PLAN` full-scan warnings.
+   - The sandbox is SQLite. Pass on every entry in `notes`: it says what was translated or left out for PostgreSQL and MySQL.
 4. **Generate FK-Topological Seed Data (`schemadock_generate_seed`)**:
    - Call `schemadock_generate_seed` with `content` or `repoPath` (`locale: "zh" | "en"`) to emit parent-first `INSERT` SQL or JSON fixtures.
 5. **Open Visual Studio (`schemadock_open`)**:

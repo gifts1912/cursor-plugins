@@ -14,6 +14,7 @@ ID numbers or amounts — keep it that way: do not open, print or summarize the 
    It returns only the structure: suggested `headerRowsText` (for example `1-3` = title row + two-level header),
    column labels with roles (`name`, `email`, `id`, `employeeNo`, `[amount]`), employee count, total row, skipped rows,
    warnings (formulas without saved values, hidden rows, ID numbers stored as numbers…).
+   Columns marked `[not in payslips]` are hidden in the sheet or sit beside the table: they are left out of every payslip. Tell the user.
    No real file yet? `create_sample_payroll` writes a fictional one.
 2. **Ask the user to confirm**, in one short message: the header rows, the employee count, the name and email columns,
    and which password rule to use (recommend `random`; use `id-last6` when they asked for 身份证号后六位).
@@ -25,7 +26,8 @@ ID numbers or amounts — keep it that way: do not open, print or summarize the 
 3. **`split_payroll`** with `headerRows` = the confirmed range, `password`, and a new `outDir`.
    Password rules: `random` (one random password per person, written to a separate list outside `outDir`),
    `id-last6`, `last:<column label>:<n>`, `column:<column label>`, `none`. Optional: `period` (e.g. `2026年11月`),
-   `subject` / `body` templates with `{姓名}` `{月份}` `{密码提示}`, `from`.
+   `subject` / `body` templates with `{姓名}` `{月份}` `{密码提示}`, `from`,
+   `language: "en"` for English file names and email text.
 4. **Report** what came back: number of payslips and drafts, whether all checks passed, where the folder and the
    password list are. The per-column totals are in `核对结果.txt` in the output folder; point the user to it.
    Before answering, `split_payroll` has already decrypted and re-opened every payslip and compared it cell by cell
@@ -47,6 +49,8 @@ ID numbers or amounts — keep it that way: do not open, print or summarize the 
 - “核对没通过，没有输出任何文件” → nothing was written. Relay the reasons (headcount, totals, a formula without a saved
   value — the user must open and save the sheet in Excel/WPS once). Use `ignoreTotalRow` only if the user says the total
   row is not a plain sum.
+- The sheet itself has an open password → never ask for it in the chat: the user opens the PaySlice page (`open_payslice`),
+  chooses the sheet and types the password there.
 - Output folder not empty → ask for a new folder.
 - PaySlice works on 5 of the user's own payroll sheets for free, without sign-in. “free uses … are used up” → tell the user so with the
   price in the answer (¥19.9 lifetime (7-day full refund) in mainland China or $5 lifetime (7-day full refund) elsewhere), give them the address in the answer

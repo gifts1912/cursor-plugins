@@ -10,6 +10,9 @@ skills and certificates), finds candidate resume paragraphs for each requirement
 files word for word. **You** extract the requirements, judge each one and suggest edits; CVTailor never calls a model itself.
 Before anything reaches you, the name, phone, e-mail, ID number, address, birthday, WeChat/QQ and profile links are replaced by
 tokens such as `〔姓名1〕`; copy those tokens as they are. They are restored only when CVTailor writes the Word files.
+Detection is rule-based and may miss something: do not promise the user that all personal data is masked, and do not repeat any you notice.
+The user can check the masked text on the local page ("查看交给模型的文字"). File names are masked too: answers say `简历.docx` and
+`〔简历所在文件夹〕/〔简历文件名〕-岗位对照表.docx`, where 〔简历文件名〕 is the resume's own file name without its extension.
 
 ## When to use
 
@@ -37,11 +40,12 @@ tokens such as `〔姓名1〕`; copy those tokens as they are. They are restored
    Call `submit_resume_edits`: `{"block":"P12","text":"whole rewritten paragraph","sources":["P12"],"requirements":["Q3"]}` or
    `{"after":"P12","text":"new line"}`.
    - Only reorganise facts already in the source paragraphs: result first, the JD's words for the same thing, less filler.
-   - Every number, skill, tool, certificate and company / product name must already be in the sources; CVTailor rejects edits
-     that add any. Where the JD needs a fact the resume lacks, write `[待补充：what to add]` — never invent it.
+   - Every number (also 三成, 翻倍, 十余人, 零故障), skill, tool, certificate, company / product name, degree, award, job title and ranking
+     must already be in the sources; CVTailor rejects edits that add any. The same number written another way is fine (30% = 三成). Where the JD needs a fact the resume lacks, write `[待补充：what to add]` (English resume: `[To add: …]`) — never invent it.
    - Do not upgrade the role (参与 → 主导) and do not edit headings or the contact line.
    If the user only wants the match / comparison table (no rewritten resume), skip the edits and export with `table_only: true`
-   (command line: `--table-only`): only `<简历>-岗位对照表.docx` is written.
+   (command line: `--table-only`): only `<简历>-岗位对照表.docx` is written
+   (English job and resume: `<resume>-job-match-table.docx`, and `<resume>-CVTailor-edits.docx` for the edited copy).
 5. `export_tailored_resume` writes two Word files next to the resume (or `output_dir`) and reads them back; it works as soon as the
    verdicts are in, also when the user only wants the evidence table and no edits (the resume copy then has no changes):
    `<简历>-CVTailor修订.docx` — for a .docx resume, a copy of the user's file with every accepted edit as a tracked change
@@ -72,8 +76,8 @@ cvtailor export --session <id> --json                                 # --out <f
   example from their real experience), each with where it is in the resume. Then the edits and the file paths.
 - The match score is for reference only (formula in the report). Never promise the resume will pass an ATS or get an interview.
 - List every `[待补充：…]` placeholder: the user fills it in with real experience or deletes it.
-- Paragraphs in text boxes, fields, hyperlinks or with existing tracked changes are not rewritten in the Word file; CVTailor lists
-  them as "edit by hand".
+- Text in text boxes, tables and hyperlinks is edited like any other text. Fields, equations, locked content controls and paragraphs
+  that already have tracked changes are not rewritten; CVTailor lists them as "edit by hand".
 
 ## Do not
 

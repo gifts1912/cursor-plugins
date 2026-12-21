@@ -9,6 +9,11 @@
   },
   "plugins": [
     {
+      "name": "aigccheck",
+      "source": "./plugins/aigccheck",
+      "description": "AIGC check and AI detector for Chinese papers: score every thesis paragraph on your computer, see why it reads as AI text, and rewrite it with citations and figures checked. Keeps Word formatting. A local estimate, not an official report."
+    },
+    {
       "name": "archlens",
       "source": "./plugins/archlens",
       "description": "Codebase graph & blast radius: map the dependency graph of TypeScript, JavaScript, Python, Go & Rust repos, run impact analysis before a refactor (callers, routes, tests), find circular dependency cycles and layer violations. 100% local."
@@ -16,7 +21,7 @@
     {
       "name": "bidmatch",
       "source": "./plugins/bidmatch",
-      "description": "Tender compliance and bid checker: extract starred mandatory clauses, qualification and scoring items from a tender, find each response in your bid with page or section refs, and flag omissions and deviations. Parsed locally."
+      "description": "Tender compliance and bid checker for Chinese-language tenders: extract starred mandatory clauses, qualification and scoring items, find each response in your bid with page or section refs, and flag omissions and deviations. Parsed locally."
     },
     {
       "name": "citeproof",
@@ -29,9 +34,19 @@
       "description": "Git diff review & split commit: review AI changes by feature across multi-file git diffs, flag claims with no code and silent edits, then commit or revert one feature at a time. AI code review for Cursor, Claude Code & VS Code, 100% local."
     },
     {
+      "name": "copyreg",
+      "source": "./plugins/copyreg",
+      "description": "Software copyright and source code PDF for China copyright registration: turn a repository into the 60-page source document (Word and PDF, 50 lines per page), lay out the user manual, count form characters, check correction risks. Local."
+    },
+    {
       "name": "cvtailor",
       "source": "./plugins/cvtailor",
-      "description": "Resume optimizer and JD match: compare your resume with a job description line by line, show the proof for each requirement or mark it missing, and suggest edits that never invent experience, as tracked changes in your Word file."
+      "description": "Resume optimizer and JD match: check your resume against a job description line by line, see proof or gaps, and get edits as tracked changes in your Word file."
+    },
+    {
+      "name": "defensedeck",
+      "source": "./plugins/defensedeck",
+      "description": "Thesis defense PPT and slides: turn a thesis (Word) into an editable PowerPoint presentation for a defense, proposal or group meeting, with your school's template, your own figures and tables, and speaker notes. Numbers are checked."
     },
     {
       "name": "domcraft",
@@ -79,6 +94,11 @@
       "description": "API contract drift & OpenAPI mock: compare backend routes, OpenAPI 3.x specs and frontend fetch/axios calls for 7 kinds of API mismatch, send .http and SSE requests in a local API client, and run a 127.0.0.1 mock server. 100% local."
     },
     {
+      "name": "paperplot",
+      "source": "./plugins/paperplot",
+      "description": "Journal figure and three-line table maker: scientific plots for a thesis or paper from Excel or CSV data (bar chart with error bars, line chart, scatter plot, box plot, heatmap) and Word or LaTeX tables, exact in cm. PDF, TIFF, SVG."
+    },
+    {
       "name": "payslice",
       "source": "./plugins/payslice",
       "description": "Payslip generator and payroll split: split a payroll sheet into one payslip per employee, protect each with its own password, draft one email per person, and check headcount and totals. Salary data stays local, never sent to the AI."
@@ -116,7 +136,7 @@
     {
       "name": "shipshield",
       "source": "./plugins/shipshield",
-      "description": "Secret scan and SBOM license check: flag leaked API keys (redacted), slopsquatting and typosquatting packages, CWE SAST issues and GPL risks; export a CycloneDX SBOM. Local secret scanner and code security for Cursor, Claude Code, VS Code."
+      "description": "Secret scan and SBOM license check: find leaked API keys (git history too), typosquatting and suspected slopsquatting packages, CWE SAST issues and GPL risks; export a CycloneDX SBOM. Local code security for Cursor, Claude Code, VS Code."
     },
     {
       "name": "thesisfit",

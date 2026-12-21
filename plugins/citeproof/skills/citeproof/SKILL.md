@@ -6,7 +6,7 @@ description: Check the references / bibliography of a paper, thesis or report wi
 # CiteProof：参考文献逐条核验
 
 CiteProof reads the manuscript **on this computer**, finds the reference list (GB/T 7714, APA, IEEE, author-date, BibTeX),
-and looks every entry up in public libraries: Crossref first, then OpenAlex and Semantic Scholar (and doi.org for DOIs that
+and looks every entry up in public libraries: Crossref first, then DataCite, OpenAlex and Semantic Scholar (and doi.org for DOIs that
 resolve nowhere). Only the reference details (title, authors, year, DOI) are sent. It compares DOI, title, first author, year
 and journal field by field and reads Crossref's retraction data (which includes Retraction Watch). **CiteProof never calls a
 model itself**; you only step in for entries it cannot split and for the optional support check, and it verifies your

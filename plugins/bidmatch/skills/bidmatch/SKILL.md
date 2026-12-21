@@ -1,6 +1,6 @@
 ---
 name: bidmatch
-description: Check a bid / proposal (投标文件) against its tender / RFP (招标文件) before submission with BidMatch. Use when the user asks to check a bid for missed ★ mandatory clauses, qualification items, negative deviations or invalid-bid (废标) risks, to build a clause-by-clause response or deviation table (响应对照表、偏离表), or to list the requirements of a tender. Works on .pdf (with a text layer), .docx, .txt and .md.
+description: Check a bid / proposal (投标文件) against its tender / RFP (招标文件) before submission with BidMatch. Use when the user asks to check a bid for missed ★ mandatory clauses, qualification items, negative deviations or invalid-bid (废标) risks, to build a clause-by-clause response or deviation table (响应对照表、偏离表), or to list the requirements of a tender. Works on .pdf (with a text layer), .docx, .doc, .txt and .md.
 ---
 
 # BidMatch：标书逐条响应核对
@@ -31,7 +31,7 @@ addresses, account numbers and labelled personal names replaced by tokens such a
 3. `submit_bid_verdicts` with the `review_id` and the answers. BidMatch looks up every quote in the bid. A quote it cannot find
    (or one taken from the tender) is **rejected as evidence mismatch** and the item stays open. When a responded item's quote lacks a
    number from the requirement, it adds a reminder.
-4. `get_review_batch` gives the next items and the rejected ones; repeat 2–3 until nothing is open.
+4. `get_review_batch` gives the next items and the rejected ones, mandatory (★) and qualification items first; repeat 2–3 until nothing is open.
 5. `export_response_table` writes one .xlsx (response table, high-risk list, deterministic checks, notes) next to the bid, or to
    `output_path`, and reads it back to verify it.
 
