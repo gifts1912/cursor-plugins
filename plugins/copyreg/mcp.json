@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "copyreg": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "software-copyright-ruanzhu-copyreg-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}
