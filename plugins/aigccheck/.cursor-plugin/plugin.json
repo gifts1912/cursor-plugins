@@ -1,7 +1,7 @@
 {
   "name": "aigccheck",
   "displayName": "AIGC Check & AI Detector · AigcCheck",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "AIGC check and AI detector for Chinese papers: score every thesis paragraph on your computer, see why it reads as AI text, and rewrite it with citations and figures checked. Keeps Word formatting. A local estimate, not an official report.",
   "author": {
     "name": "Zhiyuan Vision",

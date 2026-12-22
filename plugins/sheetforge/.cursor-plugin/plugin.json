@@ -1,7 +1,7 @@
 {
   "name": "sheetforge",
   "displayName": "Excel Data Cleaning & Pivot · SheetForge",
-  "version": "0.1.12",
+  "version": "0.1.13",
   "description": "Excel data cleaning and pivot table: dedupe, fill blanks and filter CSV, JSONL and .xlsx files, join tables with fan-out and sum checks, export Excel with live formulas or SVG charts. Local data wrangler for Cursor, Claude Code, VS Code.",
   "author": {
     "name": "Zhiyuan Vision",
