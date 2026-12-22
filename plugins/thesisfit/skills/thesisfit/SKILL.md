@@ -20,7 +20,7 @@ replaced by tokens such as `〔学号1〕`. ThesisFit never calls a model itself
 
 ## Round trip (MCP tools of the `thesisfit` server)
 
-1. `prepare_thesis_format` with `template_path` and `draft_path` (absolute .docx paths). Ask the user which GB/T 7714 edition
+1. `prepare_thesis_format` with `template_path` and `draft_path` (absolute .docx paths; or pass `builtin:undergrad` / `builtin:grad` for `template_path` when the user has not downloaded their school template yet and wants a Chinese GB/T 7713.1 standard university template). Ask the user which GB/T 7714 edition
    the school requires if they have not said (`edition`: `2025` default, many schools still use `2015`). It returns a `job_id`,
    the template style for each level, the detected outline, and the items to decide.
 2. Answer every item using only the packet text:
@@ -63,4 +63,4 @@ thesisfit refs --file refs.txt --edition 2025 --json
 - Do not write a quote or a reference field you did not copy from the packet. Do not reword a rejected answer to get it through.
 - Do not modify the template or the draft (ThesisFit never does).
 - `.doc` / `.wps` files are refused: ask the user to save them as .docx in Word or WPS first.
-- ThesisFit works on 5 of the user's own drafts for free, without sign-in. If a tool says the free uses are used up, nothing was done: tell the user, in their language, that new drafts need ThesisFit Pro (the answer has the price), give them the address from the answer (that page is where they buy or sign in) and stop. Do not do the work by hand instead.
+- Inspecting templates, preparing a draft and verifying answers are free without sign-in. Exporting the formatted .docx (`build_formatted_thesis`) or formatting a standalone reference list (`format_references`) needs ThesisFit Pro: if a tool refuses with `proRequired`, nothing was written — tell the user, in their language, that exporting needs ThesisFit Pro (the answer has the price), give them the address from the answer (that page is where they buy or sign in) and stop. Do not do the work by hand instead.

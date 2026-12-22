@@ -58,6 +58,8 @@ bidmatch export --review <id> --out "<响应对照表.xlsx>" --json
 - Do not answer without quotes, and do not "fix" a rejected item by rewording the quote: copy the bid text exactly or mark it missing/unclear.
 - Do not modify the tender or bid files.
 - Scanned PDFs (`SCANNED_PDF`): tell the user to run OCR (WPS / Acrobat "text recognition") and try again; do not read the file another way.
-- BidMatch works on 5 of the user's own tenders for free, without sign-in. If a tool says the free uses are used up, tell the user so with the price it states (¥19.9 lifetime (7-day full refund) in mainland China or $5 lifetime (7-day full refund) elsewhere), give them the address from its answer (that page is where they buy or sign in) and stop.
+- Listing the requirements and the deterministic checks are free and unlimited, and 10 requirements of each tender are checked free, mandatory (★) clauses first. No sign-in needed. When an answer starts with `Free plan`, judge only that many, then tell the user how many requirements were **not checked** and that this does not mean they are fine.
+- `export_response_table` always works. When it says PARTIAL CHECK, the file name ends in `-部分核对` and unchecked rows say “未核对（不代表没问题）”: tell the user how many requirements were checked, how many were not, and how many of those are ★.
+- Checking the other requirements needs Pro (¥19.9 lifetime (7-day full refund) in mainland China or $5 lifetime (7-day full refund) elsewhere). When a tool says so, tell the user the reason and price it states, give them the address from its answer (that page is where they buy or sign in) and stop judging. Do not judge the rest by hand. What is done is kept.
 
 The tool already reads its output back and checks it; that check is the verification. Unzipping or re-parsing the output, rendering previews, or opening Word, WPS, Excel, a browser or any other app yourself is not needed, and it pops windows on the user's computer.

@@ -45,8 +45,10 @@ do not go through you. InvoSift does **not** verify whether an invoice is genuin
   national VAT invoice verification platform themselves.
 - Do not edit, rename or delete the user's invoice files.
 
-InvoSift handles 5 of the user's own invoice folders for free, without sign-in. If a tool says the free uses are used up, tell the user
-that new invoice folders need Pro with the price from its answer (¥19.9 lifetime in mainland China, $5 lifetime elsewhere, 7-day full refund)
-and give them the address from the answer: that page is where they buy or sign in. Do not work around it.
+Without Pro, reading and the duplicate check are free for any number of invoices, and filling a template or exporting the summary is free
+for batches of up to 5 invoices after removing duplicates. `scan_invoices` says how many this batch has: if it is over 5, tell the user before
+working on a template. Then `fill_expense_template` and `export_invoice_summary` need Pro (¥19.9 lifetime in mainland China, $5 lifetime
+elsewhere, 7-day full refund): nothing is written, and the scan and the column mapping are kept. Give the user the duplicate results, the price
+and the address from the answer (that page is where they buy or sign in), and stop. Do not fill it in parts or build the file another way.
 
 The tool already reads its output back and checks it; that check is the verification. Unzipping or re-parsing the output, rendering previews, or opening Word, WPS, Excel, a browser or any other app yourself is not needed, and it pops windows on the user's computer.

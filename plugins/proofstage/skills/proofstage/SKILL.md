@@ -16,13 +16,15 @@ ProofStage does this on the user's computer (Node.js >= 24), without uploads or 
    - `ambiguous`: do not replace on your own; show the candidates to the user or look for more evidence.
    - `not_found`: the element is probably gone.
    - `still_works`: the selector is fine; the test failed for another reason, so go to step 4.
-4. **Find why a test failed (`proofstage_generate_proof`)**: pass `tracePath` with Playwright's `trace.zip` (run with `--trace on`, look in `test-results/`) or a HAR file. It names the request, page error or console error and the step it came from. Add the screenshots, journey and selectors to get one report. `writeReport` saves `.proofstage/proof.md` with its images.
+4. **Find why a test failed (`proofstage_generate_proof`)**: pass `tracePath` with Playwright's `trace.zip` (run with `--trace on`, look in `test-results/`) or a HAR file. It names the request, page error or console error and the step it came from. Add the screenshots, journey and selectors to get one report. `writeReport` saves `.proofstage/proof.md` with its images (Pro).
 5. **Open the Studio (`proofstage_open`)**: when the user wants to look for themselves, use the before/after slider, buy Pro or sign in.
 
 From a terminal: `proofstage compare|compile|heal|proof`, with `--ignore x,y,w,h`, `--out`, `--previous-html`, `--trace`, `--json`.
 
-## Pro Enforcement
+## Free Use and Pro
 
-- ProofStage is free for the first 5 projects of the user, without sign-in. If any tool answers that `The 5 free uses of ProofStage are used up. New work needs Pro (…)` and to `Tell the user that, and stop. Do not work around it.` (or a ProofStage command exits with code `2` and prints `proRequired`), stop the task there.
-- Tell the user, in their language, that the free uses are used up and new work needs ProofStage Pro (¥19.9 lifetime (7-day full refund) in mainland China, $5 lifetime (7-day full refund) elsewhere) so nothing was compared, compiled or healed, and give the Studio URL if one was returned so they can buy or sign in.
-- Do not do the work yourself instead: no hand-written Playwright test, no pixel diff of your own, no guessed selector replacement. Continue without ProofStage only if the user then explicitly asks, and say the result did not come from ProofStage.
+- Free without sign-in: comparing screenshots and finding why a test failed, without a limit; 1 user journey and selector repair on 1 page, where editing and repeating the same one never counts twice.
+- ProofStage Pro (¥19.9 lifetime (7-day full refund) in mainland China, $5 lifetime (7-day full refund) elsewhere) is needed for a second, different journey or page, and for the report document (`writeReport`, `markdown`). Tell the user this before you write several journeys, and ask which one matters most. A `Free plan:` line in a result says what is left.
+- If a tool answers that a step needs Pro and to `Tell the user that, and stop. Do not work around it.` (or a ProofStage command exits with code `2` and prints `proRequired`), stop that step. Tell the user, in their language, what was not done, the price, and the Studio URL if one was returned so they can buy or sign in. What was free is still valid; report it.
+- Do not do the blocked work yourself instead: no hand-written Playwright test, no guessed selector replacement, no report of your own. Continue without ProofStage only if the user then explicitly asks, and say the result did not come from ProofStage.
+- When a report says a journey or page is `not_included`, tell the user it was not checked. Never present it as fine.

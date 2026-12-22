@@ -12,7 +12,7 @@
 
 ### 2. 免费功能与免费使用次数
 
-未开通 Pro 时可免费查看内置的交互示例导读，并可免费核对自己仓库里的改动 5 次，无需登录，可用于个人或商业用途；两小时内对同一份改动的操作算同一次。次数用完后，核对新的改动需要 Pro。
+未开通 Pro 时可免费查看内置的交互示例导读，并可免费核对自己仓库里的改动 3 次，无需登录，可用于个人或商业用途；两小时内对同一份改动的操作算同一次。次数用完后，核对新的改动需要 Pro。
 
 ### 3. Pro 会员（订阅）
 
@@ -65,7 +65,7 @@ This agreement covers ClaimDiff's editor extension, its plugins for agent platfo
 
 ### 2. Free features and free uses
 
-Without Pro you may view the built-in interactive demo guide at no cost and check the changes in your own repositories 5 times, without signing in, for personal or commercial work; everything done on the same changes within two hours is one use. Once the free uses are used up, checking new changes requires Pro.
+Without Pro you may view the built-in interactive demo guide at no cost and check the changes in your own repositories 3 times, without signing in, for personal or commercial work; everything done on the same changes within two hours is one use. Once the free uses are used up, checking new changes requires Pro.
 
 ### 3. Pro membership (subscription)
 
