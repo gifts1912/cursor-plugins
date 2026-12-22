@@ -32,8 +32,10 @@ replaced by tokens such as `〔学号1〕`. ThesisFit never calls a model itself
 3. `submit_format_answers` with the `job_id` and the answers. ThesisFit looks up every quote in the paragraph and every field in the
    reference. Anything it cannot find is **rejected as evidence mismatch** and the item stays open; `get_format_batch` returns the
    open ones. Repeat 2–3 until nothing is open.
+   To format only some parts, pass `modules` to `prepare_thesis_format` (`headings`, `body`, `captions`, `references`); the other parts
+   keep the look they have in the draft. Page setup, headers, page numbers and the table of contents always follow the template.
 4. `build_formatted_thesis` writes `<draft>-排版.docx` next to the draft (or to `output_path`) and reads it back to check it.
-   When it answers that no file was written (`preview: true`), it still returns the full free report: give the user that report.
+   When it answers that no file was written (`preview: true`), it lists the problems it found: give the user that list.
    Items still open are treated as body text / original reference text and listed under "仍需人工确认".
    That read-back (parts, relationships, styles, numbering, sections, fields) is the verification: the result needs no unzipping,
    re-parsing or preview, and no Word, WPS or other app has to be opened (opening one pops windows on the user's computer).
@@ -64,4 +66,4 @@ thesisfit refs --file refs.txt --edition 2025 --json
 - Do not write a quote or a reference field you did not copy from the packet. Do not reword a rejected answer to get it through.
 - Do not modify the template or the draft (ThesisFit never does).
 - `.doc` / `.wps` files are refused: ask the user to save them as .docx in Word or WPS first.
-- Reading the thesis, confirming items and the full layout report are free without sign-in. The formatted .docx file and formatting a standalone reference list (`format_references`) need ThesisFit Pro. When `build_formatted_thesis` answers that no file was written, or a tool refuses with `proRequired`: give the user the report if there is one, tell them, in their language, that the file (or the reference list) needs ThesisFit Pro (the answer has the price), give them the address from the answer (that page is where they buy or sign in) and stop. Do not do the work by hand instead.
+- Checking the thesis against the template is free, without sign-in: the problems found, with the first three in detail. The complete result and the formatted .docx file are paid per thesis; one payment covers every re-format of the same thesis for a year, also after edits. `format_references` on its own works once any thesis is paid for. When `build_formatted_thesis` answers that no file was written, or a tool refuses with `proRequired`: give the user the problems it listed, if any, tell them, in their language, that the file (or the reference list) needs a payment for this thesis (the answer has the price), give them the address from the answer (that page is where they buy or sign in) and stop. Do not do the work by hand instead.

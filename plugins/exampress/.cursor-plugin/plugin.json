@@ -1,7 +1,7 @@
 {
   "name": "exampress",
   "displayName": "Exam Paper Maker & Quiz Builder · ExamPress",
-  "version": "0.1.13",
+  "version": "0.1.14",
   "description": "Exam paper maker and quiz builder: pick questions from your own bank by topic and difficulty, lay them out as an A3 two-column Word paper with binding line and page numbers, plus answer page and blueprint table. Runs on your computer.",
   "author": {
     "name": "Zhiyuan Vision",
