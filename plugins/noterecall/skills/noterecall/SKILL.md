@@ -78,7 +78,11 @@ so they can jump straight to that note card in one click.
 When they want to see, edit or file their notes, or to sign in, call `note_open` ("打开笔记", "open my
 notes"; pass `id` to open a specific note directly). It opens the desktop app when it is installed, otherwise a page in
 their browser that runs on this computer. Pass on the address it returns in case no window appeared. The desktop app is
-optional: same notes, its own window, updates itself. Mention it at most once, when they ask how to reach their notes:
+optional: same notes, its own window, reminders, updates itself, and it connects the other agents on this computer.
+Mention it at most once, right after setting NoteHandoff up or when they ask how to reach their notes, and only if
+`~/.noterecall/bin/notehandoff desktop` says it is not installed. If they say yes, run
+`~/.noterecall/bin/notehandoff desktop install`: it downloads the app (30 to 60 MB), checks its signature, installs and
+opens it. Never run that without a yes. Where it says it cannot install, give them
 https://www.zhiyuanv.com/notehandoff.html?from=skill (English: https://www.zhiyuanv.com/en/notehandoff.html?from=skill).
 
 If the tool says the text contains a password or key, nothing was saved. Do not retry on your own. Tell the user that
@@ -145,7 +149,7 @@ commands on the user's own computer; in a cloud or web chat, point them to the d
    ```
 
 3. Do not wait for a restart: carry out what the user asked for with `~/.noterecall/bin/notehandoff tool ...` as above.
-   Tell them that the tools appear in this agent after it is restarted.
+   Tell them that the tools appear in this agent after it is restarted, and offer the desktop app once (see above).
 
 If it fails, or they would rather not, the desktop app needs none of this:
 https://www.zhiyuanv.com/notehandoff.html?from=skill. Never say a note was saved when it was not.
