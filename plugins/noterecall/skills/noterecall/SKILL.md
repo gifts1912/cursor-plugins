@@ -75,7 +75,7 @@ what was suggested. They confirm the filing in NoteHandoff; never say a note has
 may append a clickable opener `· [+ NoteHandoff](cursor://inkmap.noterecall-vscode/open?note=<id>)` (or `vscode://...`)
 so they can jump straight to that note card in one click.
 
-When they want to see, edit or file their notes, or to sign in or subscribe, call `note_open` ("打开笔记", "open my
+When they want to see, edit or file their notes, or to sign in, call `note_open` ("打开笔记", "open my
 notes"; pass `id` to open a specific note directly). It opens the desktop app when it is installed, otherwise a page in
 their browser that runs on this computer. Pass on the address it returns in case no window appeared. The desktop app is
 optional: same notes, its own window, updates itself. Mention it at most once, when they ask how to reach their notes:
@@ -123,7 +123,7 @@ JSON
 ```
 
 Every tool works this way, searching and reading included, on the same notebook: what you saved can be found again
-right away, so do not tell the user otherwise. `tool` without a name lists them all with their arguments. Exit code 3 means Pro is needed; say so and stop. If neither
+right away, so do not tell the user otherwise. `tool` without a name lists them all with their arguments. Exit code 3 means the user has to sign in first (free, an email code; `~/.noterecall/bin/notehandoff open`); say so and stop. If neither
 the tools nor the program work, tell the user nothing was saved.
 
 ## Setting NoteHandoff up
@@ -161,6 +161,5 @@ they never wrote it down.
 ## When a tool refuses
 
 New machines include 150 free local inbox captures (`note_add` / `note_append`) before sign-in so the user can try
-saving and recalling real notes first. Once those are used, if a tool says it needs Pro, pass on the price and the free
-trial from its answer (new subscribers get 14 days free and are not charged before they end; mainland China is free with
-verified email sign-in) and where it says to sign in and subscribe. Reading notes works without Pro.
+saving and recalling real notes first. Once those are used, a tool asks for a sign-in: tell the user it is free,
+needs only an email code and no payment, and pass on where it says to sign in. Reading notes keeps working.
