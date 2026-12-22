@@ -16,7 +16,7 @@
 
 ### 3. Pro 会员（一次性终身买断）
 
-Pro 为一次性买断终身有效，无自动续费：中国大陆微信支付 ¥19.9，其他地区银行卡 $5（$5.0）。自购买之日起 7 天内支持无理由自助全额退款。包含后续发布的更新及新增 Pro 功能。
+Pro 为一次性买断终身有效，无自动续费：中国大陆微信支付 ¥29.9，其他地区银行卡 $5（$5.0）。自购买之日起 7 天内支持无理由自助全额退款。包含后续发布的更新及新增 Pro 功能。
 
 权益与购买者的云帆平台账号绑定。使用同一账号可在本人的多台设备、三端桌面客户端与受支持客户端中恢复权益。软件通过联网验证权益后解锁全部功能。通过 Mac App Store 购买的版本为 Apple 内购的一次性购买（中国大陆 ¥19.9 / 其他地区 $5.0），适用 Apple 的条款。
 
@@ -61,7 +61,7 @@ Without Pro you may use the built-in demo map and open your own documents 5 time
 
 ### 3. Pro membership (one-time lifetime purchase)
 
-Pro is a one-time lifetime purchase with no recurring subscription: ¥19.9 through WeChat Pay in mainland China, or $5 ($5.0) by card elsewhere, both with a 7-day self-service full refund. Future updates and new Pro features are included.
+Pro is a one-time lifetime purchase with no recurring subscription: ¥29.9 through WeChat Pay in mainland China, or $5 ($5.0) by card elsewhere, both with a 7-day self-service full refund. Future updates and new Pro features are included.
 
 Pro access is linked to the buyer's Yunfan account. Use that account to restore access on your own devices, the standalone Desktop App, and supported clients. The software verifies access online to unlock all features. The edition bought through the Mac App Store is a one-time Apple in-app purchase (¥19.9 in mainland China / $5.0 elsewhere) under Apple's terms.
 
