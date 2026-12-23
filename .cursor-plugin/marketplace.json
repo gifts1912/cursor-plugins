@@ -71,7 +71,7 @@
     {
       "name": "inkmap",
       "source": "./plugins/inkmap",
-      "description": "Markdown mindmap & Mermaid flowchart: turn AI Markdown (.md) into an editable mind map, outline & logic chart (Markmap alternative), edit tables & diagrams on canvas, and paste images to .assets/. For VS Code, Cursor & Claude, 100% local."
+      "description": "Markdown mindmap & Mermaid flowchart: AI answers too long? See .md as an editable mind map & outline and get the point fast (Markmap alternative); edit tables, flowcharts & images in place, as in Word. For VS Code, Cursor & Claude; local."
     },
     {
       "name": "invosift",
