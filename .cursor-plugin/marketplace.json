@@ -91,7 +91,7 @@
     {
       "name": "noterecall",
       "source": "./plugins/noterecall",
-      "description": "AI Notes & To-Do for Focus · NoteHandoff: jot it down, get back to work. Catch ideas and to-dos mid-task and let AI sort them; ask your notes and every answer cites its source. Hand to-dos to DeepSeek, Claude or Antigravity; notes stay local. Memo, to-do list, reading notes, lab notes, knowledge base."
+      "description": "AI Notes & To-Do for Focus · NoteHandoff: you jot it down; AI sorts it and gets it done. Catch ideas & to-dos mid-task, ask notes with cited sources, distill long AI chat conclusions into clean editable docs in one sentence, and hand to-dos to DeepSeek, Claude or Antigravity. Local memo & knowledge base."
     },
     {
       "name": "pactpulse",
