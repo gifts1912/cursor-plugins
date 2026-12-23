@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "mockmend": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "figma-to-code-design-qa-mockmend-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

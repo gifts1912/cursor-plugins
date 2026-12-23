@@ -84,6 +84,11 @@
       "description": "AI refactor & regression guard: stop coding agents deleting old bug fixes in a refactor. Mines surviving Git bugfixes, warns the agent before edits, flags deleted or reordered fixes inline in VS Code, Cursor & Claude Code. 100% local."
     },
     {
+      "name": "mockmend",
+      "source": "./plugins/mockmend",
+      "description": "Figma to code & design QA: turn a Figma design to code, run a UI review that compares the page with the design, and fix differences in spacing, size, color and font. Pixel perfect check for Vue, React, HTML and mobile, on your computer."
+    },
+    {
       "name": "noterecall",
       "source": "./plugins/noterecall",
       "description": "AI Notes & To-Do for Focus · NoteHandoff: jot it down, get back to work. Catch ideas and to-dos mid-task and let AI sort them; ask your notes and every answer cites its source. Hand to-dos to DeepSeek, Claude or Antigravity; notes stay local. Memo, to-do list, reading notes, lab notes, knowledge base."
