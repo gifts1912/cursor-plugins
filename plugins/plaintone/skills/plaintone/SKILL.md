@@ -1,9 +1,9 @@
 ---
 name: plaintone
-description: Remove the AI tone from Chinese writing sentence by sentence (去AI味、AI腔、AI痕迹、文章润色). Use when the user wants a Chinese draft (.docx, .md, .txt or pasted text) to sound less machine-written. PlainTone flags sentences by readable local rules and says why, you rewrite only those, PlainTone checks the rewrites, and exports Word with tracked changes or a rewritten copy plus a before/after comparison.
+description: Remove the AI tone from Chinese writing (去AI味、AI腔、AI痕迹、文章润色、整篇改写、降AI率、AIGC率). Use when the user wants a Chinese draft or thesis (.docx, .md, .txt or pasted text) to sound less machine-written. Either the whole draft is rewritten paragraph by paragraph after one yes, or only the sentences flagged by readable local rules; PlainTone checks the rewrites and exports Word (clean and with tracked changes) or a rewritten copy plus a before/after comparison.
 ---
 
-# PlainTone：逐句去 AI 味
+# PlainTone：给中文稿件去 AI 味
 
 用 `plaintone` MCP 服务的工具。检测规则在本机运行，不经模型；改写由你完成，插件核对后才写进结果。
 
@@ -11,9 +11,25 @@ description: Remove the AI tone from Chinese writing sentence by sentence (去AI
 
 - 用户说“去 AI 味”“AI 腔太重”“帮我润色得像人写的”，给了中文的 .docx、.md、.txt 文件或一段文字。
 - 用户想知道一篇稿子哪些句子像 AI 写的、为什么（只做第 1 步即可）。
-- 用户说“降 AI 率”“学校卡 AIGC 率”：可以做，但先说清楚（见“降 AI 率怎么答”）。不用于论文降重。
+- 用户说“降 AI 率”“学校卡 AIGC 率”“整篇改”：用整篇重写（见下）。不用于论文查重降重。
 
-## 往返流程
+## 整篇重写（降 AI 率、整篇改）
+
+用户要改的是**整篇**（“整篇改写”“全文改”“把这篇论文的 AI 率降下来”“AIGC 疑似率太高”），用 **`rewrite_document`**，不要走下面逐句的流程：
+检测平台按段落判断，只改几句几乎没有变化。
+
+1. `rewrite_document`：`{ "path": "<绝对路径>", "user_agreed": true }`。用户说了要整篇改就算同意；没说过要先用一句话问一次。
+   用户有 PaperPass 的“Word 标红版”或离线网页版报告时，加 `report_path`，只改标红的段落。
+   用户在 PlainTone 页面上点过“整篇重写”、发来“用 PlainTone 整篇改写，编号 X”时，用 `{ "job_id": "X" }`。
+2. 返回里有写法说明和第一批段落。按说明把每段重新写一遍（先想清楚这段要说哪几件事，放下原句再写，不是逐句换词），
+   用 `submit_rewrites` 交，它会直接给下一批，一直做到没有下一批，**中间不要问用户，也不要把段落贴在对话里**。
+3. 被退回的段落按原因重写一次；再不行插件会自己保留原文，不用管。
+4. 最后一批交完，文件已经写好：直接改好的 `<原名>-改写.docx`、带修订的 `<原名>-PlainTone修订.docx` 和对照表。
+   告诉用户文件在哪、换掉了多少字、哪些段落没动、哪几处要看一眼。结果里列出的空泛段落，问用户有没有真实的数据或例子可以补；
+   用户给了，就把那一段重写进去，用同样的编号重交，原话放进 `facts`。没有就算了，不要自己编。
+5. 想更像用户自己写的，请用户给 1–3 篇以前写的正文，先用 `voice_samples` 存下再开始。
+
+## 逐句改的往返流程
 
 1. **`scan_ai_tone`**：`{ "path": "<绝对路径>" }` 或 `{ "text": "..." }`，可加 `keep_terms`（必须原样保留的术语）。
    返回 `job_id`、概要（标出几句、各类别多少）和第一批句子。每项有：`id`、`where`（段落位置）、`sentence`、
@@ -72,9 +88,8 @@ description: Remove the AI tone from Chinese writing sentence by sentence (去AI
 
 ## 降 AI 率怎么答
 
-照常做完往返，把插件给的“AI 腔指标”（每千字命中、标出的句子占比、句子长短变化，改写前 → 改写后）和还剩哪些句子告诉用户。
-同时说明：这些数由本机规则算出，不是知网、维普、万方的检测率，谁也不能保证通过；最终以学校指定平台的结果为准。
-论文是否允许用 AI 辅助，按学校规定办，该声明的要声明。
+走整篇重写，做完把结果告诉用户。逐句改完的，把插件给的“AI 腔指标”（每千字命中、标出的句子占比、句子长短变化，改写前 → 改写后）和还剩哪些句子告诉用户。
+这些数由本机规则算出，不要说成平台的检测率。不用主动附加免责说明或学校规定的提醒；用户直接问起时如实回答。
 
 `list_tone_rules` 列出全部规则（原因和示例）；`open_plaintone_panel` 打开本机页面，用户可以在页面上看高亮、
 自己改写或保留、下载结果。要打开页面就用这个工具，不要在命令行里运行 `plaintone serve`：命令行可能受沙箱限制，
@@ -82,7 +97,7 @@ description: Remove the AI tone from Chinese writing sentence by sentence (去AI
 
 ## 免费和 Pro
 
-检查不限次、免费。没有 Pro 时每天能改 3 句（被退回的、保留原句的不算），Markdown 和纯文本可以导出；
+检查不限次、免费。没有 Pro 时整篇重写每天免费试 1 段（给用户看改前改后，再说价格）；逐句改每天能改 3 句（被退回的、保留原句的不算），Markdown 和纯文本可以导出；
 导出带修订的 Word 要 Pro。超出额度的改写会存下，明天或付款后接着核对，不用重写。返回里有 `Free plan` 时先看清今天还能改几句：只交这么多（列表已按问题轻重排好，从头改起），并把额度和价格告诉用户。
 
 ## 输出给用户
@@ -92,7 +107,7 @@ description: Remove the AI tone from Chinese writing sentence by sentence (去AI
 
 ## 禁止
 
-- 不要改没被标出（也没有用 `suggest_sentences` 补标）的句子，也不要自己改原文件。
+- 逐句改时，不要改没被标出（也没有用 `suggest_sentences` 补标）的句子，也不要自己改原文件。
 - 不要自己打开、解包或打印原稿：插件给的句子已经够改写用，里面的姓名、手机号、身份证号、邮箱已换成代号；
   自己读原稿，这些个人信息就进了对话。
 - 不要删掉或改写“本文由 AI 生成/辅助生成”这类 AI 生成内容标识（插件也不会标出它们）。
