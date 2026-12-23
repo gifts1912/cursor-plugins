@@ -1,7 +1,7 @@
 {
   "name": "gradenote",
   "displayName": "Grade Analysis & Student Comments · GradeNote",
-  "version": "0.1.14",
+  "version": "0.1.15",
   "description": "Grade analysis and student comments: import a class score sheet, get averages, pass rates, score bands and progress, and draft an end-of-term comment for each student from your keywords. Stats stay local; your model never sees names.",
   "author": {
     "name": "Zhiyuan Vision",
