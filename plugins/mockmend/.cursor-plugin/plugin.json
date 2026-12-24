@@ -1,8 +1,8 @@
 {
   "name": "mockmend",
   "displayName": "Figma to Code & Design QA · MockMend",
-  "version": "0.1.2",
-  "description": "Figma to code & design QA: turn a Figma design to code, run a UI review that compares the page with the design, and fix differences in spacing, size, color and font. Pixel perfect check for Vue, React, HTML and mobile, on your computer.",
+  "version": "0.1.3",
+  "description": "Figma to code & design QA: turn a Figma or MasterGo design to code, run a UI review against the design, and fix differences in spacing, size, color and font. Pixel perfect check for Vue, React, HTML and mobile, on your computer.",
   "author": {
     "name": "Zhiyuan Vision",
     "email": "contact@zhiyuanv.com",

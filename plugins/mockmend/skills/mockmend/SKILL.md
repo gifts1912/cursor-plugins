@@ -1,6 +1,6 @@
 ---
 name: mockmend
-description: Build a page from a Figma design (or a design image) and correct it until it matches. Use when the user gives a design link or design image and wants code, asks whether a page matches its design, or wants spacing, color, font or size differences found and fixed. 设计稿还原代码、Figma 转代码、页面和设计稿比对、走查还原度时使用。
+description: Build a page from a Figma or MasterGo design (or a design image) and correct it until it matches. Use when the user gives a design link or design image and wants code, asks whether a page matches its design, or wants spacing, color, font or size differences found and fixed. 设计稿还原代码、Figma、MasterGo 转代码、页面和设计稿比对、走查还原度时使用。
 ---
 
 # MockMend
@@ -44,8 +44,9 @@ The status bar and home indicator belong to the system. If the design draws them
 ## When something is refused
 
 - `noToken`, `badToken`: the user adds the access token on the MockMend page. Never ask for a token in the chat, and never read or print one.
+- `seatOrToken` (MasterGo): the token is wrong, or the account has no editor or developer seat in a Team edition. Tell the user both; a PNG works too.
 - `limited`: the design app's read limit is used up. Do not retry. Ask the user to export the frame as a PNG and use its path as the design.
-- `noAccess`: the token belongs to an account that cannot open the file. A PNG works too.
+- `noAccess`: the token belongs to an account that cannot open the file; a MasterGo file must be in a team project. A PNG works too.
 - `tooLarge`: ask for a link to a smaller frame.
 - Needs Pro: pass on the reason and the address, then stop. Do not guess the hidden differences.
 
