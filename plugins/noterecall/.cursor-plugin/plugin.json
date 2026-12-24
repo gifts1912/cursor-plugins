@@ -1,7 +1,7 @@
 {
   "name": "noterecall",
   "displayName": "AI Notes & To-Do for Focus · NoteHandoff",
-  "version": "0.2.172",
+  "version": "0.2.175",
   "description": "AI Notes & To-Do for Focus · NoteHandoff: you jot it down; AI sorts it and gets it done. Catch ideas & to-dos mid-task, ask notes with cited sources, distill long AI chat conclusions into clean editable docs in one sentence, and hand to-dos to DeepSeek, Claude or Antigravity. Local memo & knowledge base.",
   "author": {
     "name": "Zhiyuan Vision",
