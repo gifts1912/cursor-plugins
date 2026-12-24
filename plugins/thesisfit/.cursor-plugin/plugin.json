@@ -1,7 +1,7 @@
 {
   "name": "thesisfit",
   "displayName": "Thesis Format & Word Template · ThesisFit",
-  "version": "0.1.15",
+  "version": "0.1.16",
   "description": "Thesis format and Word template fitting: fit a thesis or dissertation to your school's template, build the table of contents, section page numbers, chapter headers and figure captions, format the bibliography and citations to GB/T 7714.",
   "author": {
     "name": "Zhiyuan Vision",
