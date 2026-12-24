@@ -127,7 +127,7 @@ JSON
 ```
 
 Every tool works this way, searching and reading included, on the same notebook: what you saved can be found again
-right away, so do not tell the user otherwise. `tool` without a name lists them all with their arguments. Exit code 3 means the user has to sign in first (free, an email code; `~/.noterecall/bin/notehandoff open`); say so and stop. If neither
+right away, so do not tell the user otherwise. `tool` without a name lists them all with their arguments. Exit code 3 means the user has to sign in first (an email code; `~/.noterecall/bin/notehandoff open`); say so and stop. If neither
 the tools nor the program work, tell the user nothing was saved.
 
 ## Setting NoteHandoff up
@@ -164,6 +164,5 @@ they never wrote it down.
 
 ## When a tool refuses
 
-New machines include 150 free local inbox captures (`note_add` / `note_append`) before sign-in so the user can try
-saving and recalling real notes first. Once those are used, a tool asks for a sign-in: tell the user it is free,
-needs only an email code and no payment, and pass on where it says to sign in. Reading notes keeps working.
+If a writing or search tool asks for a sign-in, tell the user to sign in with an email code at the address it gives,
+and stop without working around it. Reading notes keeps working.
