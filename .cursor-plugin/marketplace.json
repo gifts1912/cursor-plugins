@@ -24,6 +24,11 @@
       "description": "Tender compliance and bid checker for Chinese-language tenders: extract starred mandatory clauses, qualification and scoring items, find each response in your bid with page or section refs, and flag omissions and deviations. Parsed locally."
     },
     {
+      "name": "citeproof",
+      "source": "./plugins/citeproof",
+      "description": "Citation and reference checker: look up every reference in Crossref, OpenAlex and Semantic Scholar, match DOI, title, authors and year, and flag retracted, missing or wrong references. Your manuscript is parsed locally."
+    },
+    {
       "name": "claimdiff",
       "source": "./plugins/claimdiff",
       "description": "Git diff review & split commit: review AI changes by feature across multi-file git diffs, flag claims with no code and silent edits, then commit or revert one feature at a time. AI code review for Cursor, Claude Code & VS Code, 100% local."
