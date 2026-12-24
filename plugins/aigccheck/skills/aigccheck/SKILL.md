@@ -5,7 +5,7 @@ description: Self-check a Chinese thesis or paper for AI traces and rework the r
 
 # AigcCheck：论文 AI 痕迹自查与改写
 
-用 `aigccheck` MCP 服务的工具。估算在本机进行，不经模型、不联网；改写由你完成，插件核对后才写进论文。
+用 `aigccheck` MCP 服务的工具。估算在本机进行，不经模型，论文内容不外传；改写由你完成，插件核对后才写进论文。
 
 ## 什么时候用
 
