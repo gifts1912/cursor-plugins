@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "lecturetrace": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "video-to-notes-lecture-notes-course-summary-lecturetrace-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}
