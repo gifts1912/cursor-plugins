@@ -1,7 +1,7 @@
 {
   "name": "shipshield",
   "displayName": "Secret Scan & SBOM License Check · ShipShield",
-  "version": "0.1.16",
+  "version": "0.1.17",
   "description": "Secret scan and SBOM license check: find leaked API keys (git history too), typosquatting and suspected slopsquatting packages, CWE SAST issues and GPL risks; export a CycloneDX SBOM. Local code security for Cursor, Claude Code, VS Code.",
   "author": {
     "name": "Zhiyuan Vision",

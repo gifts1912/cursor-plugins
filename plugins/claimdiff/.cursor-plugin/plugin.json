@@ -1,7 +1,7 @@
 {
   "name": "claimdiff",
   "displayName": "Git Diff Review & Split Commit · ClaimDiff",
-  "version": "0.2.18",
+  "version": "0.2.19",
   "description": "Git diff review & split commit: review AI changes by feature across multi-file git diffs, flag claims with no code and silent edits, then commit or revert one feature at a time. AI code review for Cursor, Claude Code & VS Code, 100% local.",
   "author": {
     "name": "Zhiyuan Vision",

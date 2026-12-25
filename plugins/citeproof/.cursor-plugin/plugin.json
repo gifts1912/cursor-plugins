@@ -1,7 +1,7 @@
 {
   "name": "citeproof",
   "displayName": "Citation & Reference Checker · CiteProof",
-  "version": "0.1.17",
+  "version": "0.1.18",
   "description": "Citation and reference checker: look up every reference in Crossref, OpenAlex and Semantic Scholar, match DOI, title, authors and year, and flag retracted, missing or wrong references. Your manuscript is parsed locally.",
   "author": {
     "name": "Zhiyuan Vision",
