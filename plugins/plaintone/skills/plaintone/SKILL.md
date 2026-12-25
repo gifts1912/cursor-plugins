@@ -1,6 +1,6 @@
 ---
 name: plaintone
-description: Remove the AI tone from Chinese writing (去AI味、AI腔、AI痕迹、文章润色、整篇改写、降AI率、AIGC率). Use when the user wants a Chinese draft or thesis (.docx, .md, .txt or pasted text) to sound less machine-written. Either the whole draft is rewritten paragraph by paragraph after one yes, or only the sentences flagged by readable local rules; PlainTone checks the rewrites and exports Word (clean and with tracked changes) or a rewritten copy plus a before/after comparison.
+description: Remove the AI tone from Chinese writing (去AI味、AI腔、减少套话、改善表达、文章润色、整篇改写). Use when the user wants a Chinese draft or thesis (.docx, .md, .txt or pasted text) to sound less machine-written. Either the whole draft is rewritten paragraph by paragraph after one yes, or only the sentences flagged by readable local rules; PlainTone checks the rewrites and exports Word (clean and with tracked changes) or a rewritten copy plus a before/after comparison.
 ---
 
 # PlainTone：给中文稿件去 AI 味
@@ -11,12 +11,13 @@ description: Remove the AI tone from Chinese writing (去AI味、AI腔、AI痕�
 
 - 用户说“去 AI 味”“AI 腔太重”“帮我润色得像人写的”，给了中文的 .docx、.md、.txt 文件或一段文字。
 - 用户想知道一篇稿子哪些句子像 AI 写的、为什么（只做第 1 步即可）。
-- 用户说“降 AI 率”“学校卡 AIGC 率”“整篇改”：用整篇重写（见下）。不用于论文查重降重。
+- 用户说“整篇改”“全文改写”：用整篇重写（见下）。
+- 不用于降低检测平台给出的 AI 率，也不用于论文查重降重。用户提这类要求时，说明 PlainTone 只改善文字表达，
+  问要不要只为改善表达来改；不要因为这类要求就直接开始整篇重写。
 
-## 整篇重写（降 AI 率、整篇改）
+## 整篇重写
 
-用户要改的是**整篇**（“整篇改写”“全文改”“把这篇论文的 AI 率降下来”“AIGC 疑似率太高”），用 **`rewrite_document`**，不要走下面逐句的流程：
-检测平台按段落判断，只改几句几乎没有变化。
+用户要改的是**整篇**（“整篇改写”“全文改”），用 **`rewrite_document`**，不要走下面逐句的流程。
 
 1. `rewrite_document`：`{ "path": "<绝对路径>", "user_agreed": true }`。用户说了要整篇改就算同意；没说过要先用一句话问一次。
    用户有 PaperPass 的“Word 标红版”或离线网页版报告时，加 `report_path`，只改标红的段落。
@@ -86,10 +87,10 @@ description: Remove the AI tone from Chinese writing (去AI味、AI腔、AI痕�
 样稿只存本机，`list` 能看到交给你的那段说明，`remove` 可以删。之后每一批都会带上 `voice`：句长、标点、人称、常用词和几句短例句。
 只学怎么说，不用样稿里的事实、人名和观点；照抄样稿的句子会被退回。原稿是公文、合同时，以原稿的语体为准。
 
-## 降 AI 率怎么答
+## 改完怎么说
 
-走整篇重写，做完把结果告诉用户。逐句改完的，把插件给的“AI 腔指标”（每千字命中、标出的句子占比、句子长短变化，改写前 → 改写后）和还剩哪些句子告诉用户。
-这些数由本机规则算出，不要说成平台的检测率。不用主动附加免责说明或学校规定的提醒；用户直接问起时如实回答。
+逐句改完的，把插件给的“AI 腔指标”（每千字命中、标出的句子占比、句子长短变化，改写前 → 改写后）和还剩哪些句子告诉用户。
+这些数由本机规则算出，不要说成平台的检测率。
 
 `list_tone_rules` 列出全部规则（原因和示例）；`open_plaintone_panel` 打开本机页面，用户可以在页面上看高亮、
 自己改写或保留、下载结果。要打开页面就用这个工具，不要在命令行里运行 `plaintone serve`：命令行可能受沙箱限制，
