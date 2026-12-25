@@ -1,7 +1,7 @@
 {
   "name": "plaintone",
   "displayName": "AI Humanizer & Chinese Rewrite · PlainTone",
-  "version": "0.3.16",
+  "version": "0.3.17",
   "description": "AI humanizer and Chinese rewrite: polish Chinese drafts by flagging machine-written sentences, saying why, and rewriting only those. Numbers, quotes and names are checked; exports Word with tracked changes. Detection runs locally.",
   "author": {
     "name": "Zhiyuan Vision",
