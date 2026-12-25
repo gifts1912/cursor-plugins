@@ -9,11 +9,6 @@
   },
   "plugins": [
     {
-      "name": "aigccheck",
-      "source": "./plugins/aigccheck",
-      "description": "AIGC check and AI detector for Chinese papers: score every thesis paragraph on your computer, see why it reads as AI text, and rewrite it with citations and figures checked. Keeps Word formatting. A local estimate, not an official report."
-    },
-    {
       "name": "archlens",
       "source": "./plugins/archlens",
       "description": "Codebase graph & blast radius: map the dependency graph of TypeScript, JavaScript, Python, Go & Rust repos, run impact analysis before a refactor (callers, routes, tests), find circular dependency cycles and layer violations. 100% local."
