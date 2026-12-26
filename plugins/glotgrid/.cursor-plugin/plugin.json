@@ -1,7 +1,7 @@
 {
   "name": "glotgrid",
   "displayName": "i18n Missing Keys & Locale Sync · GlotGrid",
-  "version": "0.1.18",
+  "version": "0.1.20",
   "description": "i18n missing keys and locale sync: find missing translations, broken placeholders and hardcoded strings in JSON, YAML, Flutter ARB, .xcstrings and strings.xml, then let your AI agent translate gaps in batches. Local, in VS Code and Cursor.",
   "author": {
     "name": "Zhiyuan Vision",

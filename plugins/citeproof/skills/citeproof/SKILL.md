@@ -69,7 +69,7 @@ Optional, **beta** — does the cited work support the sentence that cites it:
   from the publisher's site) goes in with `record_manual_review`, then export again.
 - `SCANNED_PDF`: ask for the Word / text version or an OCR'd PDF. `NO_REFERENCES`: ask the user to paste the reference list.
 - Listing the references and matching in-text citations are free and unlimited, and the first 10 references of each manuscript are checked free. No sign-in needed. When an answer starts with `Free plan`, report the checked ones, then tell the user exactly how many references were **not checked** and that this does not mean they are fine. Do not look those up yourself.
-- Checking the rest, and exporting a report of more than 10 references, need Pro (¥19.9 lifetime (7-day full refund) in mainland China or $5 lifetime (7-day full refund) elsewhere). When a tool says so, tell the user the reason and price it states, give them the address from its answer (that page is where they buy or sign in) and stop. The results so far are kept.
+- Checking the rest, and exporting a report of more than 10 references, need Pro (¥19.9 lifetime in mainland China or $5 lifetime elsewhere). When a tool says so, tell the user the reason and price it states, give them the address from its answer (that page is where they buy or sign in) and stop. The results so far are kept.
 
 ## Command line (same steps)
 

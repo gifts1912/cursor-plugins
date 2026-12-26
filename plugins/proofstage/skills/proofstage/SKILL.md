@@ -24,7 +24,7 @@ From a terminal: `proofstage compare|compile|heal|proof`, with `--ignore x,y,w,h
 ## Free Use and Pro
 
 - Free without sign-in: comparing screenshots and finding why a test failed, without a limit; 1 user journey and selector repair on 1 page, where editing and repeating the same one never counts twice.
-- ProofStage Pro (¥19.9 lifetime (7-day full refund) in mainland China, $5 lifetime (7-day full refund) elsewhere) is needed for a second, different journey or page, and for the report document (`writeReport`, `markdown`). Tell the user this before you write several journeys, and ask which one matters most. A `Free plan:` line in a result says what is left.
+- ProofStage Pro (¥19.9 lifetime in mainland China, $5 lifetime elsewhere) is needed for a second, different journey or page, and for the report document (`writeReport`, `markdown`). Tell the user this before you write several journeys, and ask which one matters most. A `Free plan:` line in a result says what is left.
 - If a tool answers that a step needs Pro and to `Tell the user that, and stop. Do not work around it.` (or a ProofStage command exits with code `2` and prints `proRequired`), stop that step. Tell the user, in their language, what was not done, the price, and the Studio URL if one was returned so they can buy or sign in. What was free is still valid; report it.
 - Do not do the blocked work yourself instead: no hand-written Playwright test, no guessed selector replacement, no report of your own. Continue without ProofStage only if the user then explicitly asks, and say the result did not come from ProofStage.
 - When a report says a journey or page is `not_included`, tell the user it was not checked. Never present it as fine.

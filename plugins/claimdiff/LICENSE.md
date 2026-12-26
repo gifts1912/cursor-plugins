@@ -14,17 +14,17 @@
 
 未开通 Pro 时可免费查看内置的交互示例导读，并可免费核对自己仓库里的改动 3 次，无需登录，可用于个人或商业用途；两小时内对同一份改动的操作算同一次。次数用完后，核对新的改动需要 Pro。
 
-### 3. Pro 会员（订阅）
+### 3. Pro 会员（一次性终身买断）
 
-Pro 为中国大陆微信支付 ¥19.9 终身买断（一次付费永久有效，购后 7 天内支持无理由自助全额退款），其他地区银行卡终身买断 $5（7 天无理由退款）。每期到期自动扣费并续期，可随时取消；取消后可用到已付费周期结束，不再扣费。订阅期间包含后续发布的更新。
+Pro 为一次性买断终身有效，无自动续费：中国大陆微信支付 ¥19.9，其他地区银行卡 $5。包含后续发布的更新。
 
-权益与订阅者的云帆平台账号绑定。使用同一账号可在各支持的平台和本人的设备上恢复权益，不限制设备数量。软件通过联网验证权益。ClaimDiff 的权益与云帆的其他产品分开。
+权益与购买者的云帆平台账号绑定。使用同一账号可在各支持的平台和本人的设备上恢复权益，不限制设备数量。软件通过联网验证权益。ClaimDiff 的权益与云帆的其他产品分开。
 
 此前已买断（一次性购买）的用户权益不变，永久有效。
 
-### 4. 退款
+### 4. 订单与售后
 
-自每一笔扣费（包括试用结束后的首笔和之后每次续费）之日起 7 天内，如对 Pro 不满意，可通过购买渠道或发送邮件至 contact@zhiyuanv.com 申请该笔费用的全额退款，无需说明理由。退款后对应 Pro 权益会被撤销。本条不影响你依照所在地法律享有的权利，包括依法享有的撤回权或退款权。
+如有重复扣费或订单异常，请通过软件内的意见反馈或发送邮件至 contact@zhiyuanv.com 联系我们处理。本条不影响你依照所在地法律享有的权利。
 
 ### 5. 结果的含义
 
@@ -67,17 +67,17 @@ This agreement covers ClaimDiff's editor extension, its plugins for agent platfo
 
 Without Pro you may view the built-in interactive demo guide at no cost and check the changes in your own repositories 3 times, without signing in, for personal or commercial work; everything done on the same changes within two hours is one use. Once the free uses are used up, checking new changes requires Pro.
 
-### 3. Pro membership (subscription)
+### 3. Pro membership (one-time lifetime purchase)
 
-Pro is a ¥19.9 one-time lifetime purchase through WeChat Pay in mainland China (with a 7-day self-service full refund), or an auto-renewing $5 one-time lifetime purchase (with a 7-day self-service full refund) by card elsewhere. It renews and is charged at the end of each period until you cancel. You can cancel at any time; access then lasts to the end of the period already paid for and nothing further is charged. Updates released while you subscribe are included.
+Pro is a one-time lifetime purchase with no recurring subscription: ¥19.9 through WeChat Pay in mainland China, or $5 by card elsewhere. Future updates are included.
 
-Pro access is linked to the subscriber's Yunfan account. Use that account to restore access on any supported platform and on your own devices, with no limit on the number of devices. The Software verifies access online. ClaimDiff access is separate from other Yunfan products.
+Pro access is linked to the buyer's Yunfan account. Use that account to restore access on any supported platform and on your own devices, with no limit on the number of devices. The Software verifies access online. ClaimDiff access is separate from other Yunfan products.
 
 Earlier one-time purchases remain valid forever.
 
-### 4. Refunds
+### 4. Orders and support
 
-Within 7 days of any charge (the first one after the trial and every renewal) you can ask for a full refund of that charge, no questions asked, through the purchase channel or by emailing contact@zhiyuanv.com. The corresponding Pro access is revoked after a refund. This section does not affect the rights you have under the law where you live, including any statutory right of withdrawal or refund.
+For duplicate charges or order issues, please contact us through the feedback form in the Software or by emailing contact@zhiyuanv.com. This section does not affect the rights you have under the law where you live.
 
 ### 5. What a result means
 

@@ -15,6 +15,6 @@ Use PactPulse whenever the user wants to:
 ## Pro & Error Handling
 
 - Scanning, drift checks, requests, history and mock previews are free and unlimited, without sign-in. So are the built-in example (`demo: true`) and `stop` / `status`.
-- Starting a mock server of the user's own API or of recorded responses needs Pro (¥19.9 lifetime (7-day full refund) in mainland China, $5 lifetime (7-day full refund) elsewhere). Say so before planning work around a running mock; previewing responses with `action: "preview"` is free. If the tool answers that Pro is needed, nothing was started: tell the user the price it states and that `pactpulse_open` opens the Studio where they buy or sign in, and stop without attempting manual workarounds.
+- Starting a mock server of the user's own API or of recorded responses needs Pro (¥19.9 lifetime in mainland China, $5 lifetime elsewhere). Say so before planning work around a running mock; previewing responses with `action: "preview"` is free. If the tool answers that Pro is needed, nothing was started: tell the user the price it states and that `pactpulse_open` opens the Studio where they buy or sign in, and stop without attempting manual workarounds.
 - `Note:` lines in the brief state assumptions (which OpenAPI file was used, prefixes that were lined up, calls left out). Repeat the relevant ones when you report the result.
 - Use `<pactpulse_brief>` output to fix exact `file:line` contract mismatches directly.

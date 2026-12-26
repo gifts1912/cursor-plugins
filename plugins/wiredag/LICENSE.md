@@ -12,7 +12,7 @@
 
 ### 2. 免费使用次数与购买
 
-未开通 Pro 时可免费使用本软件 5 次，无需登录，可用于个人或商业用途；两小时内在同一个工作区目录里的操作算同一次。次数用完后，处理新的试验图需要 WireDag Pro。Pro 为一次买断终身有效：中国大陆为 ¥19.9（微信支付，购后 7 天内无理由全额退款），其他地区为 $5（银行卡，购后 7 天内无理由全额退款），无自动续费。同一云帆账号跨平台、多设备通用。
+未开通 Pro 时可免费使用本软件 5 次，无需登录，可用于个人或商业用途；两小时内在同一个工作区目录里的操作算同一次。次数用完后，处理新的试验图需要 WireDag Pro。Pro 为一次买断终身有效：中国大陆为 ¥19.9（微信支付），其他地区为 $5（银行卡），无自动续费。同一云帆账号跨平台、多设备通用。
 
 ### 3. Pro 会员
 
@@ -32,7 +32,7 @@ This Agreement governs the WireDag editor extensions, AI coding agent plugins, C
 
 ### 2. Free Uses & Purchase
 
-Without Pro you may use the Software 5 times at no cost and without signing in, for personal or commercial work; everything done in the same workspace folder within two hours is one use. Once the free uses are used up, working on a new experiment requires WireDag Pro, a one-time lifetime purchase: ¥19.9 in mainland China (WeChat Pay, 7-day full refund) or $5 elsewhere (card, 7-day full refund), with no recurring subscription. Pro is bound to your Yunfan account and works across supported platforms and your own devices.
+Without Pro you may use the Software 5 times at no cost and without signing in, for personal or commercial work; everything done in the same workspace folder within two hours is one use. Once the free uses are used up, working on a new experiment requires WireDag Pro, a one-time lifetime purchase: ¥19.9 in mainland China (WeChat Pay) or $5 elsewhere (card), with no recurring subscription. Pro is bound to your Yunfan account and works across supported platforms and your own devices.
 
 ### 3. Local-First Data Privacy
 

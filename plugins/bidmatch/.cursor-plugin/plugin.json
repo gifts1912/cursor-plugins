@@ -1,7 +1,7 @@
 {
   "name": "bidmatch",
   "displayName": "Tender Compliance & Bid Checker · BidMatch",
-  "version": "0.1.22",
+  "version": "0.1.24",
   "description": "Tender compliance and bid checker for Chinese-language tenders: extract starred mandatory clauses, qualification and scoring items, find each response in your bid with page or section refs, and flag omissions and deviations. Parsed locally.",
   "author": {
     "name": "Zhiyuan Vision",

@@ -54,7 +54,7 @@ ID numbers or amounts — keep it that way: do not open, print or summarize the 
 - Output folder not empty → ask for a new folder.
 - Without Pro, reading and checking a whole sheet is free and unlimited, and payslips are free for the first 3 employees of a sheet
   (all of them when the sheet has 3 or fewer). `preview_payroll` says so when it applies: tell the user in step 2, before splitting.
-  Making payslips for more than 3 employees needs Pro (¥19.9 lifetime (7-day full refund) in mainland China or $5 lifetime (7-day full refund) elsewhere).
+  Making payslips for more than 3 employees needs Pro (¥19.9 lifetime in mainland China or $5 lifetime elsewhere).
   When `split_payroll` answers that, nothing was written: give the user the price and the address in the answer and stop until they choose.
   Call it again with `firstThreeOnly: true` only if they choose the free first 3, and then say how many employees have no payslip.
   Never cut the sheet into smaller files to get around it.
