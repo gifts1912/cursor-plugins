@@ -1,7 +1,7 @@
 {
   "name": "inkmap",
   "displayName": "Markdown Mindmap · Inkmap",
-  "version": "0.3.62",
+  "version": "0.3.63",
   "description": "Markdown mindmap & Mermaid flowchart: AI answers too long? See .md as an editable mind map & outline and get the point fast (Markmap alternative); edit tables, flowcharts & images in place, as in Word. For VS Code, Cursor & Claude; local.",
   "author": {
     "name": "Zhiyuan Vision",
