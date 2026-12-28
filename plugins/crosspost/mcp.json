@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "crosspost": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "multi-platform-content-repurpose-crosspost-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

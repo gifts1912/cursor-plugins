@@ -34,6 +34,11 @@
       "description": "Software copyright and source code PDF for China copyright registration: turn a repository into the 60-page source document (Word and PDF, 50 lines per page), lay out the user manual, count form characters, check correction risks. Local."
     },
     {
+      "name": "crosspost",
+      "source": "./plugins/crosspost",
+      "description": "Content repurpose & cross-post: turn one draft into Xiaohongshu (RedNote), WeChat, Zhihu, Toutiao and Douyin script versions; numbers, names and quotes are checked, title length and hashtags fit each platform. Local, no auto-posting."
+    },
+    {
       "name": "cvtailor",
       "source": "./plugins/cvtailor",
       "description": "Resume optimizer and JD match: check your resume against a job description line by line, see proof or gaps, and get edits as tracked changes in your Word file."

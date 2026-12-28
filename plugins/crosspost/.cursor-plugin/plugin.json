@@ -1,0 +1,41 @@
+{
+  "name": "crosspost",
+  "displayName": "Content Repurpose & Cross-Post · CrossPost",
+  "version": "0.1.0",
+  "description": "Content repurpose & cross-post: turn one draft into Xiaohongshu (RedNote), WeChat, Zhihu, Toutiao and Douyin script versions; numbers, names and quotes are checked, title length and hashtags fit each platform. Local, no auto-posting.",
+  "author": {
+    "name": "Zhiyuan Vision"
+  },
+  "homepage": "https://zhiyuanv.com/crosspost.html",
+  "license": "UNLICENSED",
+  "keywords": [
+    "一稿多发",
+    "公众号转小红书",
+    "多平台改写",
+    "小红书文案",
+    "文案改写",
+    "口播稿",
+    "一鱼多吃",
+    "改写",
+    "小红书",
+    "公众号",
+    "抖音",
+    "视频号",
+    "知乎",
+    "蚁小二",
+    "repurpose",
+    "cross-post",
+    "multi-platform",
+    "content repurposing",
+    "xiaohongshu",
+    "rednote",
+    "copywriting",
+    "deepseek",
+    "mcp",
+    "crosspost"
+  ],
+  "skills": "./skills",
+  "mcpServers": "./mcp.json",
+  "logo": "assets/logo.png",
+  "repository": "https://github.com/gifts1912/multi-platform-content-repurpose-crosspost"
+}
