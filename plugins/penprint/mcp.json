@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "penprint": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "writing-style-content-analytics-penprint-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

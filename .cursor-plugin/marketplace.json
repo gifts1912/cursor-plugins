@@ -19,6 +19,11 @@
       "description": "Tender compliance and bid checker for Chinese-language tenders: extract starred mandatory clauses, qualification and scoring items, find each response in your bid with page or section refs, and flag omissions and deviations. Parsed locally."
     },
     {
+      "name": "briefcheck",
+      "source": "./plugins/briefcheck",
+      "description": "Sponsored script & brief checker: turn a brand brief (Word, PDF, Excel) into a checklist, verify each item in your sponsored post or video script with quotes, flag missed selling points, ad-law conflicts and revision regressions. Local."
+    },
+    {
       "name": "citeproof",
       "source": "./plugins/citeproof",
       "description": "Citation and reference checker: look up every reference in Crossref, OpenAlex and Semantic Scholar, match DOI, title, authors and year, and flag retracted, missing or wrong references. Your manuscript is parsed locally."
@@ -114,9 +119,19 @@
       "description": "Payslip generator and payroll split: split a payroll sheet into one payslip per employee, protect each with its own password, draft one email per person, and check headcount and totals. Salary data stays local, never sent to the AI."
     },
     {
+      "name": "penprint",
+      "source": "./plugins/penprint",
+      "description": "Writing style & content analytics for creators: learn your brand voice from past posts, find what works from Xiaohongshu, WeChat or Douyin exports (CSV, Excel), suggest topics not covered, check drafts sound like you. Local."
+    },
+    {
       "name": "plaintone",
       "source": "./plugins/plaintone",
       "description": "AI humanizer and Chinese rewrite: polish Chinese drafts by flagging machine-written sentences, saying why, and rewriting only those. Numbers, quotes and names are checked; exports Word with tracked changes. Detection runs locally."
+    },
+    {
+      "name": "postguard",
+      "source": "./plugins/postguard",
+      "description": "Banned words & ad compliance: check Xiaohongshu (RedNote), Douyin, WeChat Channels and WeChat posts for banned words, prohibited words, superlatives and diversion before posting, cite the rule, rewrite flagged lines, re-check. Runs locally."
     },
     {
       "name": "proofstage",

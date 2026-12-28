@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "postguard": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "banned-words-ad-compliance-postguard-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

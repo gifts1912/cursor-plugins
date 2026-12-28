@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "briefcheck": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "sponsored-script-brief-checker-briefcheck-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

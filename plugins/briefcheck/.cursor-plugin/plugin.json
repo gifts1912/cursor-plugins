@@ -1,0 +1,42 @@
+{
+  "name": "briefcheck",
+  "displayName": "Sponsored Script & Brief Checker · BriefCheck",
+  "version": "0.1.0",
+  "description": "Sponsored script & brief checker: turn a brand brief (Word, PDF, Excel) into a checklist, verify each item in your sponsored post or video script with quotes, flag missed selling points, ad-law conflicts and revision regressions. Local.",
+  "author": {
+    "name": "Zhiyuan Vision"
+  },
+  "homepage": "https://zhiyuanv.com/briefcheck.html",
+  "license": "UNLICENSED",
+  "keywords": [
+    "商单脚本检查",
+    "Brief核对",
+    "商单",
+    "商单脚本",
+    "广告脚本",
+    "brief核对",
+    "品牌方",
+    "达人",
+    "返稿",
+    "种草文案",
+    "脚本审核",
+    "交付核对",
+    "蒲公英",
+    "星图",
+    "sponsored script",
+    "brief",
+    "brief checker",
+    "brand brief",
+    "influencer",
+    "sponsored post",
+    "script review",
+    "compliance",
+    "deepseek",
+    "mcp",
+    "briefcheck"
+  ],
+  "skills": "./skills",
+  "mcpServers": "./mcp.json",
+  "logo": "assets/logo.png",
+  "repository": "https://github.com/gifts1912/sponsored-script-brief-checker-briefcheck"
+}
