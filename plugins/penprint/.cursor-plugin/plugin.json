@@ -1,7 +1,7 @@
 {
   "name": "penprint",
   "displayName": "Writing Style & Content Analytics · PenPrint",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Writing style & content analytics for creators: learn your brand voice from past posts, find what works from Xiaohongshu, WeChat or Douyin exports (CSV, Excel), suggest topics not covered, check drafts sound like you. Local.",
   "author": {
     "name": "Zhiyuan Vision"
