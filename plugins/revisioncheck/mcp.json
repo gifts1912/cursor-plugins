@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "revisioncheck": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "revisioncheck-mcp@0.1.1",
+        "mcp"
+      ]
+    }
+  }
+}

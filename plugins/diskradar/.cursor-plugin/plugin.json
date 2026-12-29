@@ -1,0 +1,40 @@
+{
+  "name": "diskradar",
+  "displayName": "Disk Space Monitor · DiskRadar",
+  "version": "0.1.1",
+  "description": "Disk Space Monitor — Track free space and fast growth in selected folders. Estimate time remaining and identify growing files. Local processing on your computer.",
+  "author": {
+    "name": "Yunfan"
+  },
+  "homepage": "https://zhiyuanv.com/diskradar.html",
+  "license": "UNLICENSED",
+  "keywords": [
+    "diskradar",
+    "磁盘空间监控",
+    "磁盘监控",
+    "Disk Space Monitor",
+    "disk",
+    "storage",
+    "space",
+    "monitor",
+    "filesystem",
+    "quota",
+    "alert",
+    "growth",
+    "capacity",
+    "trend",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp-server",
+    "mcp",
+    "local-first",
+    "typescript",
+    "codex",
+    "claude-code",
+    "cursor"
+  ],
+  "skills": "./skills",
+  "mcpServers": "./mcp.json",
+  "logo": "assets/logo.png",
+  "repository": "https://github.com/gifts1912/diskradar"
+}

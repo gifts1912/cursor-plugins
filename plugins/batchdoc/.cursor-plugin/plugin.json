@@ -1,0 +1,40 @@
+{
+  "name": "batchdoc",
+  "displayName": "Word Mail Merge · BatchDoc",
+  "version": "0.1.1",
+  "description": "Word Mail Merge — Merge spreadsheet rows into individual Word files. Preview samples and retry failed rows without overwriting files. Local processing on your computer.",
+  "author": {
+    "name": "Yunfan"
+  },
+  "homepage": "https://zhiyuanv.com/batchdoc.html",
+  "license": "UNLICENSED",
+  "keywords": [
+    "batchdoc",
+    "Word 批量套打",
+    "批量套打",
+    "Word Mail Merge",
+    "word",
+    "mail-merge",
+    "docx",
+    "excel",
+    "template",
+    "csv",
+    "roster",
+    "photo",
+    "printing",
+    "document",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp-server",
+    "mcp",
+    "local-first",
+    "typescript",
+    "codex",
+    "claude-code",
+    "cursor"
+  ],
+  "skills": "./skills",
+  "mcpServers": "./mcp.json",
+  "logo": "assets/logo.png",
+  "repository": "https://github.com/gifts1912/batchdoc"
+}

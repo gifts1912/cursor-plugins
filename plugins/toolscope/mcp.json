@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "toolscope": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "toolscope-mcp@0.1.1",
+        "mcp"
+      ]
+    }
+  }
+}

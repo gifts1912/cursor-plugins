@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "batchdoc": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "batchdoc-mcp@0.1.1",
+        "mcp"
+      ]
+    }
+  }
+}
