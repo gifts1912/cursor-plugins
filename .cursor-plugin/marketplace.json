@@ -21,7 +21,7 @@
     {
       "name": "briefcheck",
       "source": "./plugins/briefcheck",
-      "description": "Sponsored script & brief checker: turn a brand brief (Word, PDF, Excel) into a checklist, verify each item in your sponsored post or video script with quotes, flag missed selling points, ad-law conflicts and revision regressions. Local."
+      "description": "Sponsored script & brief checker: turn a brand brief (Word, PDF, Excel) into a checklist, verify each item in your influencer sponsored post or video script with quotes, flag missed points, ad-law conflicts and revision regressions locally."
     },
     {
       "name": "citeproof",
@@ -41,7 +41,7 @@
     {
       "name": "crosspost",
       "source": "./plugins/crosspost",
-      "description": "Content repurpose & cross-post: turn one draft into Xiaohongshu (RedNote), WeChat, Zhihu, Toutiao and Douyin script versions; numbers, names and quotes are checked, title length and hashtags fit each platform. Local, no auto-posting."
+      "description": "Content repurpose & cross-post: turn one draft into Xiaohongshu (RedNote), WeChat, WeChat Channels, Zhihu, Toutiao and Douyin video script versions; check numbers, names, quotes, title limits and hashtags locally with no auto-posting."
     },
     {
       "name": "cvtailor",
@@ -121,7 +121,7 @@
     {
       "name": "penprint",
       "source": "./plugins/penprint",
-      "description": "Writing style & content analytics for creators: learn your brand voice from past posts, find what works from Xiaohongshu, WeChat or Douyin exports (CSV, Excel), suggest topics not covered, check drafts sound like you. Local."
+      "description": "Writing style & content analytics: learn your personal brand voice and style guide from past posts, run creator analytics on Xiaohongshu (RedNote), WeChat or Douyin CSV/Excel exports, suggest deduped topic ideas, check draft style locally."
     },
     {
       "name": "plaintone",
@@ -131,7 +131,7 @@
     {
       "name": "postguard",
       "source": "./plugins/postguard",
-      "description": "Banned words & ad compliance: check Xiaohongshu (RedNote), Douyin, WeChat Channels and WeChat posts for banned words, prohibited words, superlatives and diversion before posting, cite the rule, rewrite flagged lines, re-check. Runs locally."
+      "description": "Banned words & ad compliance: check Xiaohongshu (RedNote), Douyin, WeChat Channels and WeChat posts for banned words, prohibited words, sensitive words, superlatives and diversion, cite rules, rewrite flagged lines, re-check locally."
     },
     {
       "name": "proofstage",

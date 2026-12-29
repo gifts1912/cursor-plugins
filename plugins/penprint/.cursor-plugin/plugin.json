@@ -1,8 +1,8 @@
 {
   "name": "penprint",
   "displayName": "Writing Style & Content Analytics · PenPrint",
-  "version": "0.1.3",
-  "description": "Writing style & content analytics for creators: learn your brand voice from past posts, find what works from Xiaohongshu, WeChat or Douyin exports (CSV, Excel), suggest topics not covered, check drafts sound like you. Local.",
+  "version": "0.1.4",
+  "description": "Writing style & content analytics: learn your personal brand voice and style guide from past posts, run creator analytics on Xiaohongshu (RedNote), WeChat or Douyin CSV/Excel exports, suggest deduped topic ideas, check draft style locally.",
   "author": {
     "name": "Zhiyuan Vision"
   },
@@ -15,6 +15,10 @@
     "文风",
     "文风学习",
     "数据复盘",
+    "去AI腔",
+    "去AI味",
+    "个人文风",
+    "小红书复盘",
     "选题灵感",
     "爆款选题",
     "选题",
