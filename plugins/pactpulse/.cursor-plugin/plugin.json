@@ -1,8 +1,8 @@
 {
   "name": "pactpulse",
   "displayName": "API Contract Drift & OpenAPI Mock · PactPulse",
-  "version": "0.1.20",
-  "description": "API contract drift & OpenAPI mock: compare backend routes, OpenAPI 3.x specs and frontend fetch/axios calls for 7 kinds of API mismatch, send .http and SSE requests in a local API client, and run a 127.0.0.1 mock server. 100% local.",
+  "version": "0.1.21",
+  "description": "API contract drift & OpenAPI mock: align Express/Fastify/Next.js/FastAPI/Spring/Go routes, OpenAPI 3.x specs and frontend callers, run .http & SSE requests locally, and start a deterministic 127.0.0.1 mock server.",
   "author": {
     "name": "Zhiyuan Vision",
     "email": "contact@zhiyuanv.com",

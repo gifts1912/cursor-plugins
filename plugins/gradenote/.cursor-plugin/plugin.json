@@ -1,8 +1,8 @@
 {
   "name": "gradenote",
   "displayName": "Grade Analysis & Student Comments · GradeNote",
-  "version": "0.1.20",
-  "description": "Grade analysis and student comments: import a class score sheet, get averages, pass rates, score bands and progress, and draft an end-of-term comment for each student from your keywords. Stats stay local; your model never sees names.",
+  "version": "0.1.21",
+  "description": "Grade analysis, teacher gradebook and student comments: import class Excel/CSV scores to compute averages, pass rates, bands and progress locally, and draft report card comments without sending student names to AI.",
   "author": {
     "name": "Zhiyuan Vision",
     "email": "contact@zhiyuanv.com",

@@ -1,8 +1,8 @@
 {
   "name": "proofstage",
   "displayName": "Visual Regression & E2E Testing · ProofStage",
-  "version": "0.1.21",
-  "description": "Visual regression & E2E testing: screenshot diff two PNGs with changed regions boxed, compile user journeys into Playwright test code, run selector healing on broken locators, and tie 4xx/5xx errors to steps in a PR report. 100% local.",
+  "version": "0.1.22",
+  "description": "Visual regression, pixel diff & E2E testing: run screenshot comparison with changed areas boxed, generate Playwright tests, run self-healing selectors on broken locators, and diagnose trace.zip/HAR locally.",
   "author": {
     "name": "Zhiyuan Vision",
     "email": "contact@zhiyuanv.com",

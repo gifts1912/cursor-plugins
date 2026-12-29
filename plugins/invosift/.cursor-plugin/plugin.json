@@ -1,8 +1,8 @@
 {
   "name": "invosift",
   "displayName": "Duplicate Invoice & Expense Report · InvoSift",
-  "version": "0.1.20",
-  "description": "Duplicate invoice check and expense report: read Chinese e-invoices in PDF, OFD and XML from a folder, list number, date and amount, flag duplicate claims, and fill your company's expense Excel template. Parsed locally; no verification.",
+  "version": "0.1.21",
+  "description": "Duplicate invoice check and reimbursement expense report: batch-parse Chinese fapiao e-invoices (PDF, OFD, XML) and rail tickets, flag duplicate claims, and export accounting Excel sheets locally without verification.",
   "author": {
     "name": "Zhiyuan Vision",
     "email": "contact@zhiyuanv.com",

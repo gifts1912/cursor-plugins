@@ -9,24 +9,14 @@
   },
   "plugins": [
     {
-      "name": "actioninbox",
-      "source": "./plugins/actioninbox",
-      "description": "Agent Approval Inbox — Organize pending approvals and failed events. Group repeated events and snooze reminders. Local processing on your computer."
-    },
-    {
       "name": "archlens",
       "source": "./plugins/archlens",
       "description": "Codebase graph & blast radius: map the dependency graph of TypeScript, JavaScript, Python, Go & Rust repos, run impact analysis before a refactor (callers, routes, tests), find circular dependency cycles and layer violations. 100% local."
     },
     {
-      "name": "batchdoc",
-      "source": "./plugins/batchdoc",
-      "description": "Word Mail Merge — Merge spreadsheet rows into individual Word files. Preview samples and retry failed rows without overwriting files. Local processing on your computer."
-    },
-    {
       "name": "bidmatch",
       "source": "./plugins/bidmatch",
-      "description": "Tender compliance and bid checker for Chinese-language tenders: extract starred mandatory clauses, qualification and scoring items, find each response in your bid with page or section refs, and flag omissions and deviations. Parsed locally."
+      "description": "Tender compliance and bid checker: parse RFP and tender documents (PDF, Word) for mandatory starred clauses and scoring items, verify your bidding proposal with page refs, and export a deviation table locally."
     },
     {
       "name": "briefcheck",
@@ -36,7 +26,7 @@
     {
       "name": "citeproof",
       "source": "./plugins/citeproof",
-      "description": "Citation and reference checker: look up every reference in Crossref, OpenAlex and Semantic Scholar, match DOI, title, authors and year, and flag retracted, missing or wrong references. Your manuscript is parsed locally."
+      "description": "Citation and reference checker: verify bibliography entries in Crossref, DataCite (arXiv), OpenAlex and Semantic Scholar by DOI, title and year, flagging hallucinated citations, retractions or errors locally."
     },
     {
       "name": "claimdiff",
@@ -44,14 +34,9 @@
       "description": "Git diff review & split commit: review AI changes by feature across multi-file git diffs, flag claims with no code and silent edits, then commit or revert one feature at a time. AI code review for Cursor, Claude Code & VS Code, 100% local."
     },
     {
-      "name": "collectcheck",
-      "source": "./plugins/collectcheck",
-      "description": "Assignment Submission Tracker — Match submitted files to a class roster. Compare rounds and export missing items to Excel. Local processing on your computer."
-    },
-    {
       "name": "copyreg",
       "source": "./plugins/copyreg",
-      "description": "Software copyright and source code PDF for China copyright registration: turn a repository into the 60-page source document (Word and PDF, 50 lines per page), lay out the user manual, count form characters, check correction risks. Local."
+      "description": "Software copyright and 60-page source code document builder: turn a repository into 50-line/page Word & PDF source files, lay out the user manual with screenshots, and check registration form counts locally."
     },
     {
       "name": "crosspost",
@@ -61,17 +46,12 @@
     {
       "name": "cvtailor",
       "source": "./plugins/cvtailor",
-      "description": "Resume optimizer and JD match: check your resume against a job description line by line, see proof or gaps, and get edits as tracked changes in your Word file."
+      "description": "Resume optimizer and JD match: tailor your Word resume (.docx) line by line against a job description for ATS keyword match, see proof or gaps without fabricated claims, and write tracked changes locally."
     },
     {
       "name": "defensedeck",
       "source": "./plugins/defensedeck",
-      "description": "Thesis defense PPT and slides: turn a thesis (Word) into an editable PowerPoint presentation for a defense, proposal or group meeting, with your school's template, your own figures and tables, and speaker notes. Numbers are checked."
-    },
-    {
-      "name": "diskradar",
-      "source": "./plugins/diskradar",
-      "description": "Disk Space Monitor — Track free space and fast growth in selected folders. Estimate time remaining and identify growing files. Local processing on your computer."
+      "description": "Thesis defense PPT and academic slides: turn a Word dissertation or thesis into an editable PowerPoint presentation (.pptx) for defense, proposal or group meeting with school templates, figures and speaker notes locally."
     },
     {
       "name": "domcraft",
@@ -81,7 +61,7 @@
     {
       "name": "exampress",
       "source": "./plugins/exampress",
-      "description": "Exam paper maker and quiz builder: pick questions from your own bank by topic and difficulty, lay them out as an A3 two-column Word paper with binding line and page numbers, plus answer page and blueprint table. Runs on your computer."
+      "description": "Exam paper maker and quiz builder: turn your Word test papers or Excel question bank into an A3 two-column Word exam paper or worksheet for teachers, complete with answer key and blueprint table locally."
     },
     {
       "name": "glotgrid",
@@ -91,7 +71,7 @@
     {
       "name": "gradenote",
       "source": "./plugins/gradenote",
-      "description": "Grade analysis and student comments: import a class score sheet, get averages, pass rates, score bands and progress, and draft an end-of-term comment for each student from your keywords. Stats stay local; your model never sees names."
+      "description": "Grade analysis, teacher gradebook and student comments: import class Excel/CSV scores to compute averages, pass rates, bands and progress locally, and draft report card comments without sending student names to AI."
     },
     {
       "name": "inkmap",
@@ -101,7 +81,7 @@
     {
       "name": "invosift",
       "source": "./plugins/invosift",
-      "description": "Duplicate invoice check and expense report: read Chinese e-invoices in PDF, OFD and XML from a folder, list number, date and amount, flag duplicate claims, and fill your company's expense Excel template. Parsed locally; no verification."
+      "description": "Duplicate invoice check and reimbursement expense report: batch-parse Chinese fapiao e-invoices (PDF, OFD, XML) and rail tickets, flag duplicate claims, and export accounting Excel sheets locally without verification."
     },
     {
       "name": "keepfix",
@@ -126,7 +106,7 @@
     {
       "name": "pactpulse",
       "source": "./plugins/pactpulse",
-      "description": "API contract drift & OpenAPI mock: compare backend routes, OpenAPI 3.x specs and frontend fetch/axios calls for 7 kinds of API mismatch, send .http and SSE requests in a local API client, and run a 127.0.0.1 mock server. 100% local."
+      "description": "API contract drift & OpenAPI mock: align Express/Fastify/Next.js/FastAPI/Spring/Go routes, OpenAPI 3.x specs and frontend callers, run .http & SSE requests locally, and start a deterministic 127.0.0.1 mock server."
     },
     {
       "name": "paperplot",
@@ -136,7 +116,7 @@
     {
       "name": "payslice",
       "source": "./plugins/payslice",
-      "description": "Payslip generator and payroll split: split a payroll sheet into one payslip per employee, protect each with its own password, draft one email per person, and check headcount and totals. Salary data stays local, never sent to the AI."
+      "description": "Payslip generator and Excel payroll split: split a payroll Excel sheet into one password-protected payslip per employee, draft individual emails, and verify headcount and totals locally without sending salary data to AI."
     },
     {
       "name": "penprint",
@@ -146,7 +126,7 @@
     {
       "name": "plaintone",
       "source": "./plugins/plaintone",
-      "description": "AI humanizer and Chinese rewrite: polish Chinese drafts by flagging machine-written sentences, saying why, and rewriting only those. Numbers, quotes and names are checked; exports Word with tracked changes. Detection runs locally."
+      "description": "AI humanizer and Chinese copywriting rewrite: flag machine-written sentences and clichés locally, rewrite only flagged lines to polish style while locking numbers, quotes and names, and export tracked-changes Word."
     },
     {
       "name": "postguard",
@@ -156,22 +136,12 @@
     {
       "name": "proofstage",
       "source": "./plugins/proofstage",
-      "description": "Visual regression & E2E testing: screenshot diff two PNGs with changed regions boxed, compile user journeys into Playwright test code, run selector healing on broken locators, and tie 4xx/5xx errors to steps in a PR report. 100% local."
+      "description": "Visual regression, pixel diff & E2E testing: run screenshot comparison with changed areas boxed, generate Playwright tests, run self-healing selectors on broken locators, and diagnose trace.zip/HAR locally."
     },
     {
       "name": "redmast",
       "source": "./plugins/redmast",
-      "description": "Official document format and gongwen check: turn a Markdown or Word draft into the GB/T 9704 layout with masthead, document number, imprint and page numbers, or check an existing .docx clause by clause. Files are parsed locally."
-    },
-    {
-      "name": "revisioncheck",
-      "source": "./plugins/revisioncheck",
-      "description": "Manuscript Revision Review — Cross-check reviewer comments against replies and manuscript edits. Verify quotes and flag unsupported claims. Local processing on your computer."
-    },
-    {
-      "name": "runwatch",
-      "source": "./plugins/runwatch",
-      "description": "Scheduled Task Monitor — Check scheduled reports against receipts and business dates. Separate delivery, execution, model and file evidence. Local processing on your computer."
+      "description": "Official document format and gongwen check: format a Word or Markdown draft into a GB/T 9704 government red-header document (.docx), or check official document formatting clause by clause locally."
     },
     {
       "name": "schemadock",
@@ -181,7 +151,7 @@
     {
       "name": "scorelens",
       "source": "./plugins/scorelens",
-      "description": "Shenlun essay grading: extract scoring points from the given materials with sources, mark each hit, partial or missed, check word count and structure, comment in Word, and log lost points locally. Reference scoring for civil service exams."
+      "description": "Shenlun essay grading for civil service exam prep: extract scoring points from materials with sources, check hit or missed points, word count and structure, and write feedback comments to Word locally."
     },
     {
       "name": "sheetforge",
@@ -196,22 +166,17 @@
     {
       "name": "thesisfit",
       "source": "./plugins/thesisfit",
-      "description": "Thesis format and Word template fitting: fit a thesis or dissertation to your school's template, build the table of contents, section page numbers, chapter headers and figure captions, format the bibliography and citations to GB/T 7714."
+      "description": "Thesis format and Word template fitting: fit a thesis or dissertation (.docx) to your school Word template, auto-build table of contents, section page numbers, headers, captions and GB/T 7714 bibliography locally."
     },
     {
       "name": "tokenlid",
       "source": "./plugins/tokenlid",
-      "description": "Token cost estimate and budget limit: estimate a task's cost before it runs from past sessions, add up spend with DeepSeek peak, off-peak and cache rates, warn at 80% and stop tool calls at 100% in DeepSeek Harness and Claude Code."
-    },
-    {
-      "name": "toolscope",
-      "source": "./plugins/toolscope",
-      "description": "MCP Configuration Audit — Compare tool declarations across local configurations. Explain missing evidence and version mismatches without running commands. Local processing on your computer."
+      "description": "Token cost estimate, API cost usage tracker and spend limit: estimate task cost from local history, track DeepSeek API peak/off-peak/cache token usage across subagents, warn at 80% and stop runaway agents at 100%."
     },
     {
       "name": "undovault",
       "source": "./plugins/undovault",
-      "description": "Undo delete and file snapshot: before an AI agent deletes, moves or overwrites files, snapshot them; restore with a one-click rollback from a timeline. Automatic in Claude Code, Cursor, Codex and DeepSeek Harness; snapshots stay local."
+      "description": "Undo delete, file recovery and snapshot rollback: save affected files before an AI agent deletes, moves or overwrites them (even rm -rf), then review the timeline and restore backups locally with no git needed."
     },
     {
       "name": "warmpass",
@@ -221,7 +186,7 @@
     {
       "name": "welayout",
       "source": "./plugins/welayout",
-      "description": "WeChat article formatter: convert Word or Markdown to WeChat Official Account HTML with inline styles, highlighted code, lists and tables the editor keeps, links as reference notes, sidebar preview and one-click copy. Runs locally."
+      "description": "WeChat article formatter: convert Word or Markdown to WeChat Official Account HTML with inline CSS, highlighted code, math, lists and tables, links as reference notes, sidebar preview and one-click copy. Local."
     },
     {
       "name": "wiredag",
