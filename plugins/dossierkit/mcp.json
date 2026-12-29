@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "dossierkit": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "pdf-binder-bookmarks-dossierkit-mcp@0.1.1",
+        "mcp"
+      ]
+    }
+  }
+}

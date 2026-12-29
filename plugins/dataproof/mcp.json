@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "dataproof": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "manuscript-data-check-dataproof-mcp@0.1.1",
+        "mcp"
+      ]
+    }
+  }
+}

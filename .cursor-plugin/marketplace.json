@@ -64,6 +64,11 @@
       "description": "Resume optimizer and JD match: tailor your Word resume (.docx) line by line against a job description for ATS keyword match, see proof or gaps without fabricated claims, and write tracked changes locally."
     },
     {
+      "name": "dataproof",
+      "source": "./plugins/dataproof",
+      "description": "Manuscript Data & Excel Check: Compare manuscript numbers with Excel or CSV tables. Trace claims to cells, check percentage points and relative changes, and review updated sheets locally."
+    },
+    {
       "name": "defensedeck",
       "source": "./plugins/defensedeck",
       "description": "Thesis defense PPT and academic slides: turn a Word dissertation or thesis into an editable PowerPoint presentation (.pptx) for defense, proposal or group meeting with school templates, figures and speaker notes locally."
@@ -79,6 +84,11 @@
       "description": "AI slop UI linter & WCAG contrast: audit HTML, JSX, Vue and CSS with 72 local rules (purple gradients, neon glow, off-grid spacing), get contrast fixes, locate elements to file:line, apply 10 design system presets. No LLM calls."
     },
     {
+      "name": "dossierkit",
+      "source": "./plugins/dossierkit",
+      "description": "PDF Binder & Bookmarks: Check missing evidence against a roster, match PDF pages and merge files with a table of contents and bookmarks. Rebuild page numbers after replacements. Process files locally."
+    },
+    {
       "name": "exampress",
       "source": "./plugins/exampress",
       "description": "Exam paper maker and quiz builder: turn your Word test papers or Excel question bank into an A3 two-column Word exam paper or worksheet for teachers, complete with answer key and blueprint table locally."
@@ -92,6 +102,21 @@
       "name": "gradenote",
       "source": "./plugins/gradenote",
       "description": "Grade analysis, teacher gradebook and student comments: import class Excel/CSV scores to compute averages, pass rates, bands and progress locally, and draft report card comments without sending student names to AI."
+    },
+    {
+      "name": "grantbudget",
+      "source": "./plugins/grantbudget",
+      "description": "Grant Budget & Justification: Build a research budget, reconcile partner transfers and check the justification against line items. Export Excel, Word and HTML reports locally."
+    },
+    {
+      "name": "grantproof",
+      "source": "./plugins/grantproof",
+      "description": "Grant Proposal & Checklist: Review NSFC application requirements, flag missing attachments and conflicting years in Word and PDF drafts. Export a review checklist. Files are processed locally."
+    },
+    {
+      "name": "granttrack",
+      "source": "./plugins/granttrack",
+      "description": "Grant Number & Funding Check: Find grant numbers in PDF acknowledgments. Check funding agencies and author lists, review project links and export evidence for grant reporting locally."
     },
     {
       "name": "inkmap",
@@ -164,6 +189,11 @@
       "description": "Official document format and gongwen check: format a Word or Markdown draft into a GB/T 9704 government red-header document (.docx), or check official document formatting clause by clause locally."
     },
     {
+      "name": "researchmap",
+      "source": "./plugins/researchmap",
+      "description": "Research Flowchart & PPTX: Turn a research outline into an editable PowerPoint diagram or SVG with 3 layouts. Check missing links and revisit nodes after edits. Runs locally."
+    },
+    {
       "name": "revisioncheck",
       "source": "./plugins/revisioncheck",
       "description": "Manuscript Revision Review — Cross-check reviewer comments against replies and manuscript edits. Verify quotes and flag unsupported claims. Local processing on your computer."
@@ -192,6 +222,11 @@
       "name": "shipshield",
       "source": "./plugins/shipshield",
       "description": "Secret scan and SBOM license check: find leaked API keys (git history too), typosquatting and suspected slopsquatting packages, CWE SAST issues and GPL risks; export a CycloneDX SBOM. Local code security for Cursor, Claude Code, VS Code."
+    },
+    {
+      "name": "statproof",
+      "source": "./plugins/statproof",
+      "description": "Statistics Check & P-value Review: Recalculate p-values from t and F tests, account for rounding and flag threshold conflicts. Review reported statistics in Word or plain text locally."
     },
     {
       "name": "thesisfit",

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "grantbudget": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "grant-budget-calculator-grantbudget-mcp@0.1.1",
+        "mcp"
+      ]
+    }
+  }
+}

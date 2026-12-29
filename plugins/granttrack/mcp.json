@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "granttrack": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "grant-number-funding-check-granttrack-mcp@0.1.1",
+        "mcp"
+      ]
+    }
+  }
+}
