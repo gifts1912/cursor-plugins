@@ -34,6 +34,11 @@
       "description": "Sponsored script & brief checker: turn a brand brief (Word, PDF, Excel) into a checklist, verify each item in your influencer sponsored post or video script with quotes, flag missed points, ad-law conflicts and revision regressions locally."
     },
     {
+      "name": "citefolio",
+      "source": "./plugins/citefolio",
+      "description": "Citation Impact Report: Find citing papers with OpenAlex, locate PDF citations and review expert matches. Export 2 formats locally after review. Public beta."
+    },
+    {
       "name": "citeproof",
       "source": "./plugins/citeproof",
       "description": "Citation and reference checker: verify bibliography entries in Crossref, DataCite (arXiv), OpenAlex and Semantic Scholar by DOI, title and year, flagging hallucinated citations, retractions or errors locally."

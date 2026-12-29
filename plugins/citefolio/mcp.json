@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "citefolio": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "citation-impact-report-citefolio-mcp@0.7.0",
+        "mcp"
+      ]
+    }
+  }
+}
