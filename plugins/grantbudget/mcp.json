@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "grant-budget-calculator-grantbudget-mcp@0.1.1",
+        "grant-budget-calculator-grantbudget-mcp@0.1.2",
         "mcp"
       ]
     }

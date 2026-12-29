@@ -1,7 +1,7 @@
 {
   "name": "grantbudget",
   "displayName": "Grant Budget & Justification · GrantBudget",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Grant Budget & Justification: Build a research budget, reconcile partner transfers and check the justification against line items. Export Excel, Word and HTML reports locally.",
   "author": {
     "name": "Zhiyuan Vision",

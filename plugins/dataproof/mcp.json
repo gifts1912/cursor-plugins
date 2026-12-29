@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "manuscript-data-check-dataproof-mcp@0.1.1",
+        "manuscript-data-check-dataproof-mcp@0.1.2",
         "mcp"
       ]
     }
