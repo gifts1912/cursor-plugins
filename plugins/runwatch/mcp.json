@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "runwatch": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "runwatch-mcp@0.1.1",
+        "mcp"
+      ]
+    }
+  }
+}

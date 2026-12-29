@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "diskradar": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "diskradar-mcp@0.1.1",
+        "mcp"
+      ]
+    }
+  }
+}

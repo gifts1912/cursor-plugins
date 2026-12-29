@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "actioninbox": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "actioninbox-mcp@0.1.1",
+        "mcp"
+      ]
+    }
+  }
+}

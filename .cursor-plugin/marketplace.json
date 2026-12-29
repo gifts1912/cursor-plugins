@@ -9,9 +9,19 @@
   },
   "plugins": [
     {
+      "name": "actioninbox",
+      "source": "./plugins/actioninbox",
+      "description": "Agent Approval Inbox — Organize pending approvals and failed events. Group repeated events and snooze reminders. Local processing on your computer."
+    },
+    {
       "name": "archlens",
       "source": "./plugins/archlens",
       "description": "Codebase graph & blast radius: map the dependency graph of TypeScript, JavaScript, Python, Go & Rust repos, run impact analysis before a refactor (callers, routes, tests), find circular dependency cycles and layer violations. 100% local."
+    },
+    {
+      "name": "batchdoc",
+      "source": "./plugins/batchdoc",
+      "description": "Word Mail Merge — Merge spreadsheet rows into individual Word files. Preview samples and retry failed rows without overwriting files. Local processing on your computer."
     },
     {
       "name": "bidmatch",
@@ -34,6 +44,11 @@
       "description": "Git diff review & split commit: review AI changes by feature across multi-file git diffs, flag claims with no code and silent edits, then commit or revert one feature at a time. AI code review for Cursor, Claude Code & VS Code, 100% local."
     },
     {
+      "name": "collectcheck",
+      "source": "./plugins/collectcheck",
+      "description": "Assignment Submission Tracker — Match submitted files to a class roster. Compare rounds and export missing items to Excel. Local processing on your computer."
+    },
+    {
       "name": "copyreg",
       "source": "./plugins/copyreg",
       "description": "Software copyright and 60-page source code document builder: turn a repository into 50-line/page Word & PDF source files, lay out the user manual with screenshots, and check registration form counts locally."
@@ -52,6 +67,11 @@
       "name": "defensedeck",
       "source": "./plugins/defensedeck",
       "description": "Thesis defense PPT and academic slides: turn a Word dissertation or thesis into an editable PowerPoint presentation (.pptx) for defense, proposal or group meeting with school templates, figures and speaker notes locally."
+    },
+    {
+      "name": "diskradar",
+      "source": "./plugins/diskradar",
+      "description": "Disk Space Monitor — Track free space and fast growth in selected folders. Estimate time remaining and identify growing files. Local processing on your computer."
     },
     {
       "name": "domcraft",
@@ -144,6 +164,16 @@
       "description": "Official document format and gongwen check: format a Word or Markdown draft into a GB/T 9704 government red-header document (.docx), or check official document formatting clause by clause locally."
     },
     {
+      "name": "revisioncheck",
+      "source": "./plugins/revisioncheck",
+      "description": "Manuscript Revision Review — Cross-check reviewer comments against replies and manuscript edits. Verify quotes and flag unsupported claims. Local processing on your computer."
+    },
+    {
+      "name": "runwatch",
+      "source": "./plugins/runwatch",
+      "description": "Scheduled Task Monitor — Check scheduled reports against receipts and business dates. Separate delivery, execution, model and file evidence. Local processing on your computer."
+    },
+    {
       "name": "schemadock",
       "source": "./plugins/schemadock",
       "description": "ER diagram & SQL migration risk: draw a database ER diagram from SQL, Prisma or Drizzle schemas, score migrations 0-100 for dropped columns, table locks and missing FK indexes, dry-run SQL in a SQL sandbox, make seed data. 100% local."
@@ -172,6 +202,11 @@
       "name": "tokenlid",
       "source": "./plugins/tokenlid",
       "description": "Token cost estimate, API cost usage tracker and spend limit: estimate task cost from local history, track DeepSeek API peak/off-peak/cache token usage across subagents, warn at 80% and stop runaway agents at 100%."
+    },
+    {
+      "name": "toolscope",
+      "source": "./plugins/toolscope",
+      "description": "MCP Configuration Audit — Compare tool declarations across local configurations. Explain missing evidence and version mismatches without running commands. Local processing on your computer."
     },
     {
       "name": "undovault",

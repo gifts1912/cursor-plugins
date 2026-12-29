@@ -1,0 +1,40 @@
+{
+  "name": "revisioncheck",
+  "displayName": "Manuscript Revision Review · RevisionCheck",
+  "version": "0.1.1",
+  "description": "Manuscript Revision Review — Cross-check reviewer comments against replies and manuscript edits. Verify quotes and flag unsupported claims. Local processing on your computer.",
+  "author": {
+    "name": "Yunfan"
+  },
+  "homepage": "https://zhiyuanv.com/revisioncheck.html",
+  "license": "UNLICENSED",
+  "keywords": [
+    "revisioncheck",
+    "论文返修核查",
+    "返修核查",
+    "Manuscript Revision Review",
+    "manuscript",
+    "revision",
+    "research",
+    "reviewer",
+    "evidence",
+    "docx",
+    "diff",
+    "paper",
+    "academic",
+    "citation",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp-server",
+    "mcp",
+    "local-first",
+    "typescript",
+    "codex",
+    "claude-code",
+    "cursor"
+  ],
+  "skills": "./skills",
+  "mcpServers": "./mcp.json",
+  "logo": "assets/logo.png",
+  "repository": "https://github.com/gifts1912/revisioncheck"
+}
