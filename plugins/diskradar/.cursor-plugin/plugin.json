@@ -1,7 +1,7 @@
 {
   "name": "diskradar",
   "displayName": "Disk Space Monitor · DiskRadar",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Disk Space Monitor — Track free space and fast growth in selected folders. Estimate time remaining and identify growing files. Local processing on your computer.",
   "author": {
     "name": "Yunfan"

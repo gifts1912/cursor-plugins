@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "revisioncheck-mcp@0.1.1",
+        "revisioncheck-mcp@0.1.2",
         "mcp"
       ]
     }
