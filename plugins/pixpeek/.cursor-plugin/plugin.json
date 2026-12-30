@@ -1,7 +1,7 @@
 {
   "name": "pixpeek",
   "displayName": "Image Viewer & GIF Player · PixPeek",
-  "version": "0.1.11",
+  "version": "0.1.12",
   "description": "Image viewer and GIF player: image preview for PSD, TIFF, AVIF, JPEG XL, camera RAW, PNG, JPG and WebP in the sidebar. A photo viewer, PSD viewer and RAW viewer. Step GIF and APNG frame by frame. Zoom, rotate, EXIF. Decoded locally.",
   "author": {
     "name": "Zhiyuan Vision",

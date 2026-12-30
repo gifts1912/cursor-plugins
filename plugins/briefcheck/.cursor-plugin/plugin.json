@@ -1,7 +1,7 @@
 {
   "name": "briefcheck",
   "displayName": "Sponsored Script & Brief Checker · BriefCheck",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "description": "Sponsored script & brief checker: turn a brand brief (Word, PDF, Excel) into a checklist, verify each item in your influencer sponsored post or video script with quotes, flag missed points, ad-law conflicts and revision regressions locally.",
   "author": {
     "name": "Zhiyuan Vision"

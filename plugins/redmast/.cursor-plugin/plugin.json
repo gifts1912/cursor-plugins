@@ -1,7 +1,7 @@
 {
   "name": "redmast",
   "displayName": "Official Document Format & Gongwen · RedMast",
-  "version": "0.1.25",
+  "version": "0.1.26",
   "description": "Official document format and gongwen check: format a Word or Markdown draft into a GB/T 9704 government red-header document (.docx), or check official document formatting clause by clause locally.",
   "author": {
     "name": "Zhiyuan Vision",

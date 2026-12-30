@@ -1,7 +1,7 @@
 {
   "name": "collectcheck",
   "displayName": "Assignment Submission Tracker · CollectCheck",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "Assignment Submission Tracker — Match submitted files to a class roster. Compare rounds and export missing items to Excel. Local processing on your computer.",
   "author": {
     "name": "Yunfan"

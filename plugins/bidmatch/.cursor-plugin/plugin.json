@@ -1,7 +1,7 @@
 {
   "name": "bidmatch",
   "displayName": "Tender Compliance & Bid Checker · BidMatch",
-  "version": "0.1.28",
+  "version": "0.1.29",
   "description": "Tender compliance and bid checker: parse RFP and tender documents (PDF, Word) for mandatory starred clauses and scoring items, verify your bidding proposal with page refs, and export a deviation table locally.",
   "author": {
     "name": "Zhiyuan Vision",

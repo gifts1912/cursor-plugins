@@ -1,7 +1,7 @@
 {
   "name": "statproof",
   "displayName": "Statistics Check & P-value Review · StatProof",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Statistics Check & P-value Review: Recalculate p-values from t and F tests, account for rounding and flag threshold conflicts. Review reported statistics in Word or plain text locally.",
   "author": {
     "name": "Zhiyuan Vision",

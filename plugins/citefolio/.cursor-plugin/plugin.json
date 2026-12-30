@@ -1,7 +1,7 @@
 {
   "name": "citefolio",
   "displayName": "Citation Impact Report · CiteFolio",
-  "version": "0.8.5",
+  "version": "0.8.6",
   "description": "Citation Impact Report: Find citing papers with OpenAlex, locate PDF citations and review expert matches. Export 2 formats locally after review. First 3 citations free across papers.",
   "author": {
     "name": "Zhiyuan Vision",

@@ -1,7 +1,7 @@
 {
   "name": "crosspost",
   "displayName": "Content Repurpose & Cross-Post · CrossPost",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Content repurpose & cross-post: turn one draft into Xiaohongshu (RedNote), WeChat, WeChat Channels, Zhihu, Toutiao and Douyin video script versions; check numbers, names, quotes, title limits and hashtags locally with no auto-posting.",
   "author": {
     "name": "Zhiyuan Vision"

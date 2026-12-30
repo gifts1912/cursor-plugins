@@ -1,7 +1,7 @@
 {
   "name": "postguard",
   "displayName": "Banned Words & Ad Compliance · PostGuard",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Banned words & ad compliance: check Xiaohongshu (RedNote), Douyin, WeChat Channels and WeChat posts for banned words, prohibited words, sensitive words, superlatives and diversion, cite rules, rewrite flagged lines, re-check locally.",
   "author": {
     "name": "Zhiyuan Vision"
