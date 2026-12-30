@@ -28,7 +28,7 @@ replaced by tokens such as `〔学号1〕`. ThesisFit never calls a model itself
      Use the neighbours: a short title-like line between body paragraphs is usually one level below the previous heading.
    - Reference items `R…`: `{"id":"R005","fields":{"type":"J","authors":[…],"title":"…","container":"…","year":"…",…}}` —
      every value copied from that reference; never add a year, page, publisher or URL that is not there.
-     If it cannot be split, `{"id":"R005","skip":true}` keeps the original text.
+     A missing bracketed type code alone is not grounds to skip. For example, when the title explicitly identifies a report (报告), followed by its issuing organization and a year, use type R. Keep the full title including 报告 and copy the organization as publisher. Never supply a missing place or assume a journal. If it cannot be split, `{"id":"R005","skip":true}` keeps the original text.
 3. `submit_format_answers` with the `job_id` and the answers. ThesisFit looks up every quote in the paragraph and every field in the
    reference. Anything it cannot find is **rejected as evidence mismatch** and the item stays open; `get_format_batch` returns the
    open ones. Repeat 2–3 until nothing is open.
