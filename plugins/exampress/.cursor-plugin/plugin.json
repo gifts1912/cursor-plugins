@@ -1,7 +1,7 @@
 {
   "name": "exampress",
   "displayName": "Exam Paper Maker & Quiz Builder · ExamPress",
-  "version": "0.1.25",
+  "version": "0.1.27",
   "description": "Exam paper maker and quiz builder: turn your Word test papers or Excel question bank into an A3 two-column Word exam paper or worksheet for teachers, complete with answer key and blueprint table locally.",
   "author": {
     "name": "Zhiyuan Vision",
