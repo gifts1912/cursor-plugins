@@ -1,7 +1,7 @@
 {
   "name": "dossierkit",
   "displayName": "PDF Binder & Bookmarks · DossierKit",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "PDF Binder & Bookmarks: Check missing evidence against a roster, match PDF pages and merge files with a table of contents and bookmarks. Rebuild page numbers after replacements. Process files locally.",
   "author": {
     "name": "Zhiyuan Vision",

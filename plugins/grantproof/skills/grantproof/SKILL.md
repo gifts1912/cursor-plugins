@@ -19,3 +19,5 @@ Use only the installed local tool with the user's selected data. Never open an a
 MCP / CLI actions
 
 `grantproof_profile` · `grantproof_index` · `grantproof_rules` · `grantproof_compare` · `grantproof_attachments` · `grantproof_review` · `grantproof_export`
+
+On a partial preview or PRO_REQUIRED, show only returned results. Do not infer hidden details or split inputs to bypass the preview. Open the local plugin panel for full access or restoration.

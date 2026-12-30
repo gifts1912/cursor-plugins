@@ -14,3 +14,5 @@ MCP · batchdoc_inspect → batchdoc_preview → batchdoc_generate → batchdoc_
 If the local MCP tool is unavailable, say so. Use only redacted material supplied by the user. Never claim live access. Extract placeholders from the supplied template and compare them with the supplied column headers. Flag missing fields and duplicate IDs, preserve leading zeros, then show preview values for the first row and the longest name. Distinguish this text preview from rendered Word documents. Require confirmation before generating files.
 
 For installation, see https://github.com/gifts1912/batchdoc.
+
+On a partial preview or PRO_REQUIRED, show only returned results. Do not infer hidden details or split inputs to bypass the preview. Open the local plugin panel for full access or restoration.

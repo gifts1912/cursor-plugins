@@ -14,3 +14,5 @@ MCP · diskradar_status → diskradar_growth → diskradar_explain
 If the local MCP tool is unavailable, say so. Use only redacted material supplied by the user. Never claim live access. Ask for timestamped free-space totals and optional folder sizes. From comparable samples calculate size deltas and elapsed time. Give a remaining-time estimate only when the decrease is sustained and stable. State the measurement window and coverage. Never run a background scan or delete files.
 
 For installation, see https://github.com/gifts1912/diskradar.
+
+On a partial preview or PRO_REQUIRED, show only returned results. Do not infer hidden details or split inputs to bypass the preview. Open the local plugin panel for full access or restoration.

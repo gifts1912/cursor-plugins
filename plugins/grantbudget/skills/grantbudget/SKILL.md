@@ -18,3 +18,5 @@ Use only the installed local tool with the user's selected data. Never open an a
 MCP / CLI actions
 
 `grantbudget_profile` · `grantbudget_import` · `grantbudget_compute` · `grantbudget_merge` · `grantbudget_reconcile` · `grantbudget_explain` · `grantbudget_freeze` · `grantbudget_export`
+
+On a partial preview or PRO_REQUIRED, show only returned results. Do not infer hidden details or split inputs to bypass the preview. Open the local plugin panel for full access or restoration.

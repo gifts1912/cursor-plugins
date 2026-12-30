@@ -18,3 +18,5 @@ Use only the installed local tool with the user's selected data. Never open an a
 MCP / CLI actions
 
 `granttrack_index` · `granttrack_authors` · `granttrack_evidence` · `granttrack_funding` · `granttrack_link` · `granttrack_review` · `granttrack_export`
+
+On a partial preview or PRO_REQUIRED, show only returned results. Do not infer hidden details or split inputs to bypass the preview. Open the local plugin panel for full access or restoration.

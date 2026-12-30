@@ -18,3 +18,5 @@ Use only the installed local tool with the user's selected data. Never open an a
 MCP / CLI actions
 
 `statproof_parse` · `statproof_compute` · `statproof_compare` · `statproof_index` · `statproof_pair` · `statproof_review` · `statproof_refresh` · `statproof_export`
+
+On a partial preview or PRO_REQUIRED, show only returned results. Do not infer hidden details or split inputs to bypass the preview. Open the local plugin panel for full access or restoration.

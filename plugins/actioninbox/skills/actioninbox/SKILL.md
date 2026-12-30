@@ -14,3 +14,5 @@ MCP · actioninbox_counts → actioninbox_explain
 If the local MCP tool is unavailable, say so. Use only redacted material supplied by the user. Never claim live access. Group supplied event records by session and reference, merge repeated events, then list pending approvals separately from failed actions and completed results. Preserve the source status when an item is marked read or hidden. Never approve, reject or execute actions on anyone's behalf.
 
 For installation, see https://github.com/gifts1912/actioninbox.
+
+On a partial preview or PRO_REQUIRED, show only returned results. Do not infer hidden details or split inputs to bypass the preview. Open the local plugin panel for full access or restoration.

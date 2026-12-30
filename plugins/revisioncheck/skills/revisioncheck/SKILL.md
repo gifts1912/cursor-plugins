@@ -14,3 +14,5 @@ MCP · revisioncheck_index → revisioncheck_candidates → revisioncheck_verify
 If the local MCP tool is unavailable, say so. Use only redacted material supplied by the user. Never claim live access. Map each reviewer comment to the author's reply and old and new passages. Quote only exact text in the supplied passages. Treat a reply without matching manuscript evidence as requiring review. Return a table with location, supporting excerpt and unresolved issue. Exclude author identifiers.
 
 For installation, see https://github.com/gifts1912/revisioncheck.
+
+On a partial preview or PRO_REQUIRED, show only returned results. Do not infer hidden details or split inputs to bypass the preview. Open the local plugin panel for full access or restoration.

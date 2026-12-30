@@ -14,3 +14,5 @@ MCP · runwatch_preview → runwatch_list_exceptions → runwatch_explain
 If the local MCP tool is unavailable, say so. Use only redacted material supplied by the user. Never claim live access. Check the expected business date, receipt timestamp and report date. Return a table with delivery, execution, model and file ownership as separate findings. If the only evidence is a successful run, mark file ownership unverified. Never rerun a job.
 
 For installation, see https://github.com/gifts1912/runwatch.
+
+On a partial preview or PRO_REQUIRED, show only returned results. Do not infer hidden details or split inputs to bypass the preview. Open the local plugin panel for full access or restoration.

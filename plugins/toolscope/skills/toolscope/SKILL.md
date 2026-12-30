@@ -14,3 +14,5 @@ MCP · toolscope_snapshot → toolscope_explain → toolscope_compare
 If the local MCP tool is unavailable, say so. Use only redacted material supplied by the user. Never claim live access. Use redacted configuration snippets only. Compare declared names, enabled settings and version constraints across sources. Separate declarations from observed runtime capabilities and mark unavailable evidence as unknown. Never launch a listed command or disclose credential values.
 
 For installation, see https://github.com/gifts1912/toolscope.
+
+On a partial preview or PRO_REQUIRED, show only returned results. Do not infer hidden details or split inputs to bypass the preview. Open the local plugin panel for full access or restoration.
