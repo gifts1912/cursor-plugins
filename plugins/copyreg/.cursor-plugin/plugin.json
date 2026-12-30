@@ -1,7 +1,7 @@
 {
   "name": "copyreg",
   "displayName": "Software Copyright & Source Code · CopyReg",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "description": "Software copyright and 60-page source code document builder: turn a repository into 50-line/page Word & PDF source files, lay out the user manual with screenshots, and check registration form counts locally.",
   "author": {
     "name": "Zhiyuan Vision",

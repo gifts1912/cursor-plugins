@@ -1,7 +1,7 @@
 {
   "name": "gradenote",
   "displayName": "Grade Analysis & Student Comments · GradeNote",
-  "version": "0.1.21",
+  "version": "0.1.22",
   "description": "Grade analysis, teacher gradebook and student comments: import class Excel/CSV scores to compute averages, pass rates, bands and progress locally, and draft report card comments without sending student names to AI.",
   "author": {
     "name": "Zhiyuan Vision",

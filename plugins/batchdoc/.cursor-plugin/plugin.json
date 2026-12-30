@@ -1,7 +1,7 @@
 {
   "name": "batchdoc",
   "displayName": "Word Mail Merge · BatchDoc",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Word Mail Merge — Merge spreadsheet rows into individual Word files. Preview samples and retry failed rows without overwriting files. Local processing on your computer.",
   "author": {
     "name": "Yunfan"

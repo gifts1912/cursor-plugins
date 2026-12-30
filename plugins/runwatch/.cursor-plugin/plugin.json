@@ -1,7 +1,7 @@
 {
   "name": "runwatch",
   "displayName": "Scheduled Task Monitor · RunWatch",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Scheduled Task Monitor — Check scheduled reports against receipts and business dates. Separate delivery, execution, model and file evidence. Local processing on your computer.",
   "author": {
     "name": "Yunfan"

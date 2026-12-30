@@ -1,7 +1,7 @@
 {
   "name": "pactpulse",
   "displayName": "API Contract Drift & OpenAPI Mock · PactPulse",
-  "version": "0.1.21",
+  "version": "0.1.22",
   "description": "API contract drift & OpenAPI mock: align Express/Fastify/Next.js/FastAPI/Spring/Go routes, OpenAPI 3.x specs and frontend callers, run .http & SSE requests locally, and start a deterministic 127.0.0.1 mock server.",
   "author": {
     "name": "Zhiyuan Vision",

@@ -1,7 +1,7 @@
 {
   "name": "scorelens",
   "displayName": "Shenlun Essay Grading & Feedback · ScoreLens",
-  "version": "0.1.21",
+  "version": "0.1.22",
   "description": "Shenlun essay grading for civil service exam prep: extract scoring points from materials with sources, check hit or missed points, word count and structure, and write feedback comments to Word locally.",
   "author": {
     "name": "Zhiyuan Vision",
