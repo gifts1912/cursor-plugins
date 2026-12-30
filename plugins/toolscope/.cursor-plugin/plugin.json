@@ -1,7 +1,7 @@
 {
   "name": "toolscope",
   "displayName": "MCP Configuration Audit · ToolScope",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "MCP Configuration Audit — Compare tool declarations across local configurations. Explain missing evidence and version mismatches without running commands. Local processing on your computer.",
   "author": {
     "name": "Yunfan"
