@@ -1,7 +1,7 @@
 {
   "name": "defensedeck",
   "displayName": "Thesis Defense PPT & Slides · DefenseDeck",
-  "version": "0.1.12",
+  "version": "0.1.14",
   "description": "Thesis defense PPT and academic slides: turn a Word dissertation or thesis into an editable PowerPoint presentation (.pptx) for defense, proposal or group meeting with school templates, figures and speaker notes locally.",
   "author": {
     "name": "Zhiyuan Vision",
