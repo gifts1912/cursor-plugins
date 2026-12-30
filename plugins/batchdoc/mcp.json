@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "batchdoc-mcp@0.1.4",
+        "batchdoc-mcp@latest",
         "mcp"
       ]
     }

@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "actioninbox-mcp@0.1.4",
+        "actioninbox-mcp@latest",
         "mcp"
       ]
     }

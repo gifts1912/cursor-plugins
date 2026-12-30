@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "collectcheck-mcp@0.1.4",
+        "collectcheck-mcp@latest",
         "mcp"
       ]
     }
