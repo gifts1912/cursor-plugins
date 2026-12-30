@@ -1,7 +1,7 @@
 {
   "name": "penprint",
   "displayName": "Writing Style & Content Analytics · PenPrint",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Writing style & content analytics: learn your personal brand voice and style guide from past posts, run creator analytics on Xiaohongshu (RedNote), WeChat or Douyin CSV/Excel exports, suggest deduped topic ideas, check draft style locally.",
   "author": {
     "name": "Zhiyuan Vision"

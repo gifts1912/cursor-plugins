@@ -1,7 +1,7 @@
 {
   "name": "grantproof",
   "displayName": "Grant Proposal & Checklist · GrantProof",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Grant Proposal & Checklist: Review NSFC application requirements, flag missing attachments and conflicting years in Word and PDF drafts. Export a review checklist. Files are processed locally.",
   "author": {
     "name": "Zhiyuan Vision",

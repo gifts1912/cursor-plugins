@@ -1,7 +1,7 @@
 {
   "name": "invosift",
   "displayName": "Duplicate Invoice & Expense Report · InvoSift",
-  "version": "0.1.22",
+  "version": "0.1.23",
   "description": "Duplicate invoice check and reimbursement expense report: batch-parse Chinese fapiao e-invoices (PDF, OFD, XML) and rail tickets, flag duplicate claims, and export accounting Excel sheets locally without verification.",
   "author": {
     "name": "Zhiyuan Vision",
