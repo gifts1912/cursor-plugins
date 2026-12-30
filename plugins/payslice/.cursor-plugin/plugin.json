@@ -1,7 +1,7 @@
 {
   "name": "payslice",
   "displayName": "Payslip Generator & Payroll Split · PaySlice",
-  "version": "0.1.23",
+  "version": "0.1.24",
   "description": "Payslip generator and Excel payroll split: split a payroll Excel sheet into one password-protected payslip per employee, draft individual emails, and verify headcount and totals locally without sending salary data to AI.",
   "author": {
     "name": "Zhiyuan Vision",
