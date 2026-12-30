@@ -1,7 +1,7 @@
 {
   "name": "actioninbox",
   "displayName": "Agent Approval Inbox · ActionInbox",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "description": "Agent Approval Inbox — Organize pending approvals and failed events. Group repeated events and snooze reminders. Local processing on your computer.",
   "author": {
     "name": "Yunfan"
