@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "citation-impact-report-citefolio-mcp@0.8.6",
+        "citation-impact-report-citefolio-mcp@0.8.7",
         "mcp"
       ]
     }
