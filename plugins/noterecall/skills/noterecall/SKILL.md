@@ -110,7 +110,7 @@ Call `note_search` with the user's question, in their language. It understands t
 
 - Quote the passage a statement rests on, word for word, and name the note and the date it was saved.
 - Keep apart what the user wrote and what an agent wrote. A note marked "written by ..." is an agent's summary: say
-  "a note Claude Code wrote on 2026-12-15", not "you said".
+  "a note Codex wrote on 2026-12-15", not "you said".
 - If no passage covers the question, try once more with other words, then say that no note was found. Do not fill the
   gap from general knowledge.
 - Passwords and keys in notes reach you as ●●●. Say which note holds them and offer to open it (`note_open`); do not look
