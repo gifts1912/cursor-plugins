@@ -41,7 +41,7 @@ The thesis must be .docx or .md. `.doc` / `.wps`: ask the user to save it as .do
    result back to check it. That check is the verification: do not unzip, convert or open the file (opening an app pops windows on the user's computer).
    Exporting again updates the same files unless the user has edited them.
 
-`open_defensedeck_panel` returns the local page (127.0.0.1) where the user previews slides, edits text and drags pages. What you submit appears there.
+`open_defensedeck_panel` returns the local page (127.0.0.1) where the user previews and edits four slides. Pro unlocks the full deck and reordering. The example is free in full.
 
 ## Command line (same steps; DeepSeek Harness uses this)
 
@@ -65,4 +65,4 @@ Every command has its own `--help`. `answers.json`: `{"slides":[{"id":"p5","titl
 - Do not invent content, results or numbers. If the thesis has no limitations or future work, ask the user.
 - Do not promise a defense result.
 - Do not modify the thesis or the template (DefenseDeck never does).
-- Without DefenseDeck Pro the export tool writes a 3-slide trial file (twice per thesis). Tell the user it is a trial file and that the full export needs Pro, a one-time purchase on the page from `open_defensedeck_panel`. If a tool answers that Pro is required, nothing was written: tell the user, say that everything they edited is saved, and stop. Do not build the slides another way.
+- Without DefenseDeck Pro the export tool writes a 4-slide trial file (twice per thesis). Tell the user it is a trial file and that the full export needs Pro, a one-time purchase on the page from `open_defensedeck_panel`. If a tool answers that Pro is required, nothing was written: tell the user, say that everything they edited is saved, and stop. Do not build the slides another way.
